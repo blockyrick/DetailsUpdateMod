@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "old_growth_spruce_taiga",
+    "old_growth_pine_taiga",
+    "taiga"
+  ],
+  "features": "details_update_mod:spruce_needles_feature",
+  "step": "vegetal_decoration"
+}

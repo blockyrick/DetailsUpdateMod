@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/acacia_ladder",
+  "textures": {
+    "all": "details_update_mod:block/acacia_ladder",
+    "particle": "details_update_mod:block/acacia_ladder",
+    "0": "details_update_mod:block/acacia_ladder"
+  }
+}

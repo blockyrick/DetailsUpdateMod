@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:coarse_dirt"
+  },
+  "result": {
+    "id": "details_update_mod:coarse_dirt_slab",
+    "count": 6
+  }
+}

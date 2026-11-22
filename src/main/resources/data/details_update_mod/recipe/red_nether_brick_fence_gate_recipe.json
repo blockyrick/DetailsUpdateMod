@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:nether_brick",
+    "b": "minecraft:red_nether_bricks"
+  },
+  "result": {
+    "id": "details_update_mod:red_nether_brick_fence_gate",
+    "count": 3
+  }
+}

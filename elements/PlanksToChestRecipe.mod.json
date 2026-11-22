@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "TAG:mod:planks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "TAG:mod:planks",
+      "TAG:mod:planks",
+      "TAG:mod:planks",
+      "TAG:mod:planks",
+      "",
+      "TAG:mod:planks",
+      "TAG:mod:planks",
+      "TAG:mod:planks",
+      "TAG:mod:planks"
+    ],
+    "recipeReturnStack": "Blocks.CHEST",
+    "name": "planks_to_chest_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:deepslate_tile_slab"
+  },
+  "result": {
+    "id": "details_update_mod:deepslate_vase",
+    "count": 3
+  }
+}

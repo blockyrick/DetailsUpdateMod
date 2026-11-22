@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "Blocks.MANGROVE_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.STICK",
+      "",
+      "Items.STICK",
+      "Items.STICK",
+      "Blocks.MANGROVE_SLAB",
+      "Items.STICK",
+      "Items.STICK",
+      "",
+      "Items.STICK"
+    ],
+    "recipeReturnStack": "CUSTOM:MangroveLadder",
+    "name": "mangrove_ladder_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=true": {
+      "model": "details_update_mod:block/green_stained_glass_jar_0"
+    },
+    "hanging=false": {
+      "model": "details_update_mod:block/green_stained_glass_jar"
+    }
+  }
+}

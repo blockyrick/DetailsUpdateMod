@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/exposed_copper_wall_lantern",
+  "textures": {
+    "all": "details_update_mod:block/exposed_copper_wall_lantern",
+    "particle": "details_update_mod:block/exposed_copper_wall_lantern",
+    "0": "details_update_mod:block/exposed_copper_wall_lantern"
+  }
+}

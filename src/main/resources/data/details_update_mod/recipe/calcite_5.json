@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:calcite",
+  "result": {
+    "id": "details_update_mod:smooth_calcite_button",
+    "count": 16
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/pale_mossy_warped_planks",
+    "bottom": "details_update_mod:block/pale_mossy_warped_planks",
+    "top": "details_update_mod:block/pale_mossy_warped_planks",
+    "side": "details_update_mod:block/pale_mossy_warped_planks"
+  }
+}

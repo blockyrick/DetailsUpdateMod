@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "details_update_mod:purple_tinted_blueshroom_fibers_planks"
+  },
+  "result": {
+    "id": "details_update_mod:purple_tinted_blueshroom_fibers_fence_gate",
+    "count": 3
+  }
+}

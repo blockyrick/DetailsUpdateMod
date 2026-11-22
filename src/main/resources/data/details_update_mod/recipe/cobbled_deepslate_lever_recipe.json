@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "minecraft:cobbled_deepslate"
+  },
+  "result": {
+    "id": "details_update_mod:cobbled_deepslate_lever",
+    "count": 1
+  }
+}

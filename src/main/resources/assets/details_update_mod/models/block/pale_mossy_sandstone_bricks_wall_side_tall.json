@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_side_tall",
+  "textures": {
+    "wall": "details_update_mod:block/pale_mossy_sandstone_bricks",
+    "particle": "details_update_mod:block/pale_mossy_sandstone_bricks"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:acacia_log"
+  },
+  "result": {
+    "id": "details_update_mod:acacia_log_wall",
+    "count": 8
+  }
+}

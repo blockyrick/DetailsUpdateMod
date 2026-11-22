@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/cork_oak_log",
+    "bottom": "details_update_mod:block/cork_oak_log",
+    "top": "details_update_mod:block/cork_oak_log",
+    "side": "details_update_mod:block/cork_oak_log"
+  }
+}

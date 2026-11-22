@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:azalea_log",
+    "details_update_mod:azalea_log"
+  ],
+  "result": {
+    "id": "details_update_mod:azalea_wood_wall",
+    "count": 8
+  }
+}

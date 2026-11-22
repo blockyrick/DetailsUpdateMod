@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/clowers4",
+  "textures": {
+    "all": "details_update_mod:block/clowers_1",
+    "particle": "details_update_mod:block/clowers_1",
+    "0": "details_update_mod:block/clowers_4"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:spooky_weeping_willow_planks",
+    "b": "minecraft:moss_block"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_spooky_weeping_willow_planks",
+    "count": 8
+  }
+}

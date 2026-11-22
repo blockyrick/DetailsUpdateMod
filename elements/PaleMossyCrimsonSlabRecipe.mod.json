@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyCrimsonPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:PaleMossyCrimsonPlanks",
+      "CUSTOM:PaleMossyCrimsonPlanks",
+      "CUSTOM:PaleMossyCrimsonPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyCrimsonSlab",
+    "name": "pale_mossy_crimson_slab_recipe",
+    "namespace": "mod"
+  }
+}

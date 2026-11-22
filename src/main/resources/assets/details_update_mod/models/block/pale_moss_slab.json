@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "details_update_mod:block/pale_moss_block",
+    "bottom": "details_update_mod:block/pale_moss_block",
+    "top": "details_update_mod:block/pale_moss_block",
+    "side": "details_update_mod:block/pale_moss_block"
+  }
+}

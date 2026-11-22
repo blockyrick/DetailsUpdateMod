@@ -1,0 +1,11 @@
+{
+  "wants": {
+    "id": "minecraft:bucket"
+  },
+  "gives": {
+    "id": "details_update_mod:quicksand_bucket"
+  },
+  "max_uses": 10,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

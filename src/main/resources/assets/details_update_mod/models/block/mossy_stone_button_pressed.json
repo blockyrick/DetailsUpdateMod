@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_pressed",
+  "textures": {
+    "texture": "details_update_mod:block/mossy_stone",
+    "particle": "details_update_mod:block/mossy_stone"
+  }
+}

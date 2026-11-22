@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_glass_pane_side",
+  "textures": {
+    "particle": "minecraft:block/tinted_glass",
+    "pane": "minecraft:block/tinted_glass",
+    "edge": "minecraft:block/tinted_glass"
+  }
+}

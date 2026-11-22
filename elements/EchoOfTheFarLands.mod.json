@@ -1,0 +1,10 @@
+{
+  "_fv": 89,
+  "_type": "command",
+  "definition": {
+    "commandName": "echo_of_the_far_lands",
+    "type": "STANDARD",
+    "permissionLevel": "No requirement",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"432\" y=\"145\"><next><block type=\"call_procedure\"><field name=\"procedure\">EchoOfTheFarLandsCommandProcedure</field></block></next></block></xml>"
+  }
+}

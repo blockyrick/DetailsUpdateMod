@@ -1,0 +1,28 @@
+{
+  "values": {
+    "details_update_mod:cork_oak_leaves": {
+      "chance": 0.03
+    },
+    "details_update_mod:windy_cypress_leaves": {
+      "chance": 0.03
+    },
+    "details_update_mod:spooky_weeping_willow_leaves": {
+      "chance": 0.03
+    },
+    "details_update_mod:golden_birch_leaves": {
+      "chance": 0.03
+    },
+    "details_update_mod:pacific_birch_leaves": {
+      "chance": 0.03
+    },
+    "details_update_mod:spring_birch_leaves": {
+      "chance": 0.03
+    },
+    "details_update_mod:leaf_litter_compost": {
+      "chance": 1
+    },
+    "details_update_mod:wet_leaf_litter_compost": {
+      "chance": 1
+    }
+  }
+}

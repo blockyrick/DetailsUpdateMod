@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "iron_pipe",
+        "3": "iron_pipe_base"
+      },
+      "name": "default"
+    }
+  }
+}

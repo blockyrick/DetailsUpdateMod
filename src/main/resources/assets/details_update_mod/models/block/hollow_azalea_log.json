@@ -1,0 +1,10 @@
+{
+  "parent": "details_update_mod:custom/hollow_azalea_log",
+  "textures": {
+    "all": "details_update_mod:block/azalea_log_top",
+    "particle": "details_update_mod:block/azalea_log_top",
+    "0": "details_update_mod:block/azalea_log",
+    "1": "details_update_mod:block/azalea_log_top",
+    "2": "details_update_mod:block/stripped_azalea_log"
+  }
+}

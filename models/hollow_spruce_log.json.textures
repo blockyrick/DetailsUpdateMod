@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:spruce_log",
+        "1": "minecraft:spruce_log_top",
+        "2": "minecraft:stripped_spruce_log"
+      }
+    }
+  }
+}

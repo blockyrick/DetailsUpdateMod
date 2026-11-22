@@ -1,0 +1,9 @@
+{
+  "parent": "details_update_mod:custom/cobbled_deepslate_lever",
+  "textures": {
+    "all": "minecraft:block/cobbled_deepslate",
+    "particle": "minecraft:block/cobbled_deepslate",
+    "lever": "details_update_mod:block/cobbled_deepslate_lever",
+    "base": "minecraft:block/cobbled_deepslate"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PolishedDioriteBricks",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "BLOCKS",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PolishedDioriteBricks",
+      "CUSTOM:PolishedDioriteBricks",
+      "CUSTOM:PolishedDioriteBricks",
+      "CUSTOM:PolishedDioriteBricks",
+      "Blocks.PALE_MOSS_BLOCK",
+      "CUSTOM:PolishedDioriteBricks",
+      "CUSTOM:PolishedDioriteBricks",
+      "CUSTOM:PolishedDioriteBricks",
+      "CUSTOM:PolishedDioriteBricks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyPolishedDioriteBricks",
+    "name": "diorite_17",
+    "namespace": "mod"
+  }
+}

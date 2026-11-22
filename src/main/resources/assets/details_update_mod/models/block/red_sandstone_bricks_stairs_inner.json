@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/red_sandstone_bricks",
+    "bottom": "details_update_mod:block/red_sandstone_bricks",
+    "top": "details_update_mod:block/red_sandstone_bricks",
+    "side": "details_update_mod:block/red_sandstone_bricks"
+  }
+}

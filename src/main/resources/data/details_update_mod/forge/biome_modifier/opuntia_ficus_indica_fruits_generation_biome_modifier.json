@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "desert",
+    "badlands",
+    "eroded_badlands",
+    "wooded_badlands"
+  ],
+  "features": "details_update_mod:opuntia_ficus_indica_fruits_generation",
+  "step": "vegetal_decoration"
+}

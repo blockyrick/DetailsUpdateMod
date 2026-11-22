@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "#details_update_mod:can_be_charred",
+  "result": {
+    "id": "details_update_mod:charred_bricks"
+  }
+}

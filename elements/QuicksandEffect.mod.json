@@ -1,0 +1,40 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Quicksand Effect",
+    "icon": "quicksand_effect",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "onAddedSound": "block.mud.hit",
+    "isInstant": true,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": false,
+    "renderStatusInHUD": false,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "JUMP_STRENGTH",
+        "amount": -0.13,
+        "operation": "ADD_VALUE"
+      },
+      {
+        "attribute": "MOVEMENT_EFFICIENCY",
+        "amount": -1.0,
+        "operation": "ADD_VALUE"
+      },
+      {
+        "attribute": "ENTITY_GRAVITY",
+        "amount": 0.1,
+        "operation": "ADD_VALUE"
+      },
+      {
+        "attribute": "BLOCK_BREAK_SPEED",
+        "amount": -0.2,
+        "operation": "ADD_VALUE"
+      }
+    ]
+  }
+}

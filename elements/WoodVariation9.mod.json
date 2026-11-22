@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STRIPPED_MANGROVE_WOOD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.STRIPPED_MANGROVE_WOOD",
+      "",
+      "",
+      "Blocks.STRIPPED_MANGROVE_WOOD",
+      "Blocks.STRIPPED_MANGROVE_WOOD",
+      "",
+      "Blocks.STRIPPED_MANGROVE_WOOD",
+      "Blocks.STRIPPED_MANGROVE_WOOD",
+      "Blocks.STRIPPED_MANGROVE_WOOD"
+    ],
+    "recipeReturnStack": "CUSTOM:StrippedMangroveWoodStairs",
+    "name": "wood_variation_9",
+    "namespace": "mod"
+  }
+}

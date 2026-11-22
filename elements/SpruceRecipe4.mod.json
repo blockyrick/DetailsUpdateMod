@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossySprucePlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:MossySprucePlanks",
+      "CUSTOM:MossySprucePlanks",
+      "CUSTOM:MossySprucePlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:MossySpruceSlab",
+    "name": "spruce_recipe_4",
+    "namespace": "mod"
+  }
+}

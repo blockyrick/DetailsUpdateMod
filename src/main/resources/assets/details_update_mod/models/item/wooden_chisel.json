@@ -1,0 +1,7 @@
+{
+  "parent": "details_update_mod:custom/wooden_chisel",
+  "textures": {
+    "0": "details_update_mod:block/wooden_chisel",
+    "particle": "details_update_mod:item/wooden_chisel"
+  }
+}

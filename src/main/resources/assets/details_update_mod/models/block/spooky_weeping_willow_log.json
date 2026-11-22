@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/spooky_weeping_willow_log_top",
+    "up": "details_update_mod:block/spooky_weeping_willow_log_top",
+    "north": "details_update_mod:block/spooky_weeping_willow_log",
+    "east": "details_update_mod:block/spooky_weeping_willow_log",
+    "south": "details_update_mod:block/spooky_weeping_willow_log",
+    "west": "details_update_mod:block/spooky_weeping_willow_log",
+    "particle": "details_update_mod:block/spooky_weeping_willow_log_top"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_windy_cypress_planks",
+    "bottom": "details_update_mod:block/mossy_windy_cypress_planks",
+    "top": "details_update_mod:block/mossy_windy_cypress_planks",
+    "side": "details_update_mod:block/mossy_windy_cypress_planks"
+  }
+}

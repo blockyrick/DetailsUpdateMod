@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "details_update_mod:glowshroom_fibers_strings",
+    "b": "minecraft:leather"
+  },
+  "result": {
+    "id": "minecraft:bundle",
+    "count": 1
+  }
+}

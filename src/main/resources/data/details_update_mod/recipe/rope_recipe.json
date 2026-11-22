@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " a ",
+    "bab",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:string",
+    "b": "minecraft:slime_ball"
+  },
+  "result": {
+    "id": "details_update_mod:rope",
+    "count": 6
+  }
+}

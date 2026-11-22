@@ -1,0 +1,65 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 176,
+    "height": 49,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "Design Number (0-12)",
+          "name": "design_chooser",
+          "width": 120,
+          "height": 20,
+          "x": 132,
+          "y": 117,
+          "locked": false
+        }
+      },
+      {
+        "type": "button",
+        "data": {
+          "name": "button_set",
+          "text": "Set",
+          "isUndecorated": false,
+          "onClick": "DesignSelectorButtonClicked",
+          "width": 40,
+          "height": 20,
+          "x": 255,
+          "y": 117,
+          "locked": false
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_chiseling_method_selector",
+          "text": {
+            "fixedValue": "Chiseling Method Selector"
+          },
+          "color": {
+            "value": -12829636,
+            "falpha": 0.0
+          },
+          "hasShadow": false,
+          "x": 145,
+          "y": 101,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

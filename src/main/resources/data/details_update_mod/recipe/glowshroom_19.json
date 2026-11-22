@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:glowshroom_hyphae"
+  ],
+  "result": {
+    "id": "details_update_mod:glowshroom_fibers_planks",
+    "count": 4
+  }
+}

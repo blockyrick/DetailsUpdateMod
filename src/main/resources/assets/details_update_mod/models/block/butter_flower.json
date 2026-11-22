@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "details_update_mod:block/butter_flower",
+    "particle": "details_update_mod:block/butter_flower"
+  }
+}

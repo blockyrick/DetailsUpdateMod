@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "details_update_mod:diamond_chisel",
+  "addition": "minecraft:netherite_scrap",
+  "result": {
+    "id": "details_update_mod:netherite_chisel"
+  }
+}

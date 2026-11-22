@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "dark_cryptic_vase_side",
+        "1": "dark_cryptic_vase_top",
+        "3": "dark_cryptic_vase_top_one"
+      },
+      "name": "default"
+    }
+  }
+}

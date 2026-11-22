@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/blueshroom_fibers_door",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:blueshroom_fibers_door",
+          "conditions": [
+            {
+              "block": "details_update_mod:blueshroom_fibers_door",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

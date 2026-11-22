@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "lukewarm_ocean",
+    "warm_ocean",
+    "deep_lukewarm_ocean",
+    "frozen_river",
+    "river",
+    "swamp"
+  ],
+  "features": "details_update_mod:sand_layer_underwater_generation",
+  "step": "top_layer_modification"
+}

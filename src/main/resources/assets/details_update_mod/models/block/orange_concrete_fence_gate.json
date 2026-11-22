@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_fence_gate",
+  "textures": {
+    "texture": "minecraft:block/orange_concrete",
+    "particle": "minecraft:block/orange_concrete"
+  }
+}

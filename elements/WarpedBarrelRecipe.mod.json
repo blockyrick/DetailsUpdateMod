@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.WARPED_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.WARPED_PLANKS",
+      "Blocks.WARPED_SLAB",
+      "Blocks.WARPED_PLANKS",
+      "Blocks.WARPED_PLANKS",
+      "",
+      "Blocks.WARPED_PLANKS",
+      "Blocks.WARPED_PLANKS",
+      "Blocks.WARPED_SLAB",
+      "Blocks.WARPED_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:WarpedBarrel",
+    "name": "warped_barrel_recipe",
+    "namespace": "mod"
+  }
+}

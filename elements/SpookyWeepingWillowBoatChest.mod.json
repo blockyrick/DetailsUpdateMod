@@ -1,0 +1,14 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "ChestBoat",
+    "name": "Spooky Weeping Willow Boat with Chest",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "CUSTOM:Miscellaneous"
+    ],
+    "entityTexture": "spooky_weeping_willow_chest_boat",
+    "itemTexture": "spooky_wood_chest_boat"
+  }
+}

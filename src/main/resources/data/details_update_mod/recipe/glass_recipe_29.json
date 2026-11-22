@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:blue_stained_glass",
+  "result": {
+    "id": "details_update_mod:blue_stained_glass_slab",
+    "count": 2
+  }
+}

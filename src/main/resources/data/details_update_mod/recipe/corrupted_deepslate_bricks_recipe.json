@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:deepslate_bricks",
+    "b": "minecraft:sculk"
+  },
+  "result": {
+    "id": "details_update_mod:corrupted_deepslate_bricks",
+    "count": 8
+  }
+}

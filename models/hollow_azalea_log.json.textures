@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "azalea_log",
+        "1": "azalea_log_top",
+        "2": "stripped_azalea_log"
+      }
+    }
+  }
+}

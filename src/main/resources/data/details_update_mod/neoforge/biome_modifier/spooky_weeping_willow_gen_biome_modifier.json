@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "swamp",
+  "features": "details_update_mod:spooky_weeping_willow_gen",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,33 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "Items.IRON_INGOT",
+      "Blocks.REDSTONE_BLOCK",
+      "Items.REDSTONE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.IRON_INGOT",
+      "",
+      "Items.IRON_INGOT",
+      "Blocks.REDSTONE_BLOCK",
+      "Items.IRON_INGOT",
+      "",
+      "Items.IRON_INGOT",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:ReinforcedRedstoneBlock",
+    "name": "reinforced_redstone_block_recipe",
+    "namespace": "mod"
+  }
+}

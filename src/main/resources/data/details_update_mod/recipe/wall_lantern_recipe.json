@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:lantern",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "details_update_mod:wall_lantern",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_acacia_planks"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_acacia_slab",
+    "count": 6
+  }
+}

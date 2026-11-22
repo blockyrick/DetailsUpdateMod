@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/stripped_blueshroom_stem_top",
+    "up": "details_update_mod:block/stripped_blueshroom_stem_top",
+    "north": "details_update_mod:block/stripped_blueshroom_stem",
+    "east": "details_update_mod:block/stripped_blueshroom_stem",
+    "south": "details_update_mod:block/stripped_blueshroom_stem",
+    "west": "details_update_mod:block/stripped_blueshroom_stem",
+    "particle": "details_update_mod:block/stripped_blueshroom_stem_top"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:crimson_stem"
+  },
+  "result": {
+    "id": "details_update_mod:crimson_stem_slab",
+    "count": 6
+  }
+}

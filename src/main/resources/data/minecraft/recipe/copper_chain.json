@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:copper_nugget"
+  },
+  "result": {
+    "id": "minecraft:copper_chain",
+    "count": 1
+  }
+}

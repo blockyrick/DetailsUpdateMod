@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "details_update_mod:spooky_weeping_willow_planks",
+    "b": "details_update_mod:spooky_weeping_willow_slab"
+  },
+  "result": {
+    "id": "details_update_mod:spooky_weeping_willow_barrel",
+    "count": 1
+  }
+}

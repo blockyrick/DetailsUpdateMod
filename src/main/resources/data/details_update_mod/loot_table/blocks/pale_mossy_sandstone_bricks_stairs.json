@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/pale_mossy_sandstone_bricks_stairs",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:pale_mossy_sandstone_bricks_stairs"
+        }
+      ]
+    }
+  ]
+}

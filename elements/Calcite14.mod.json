@@ -1,0 +1,22 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PolishedCalcite",
+      "CUSTOM:PolishedCalciteBricks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:PolishedCalciteBricks",
+    "stoneCuttingReturnStack": "CUSTOM:PolishedCalciteBricksSlab",
+    "name": "calcite_14",
+    "namespace": "mod"
+  }
+}

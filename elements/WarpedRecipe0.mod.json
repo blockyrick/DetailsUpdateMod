@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.WARPED_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.WARPED_SLAB",
+      "Blocks.WARPED_SLAB"
+    ],
+    "recipeReturnStack": "CUSTOM:WarpedTiles",
+    "name": "warped_recipe_0",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.FURNACE",
+      "CUSTOM:WindyLog"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "EQUIPMENT",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:WindyLog",
+      "",
+      "CUSTOM:WindyLog",
+      "Blocks.FURNACE",
+      "CUSTOM:WindyLog",
+      "",
+      "CUSTOM:WindyLog",
+      ""
+    ],
+    "recipeReturnStack": "Blocks.SMOKER",
+    "name": "smoker_custom_recipe_3",
+    "namespace": "mod"
+  }
+}

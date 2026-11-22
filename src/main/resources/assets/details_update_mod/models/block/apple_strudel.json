@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/strudel_full",
+  "textures": {
+    "all": "details_update_mod:block/apple_strudel_model_texture",
+    "particle": "details_update_mod:block/apple_strudel_model_texture",
+    "0": "details_update_mod:block/apple_strudel_model_texture"
+  }
+}

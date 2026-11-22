@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:chest",
+    "b": "details_update_mod:spooky_weeping_willow_boat"
+  },
+  "result": {
+    "id": "details_update_mod:spooky_weeping_willow_boat_chest",
+    "count": 1
+  }
+}

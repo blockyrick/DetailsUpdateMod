@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "CUSTOM:SpookyWoodPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Items.STICK",
+      "CUSTOM:SpookyWoodPlanks",
+      "Items.STICK",
+      "Items.STICK",
+      "CUSTOM:SpookyWoodPlanks",
+      "Items.STICK"
+    ],
+    "recipeReturnStack": "CUSTOM:SpookyWoodFenceGate",
+    "name": "spooky_wood_fence_gate_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:waxed_copper_pipe",
+    "details_update_mod:waxed_weathered_copper_pipe",
+    "details_update_mod:waxed_oxidized_copper_pipe",
+    "details_update_mod:waxed_exposed_copper_pipe",
+    "details_update_mod:iron_plate_pipe"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/stripped_cork_oak_log",
+    "bottom": "details_update_mod:block/stripped_cork_oak_log",
+    "top": "details_update_mod:block/stripped_cork_oak_log",
+    "side": "details_update_mod:block/stripped_cork_oak_log"
+  }
+}

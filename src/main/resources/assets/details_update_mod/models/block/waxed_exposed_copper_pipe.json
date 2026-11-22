@@ -1,0 +1,9 @@
+{
+  "parent": "details_update_mod:custom/waxed_exposed_copper_pipe",
+  "textures": {
+    "all": "details_update_mod:block/waxed_exposed_copper_pipe_base",
+    "particle": "details_update_mod:block/waxed_exposed_copper_pipe_base",
+    "0": "details_update_mod:block/waxed_exposed_copper_pipe",
+    "3": "details_update_mod:block/waxed_exposed_copper_pipe_base"
+  }
+}

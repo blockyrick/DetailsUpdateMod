@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_side_tall",
+  "textures": {
+    "wall": "details_update_mod:block/stripped_blueshroom_stem",
+    "particle": "details_update_mod:block/stripped_blueshroom_stem"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/pale_mossy_cherry_planks",
+    "bottom": "details_update_mod:block/pale_mossy_cherry_planks",
+    "top": "details_update_mod:block/pale_mossy_cherry_planks",
+    "side": "details_update_mod:block/pale_mossy_cherry_planks"
+  }
+}

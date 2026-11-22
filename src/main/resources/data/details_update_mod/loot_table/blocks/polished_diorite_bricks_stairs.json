@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/polished_diorite_bricks_stairs",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:polished_diorite_bricks_stairs"
+        }
+      ]
+    }
+  ]
+}

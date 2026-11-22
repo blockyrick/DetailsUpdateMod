@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STRIPPED_MANGROVE_LOG"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.STRIPPED_MANGROVE_LOG",
+      "",
+      "",
+      "Blocks.STRIPPED_MANGROVE_LOG",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:StrippedMangroveLogWall",
+    "name": "wood_wall_17",
+    "namespace": "mod"
+  }
+}

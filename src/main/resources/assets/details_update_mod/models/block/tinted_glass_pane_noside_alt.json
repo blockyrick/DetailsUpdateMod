@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_glass_pane_noside_alt",
+  "textures": {
+    "pane": "minecraft:block/tinted_glass",
+    "particle": "minecraft:block/tinted_glass"
+  }
+}

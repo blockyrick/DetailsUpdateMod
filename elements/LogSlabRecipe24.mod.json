@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.MANGROVE_WOOD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.MANGROVE_WOOD",
+      "Blocks.MANGROVE_WOOD",
+      "Blocks.MANGROVE_WOOD"
+    ],
+    "recipeReturnStack": "CUSTOM:MangroveWoodSlab",
+    "name": "log_slab_recipe_24",
+    "namespace": "mod"
+  }
+}

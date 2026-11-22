@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "CUSTOM:PurpleTintedBlueshroomFibersPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PurpleTintedBlueshroomFibersPlanks",
+      "Items.STICK",
+      "CUSTOM:PurpleTintedBlueshroomFibersPlanks",
+      "CUSTOM:PurpleTintedBlueshroomFibersPlanks",
+      "Items.STICK",
+      "CUSTOM:PurpleTintedBlueshroomFibersPlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PurpleTintedBlueshroomFibersFence",
+    "name": "blueshroom_11",
+    "namespace": "mod"
+  }
+}

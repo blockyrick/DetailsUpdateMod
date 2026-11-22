@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/windy_wood_planks",
+    "up": "details_update_mod:block/windy_wood_planks",
+    "north": "details_update_mod:block/windy_bookshelf",
+    "east": "details_update_mod:block/windy_bookshelf",
+    "south": "details_update_mod:block/windy_bookshelf",
+    "west": "details_update_mod:block/windy_bookshelf",
+    "particle": "details_update_mod:block/windy_wood_planks"
+  }
+}

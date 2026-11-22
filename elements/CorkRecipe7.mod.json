@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakLeaves"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakLeaves",
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyCorkOakPlanks",
+    "name": "cork_recipe_7",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "details_update_mod:block/cattails"
+    },
+    "half=lower": {
+      "model": "details_update_mod:block/cattails_bottom"
+    }
+  }
+}

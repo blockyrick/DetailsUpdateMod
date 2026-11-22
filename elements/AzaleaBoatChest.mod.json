@@ -1,0 +1,14 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "ChestBoat",
+    "name": "Azalea Boat with Chest",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "CUSTOM:Miscellaneous"
+    ],
+    "entityTexture": "azalea_chest_boat_entity",
+    "itemTexture": "azalea_chest_boat"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:polished_granite"
+  },
+  "result": {
+    "id": "details_update_mod:polished_granite_pressure_plate",
+    "count": 16
+  }
+}

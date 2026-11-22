@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SmoothBasaltBricks",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SmoothBasaltBricks",
+      "CUSTOM:SmoothBasaltBricks",
+      "CUSTOM:SmoothBasaltBricks",
+      "CUSTOM:SmoothBasaltBricks",
+      "Blocks.PALE_MOSS_BLOCK",
+      "CUSTOM:SmoothBasaltBricks",
+      "CUSTOM:SmoothBasaltBricks",
+      "CUSTOM:SmoothBasaltBricks",
+      "CUSTOM:SmoothBasaltBricks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossySmoothBasaltBricks",
+    "name": "basalt_recipe_10",
+    "namespace": "mod"
+  }
+}

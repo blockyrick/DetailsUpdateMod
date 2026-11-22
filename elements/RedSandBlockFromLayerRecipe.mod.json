@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:RedSandLayer"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:RedSandLayer",
+      "CUSTOM:RedSandLayer",
+      "CUSTOM:RedSandLayer",
+      "CUSTOM:RedSandLayer",
+      "",
+      "CUSTOM:RedSandLayer",
+      "CUSTOM:RedSandLayer",
+      "CUSTOM:RedSandLayer",
+      "CUSTOM:RedSandLayer"
+    ],
+    "recipeReturnStack": "Blocks.SAND#1",
+    "name": "red_sand_block_from_layer_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossySmoothBasaltBricks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:MossySmoothBasaltBricks",
+    "stoneCuttingReturnStack": "CUSTOM:MossySmoothBasaltBricksStairs",
+    "name": "basalt_recipe_11",
+    "namespace": "mod"
+  }
+}

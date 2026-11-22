@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:obsidian_bricks_wall",
+    "details_update_mod:obsidian_bricks_stairs",
+    "details_update_mod:obsidian_slab",
+    "details_update_mod:glowing_obsidian_bricks_slab",
+    "details_update_mod:glowing_obsidian_wall",
+    "details_update_mod:obsidian_stairs",
+    "details_update_mod:glowing_obsidian_bricks",
+    "details_update_mod:obsidian_bricks_slab",
+    "details_update_mod:obsidian_wall",
+    "details_update_mod:glowing_obsidian_bricks_wall",
+    "details_update_mod:glowing_obsidian_slab",
+    "details_update_mod:obsidian_bricks",
+    "details_update_mod:glowing_obsidian_bricks_stairs",
+    "details_update_mod:glowing_obsidian_stairs",
+    "details_update_mod:glowing_obsidian"
+  ]
+}

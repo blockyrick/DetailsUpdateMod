@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:acacia_slab"
+  },
+  "result": {
+    "id": "details_update_mod:acacia_tiles",
+    "count": 8
+  }
+}

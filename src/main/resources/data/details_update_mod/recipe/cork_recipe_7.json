@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:cork_oak_planks",
+    "b": "details_update_mod:cork_oak_leaves"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_cork_oak_planks",
+    "count": 8
+  }
+}

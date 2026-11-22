@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.LOG#0"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.LOG#0",
+      "Blocks.LOG#0",
+      "",
+      "Blocks.LOG#0",
+      "Blocks.LOG#0"
+    ],
+    "recipeReturnStack": "Blocks.OAK_WOOD",
+    "name": "oak_wood",
+    "namespace": "minecraft"
+  }
+}

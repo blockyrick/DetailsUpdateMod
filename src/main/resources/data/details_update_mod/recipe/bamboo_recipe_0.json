@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:bamboo_block"
+  },
+  "result": {
+    "id": "details_update_mod:bamboo_wall",
+    "count": 8
+  }
+}

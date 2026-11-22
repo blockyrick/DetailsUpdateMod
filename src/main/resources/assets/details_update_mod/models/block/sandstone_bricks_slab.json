@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "details_update_mod:block/sandstone_bricks",
+    "bottom": "details_update_mod:block/sandstone_bricks",
+    "top": "details_update_mod:block/sandstone_bricks",
+    "side": "details_update_mod:block/sandstone_bricks"
+  }
+}

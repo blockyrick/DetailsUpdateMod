@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:honeycomb",
+    "b": "details_update_mod:crystalized_honey"
+  },
+  "result": {
+    "id": "details_update_mod:wax_block",
+    "count": 1
+  }
+}

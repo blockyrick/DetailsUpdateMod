@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:chiseled_polished_diorite",
+    "details_update_mod:chiseled_polished_stone",
+    "details_update_mod:chiseled_polished_andesite",
+    "details_update_mod:chiseled_polished_end_stone",
+    "details_update_mod:chiseled_polished_granite"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "4": "windy_wood_planks"
+      },
+      "name": "default"
+    }
+  }
+}

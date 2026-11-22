@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:cork_oak_log",
+  "result": {
+    "id": "details_update_mod:hollow_cork_oak_log",
+    "count": 1
+  }
+}

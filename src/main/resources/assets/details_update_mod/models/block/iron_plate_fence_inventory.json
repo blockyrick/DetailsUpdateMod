@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "details_update_mod:block/iron_plate",
+    "particle": "details_update_mod:block/iron_plate"
+  }
+}

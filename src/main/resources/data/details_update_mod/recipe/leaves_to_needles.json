@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:spruce_leaves"
+  },
+  "result": {
+    "id": "details_update_mod:spruce_needles",
+    "count": 9
+  }
+}

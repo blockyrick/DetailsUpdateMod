@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:soul_lantern",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "details_update_mod:soul_wall_lantern",
+    "count": 1
+  }
+}

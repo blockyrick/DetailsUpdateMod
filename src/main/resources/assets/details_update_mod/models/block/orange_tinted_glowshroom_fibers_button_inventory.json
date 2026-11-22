@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "details_update_mod:block/orange_tinted_glowshroom_fibers_planks",
+    "particle": "details_update_mod:block/orange_tinted_glowshroom_fibers_planks"
+  }
+}

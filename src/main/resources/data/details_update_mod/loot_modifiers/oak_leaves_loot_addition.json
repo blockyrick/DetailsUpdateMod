@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:block/oak_leaves"
+    }
+  ],
+  "table": "details_update_mod:blocks/oak_leaves"
+}

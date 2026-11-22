@@ -1,0 +1,12 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 3
+  },
+  "gives": {
+    "id": "details_update_mod:windy_cypress_sapling"
+  },
+  "max_uses": 10,
+  "xp": 3,
+  "reputation_discount": 0.03
+}

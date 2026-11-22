@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_orientable_trapdoor_top",
+  "textures": {
+    "texture": "details_update_mod:block/brown_stained_glass_door_bottom",
+    "particle": "details_update_mod:block/brown_stained_glass_door_bottom"
+  }
+}

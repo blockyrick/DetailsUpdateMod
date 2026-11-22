@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:podzol",
+    "minecraft:grass_block",
+    "minecraft:dirt",
+    "minecraft:soul_soil",
+    "minecraft:coarse_dirt",
+    "minecraft:mycelium",
+    "details_update_mod:leaf_litter_compost",
+    "details_update_mod:wet_leaf_litter_compost",
+    "minecraft:soul_sand",
+    "minecraft:sculk",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots",
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:moss_block"
+  ]
+}

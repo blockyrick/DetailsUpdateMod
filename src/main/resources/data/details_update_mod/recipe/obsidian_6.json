@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:obsidian_bricks",
+  "result": {
+    "id": "details_update_mod:obsidian_bricks_stairs",
+    "count": 1
+  }
+}

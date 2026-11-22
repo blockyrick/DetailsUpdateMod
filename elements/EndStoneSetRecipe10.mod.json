@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.END_BRICKS",
+      "Items.CHORUS_FRUIT_POPPED"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Items.CHORUS_FRUIT_POPPED",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS"
+    ],
+    "recipeReturnStack": "CUSTOM:VoidedEndStoneBricks",
+    "name": "end_stone_set_recipe_10",
+    "namespace": "mod"
+  }
+}

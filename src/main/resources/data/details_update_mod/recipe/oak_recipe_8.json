@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_oak_planks"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_oak_pressure_plate",
+    "count": 16
+  }
+}

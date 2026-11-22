@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyJunglePlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PaleMossyJunglePlanks",
+      "",
+      "",
+      "CUSTOM:PaleMossyJunglePlanks",
+      "CUSTOM:PaleMossyJunglePlanks",
+      "",
+      "CUSTOM:PaleMossyJunglePlanks",
+      "CUSTOM:PaleMossyJunglePlanks",
+      "CUSTOM:PaleMossyJunglePlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyAzaleaStairs",
+    "name": "pale_mossy_jungle_stairs_recipe",
+    "namespace": "mod"
+  }
+}

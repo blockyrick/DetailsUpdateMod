@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence_gate",
+  "category": "redstone",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "details_update_mod:pale_mossy_birch_planks"
+  },
+  "result": {
+    "id": "details_update_mod:pale_mossy_birch_fence_gate",
+    "count": 1
+  }
+}

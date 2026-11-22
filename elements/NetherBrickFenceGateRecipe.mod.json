@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.NETHERBRICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.NETHERBRICK",
+      "Blocks.NETHER_BRICK",
+      "Items.NETHERBRICK",
+      "Items.NETHERBRICK",
+      "Blocks.NETHER_BRICK",
+      "Items.NETHERBRICK",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:NetherBrickFenceGate",
+    "name": "nether_brick_fence_gate_recipe",
+    "namespace": "mod"
+  }
+}

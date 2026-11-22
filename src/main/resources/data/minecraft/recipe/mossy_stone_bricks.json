@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:stone_bricks",
+    "b": "minecraft:moss_block"
+  },
+  "result": {
+    "id": "minecraft:mossy_stone_bricks",
+    "count": 8
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "details_update_mod:custom/dark_cryptic_vase",
+  "textures": {
+    "all": "details_update_mod:block/dark_cryptic_vase_top_one",
+    "particle": "details_update_mod:block/dark_cryptic_vase_top_one",
+    "0": "details_update_mod:block/dark_cryptic_vase_side",
+    "1": "details_update_mod:block/dark_cryptic_vase_top",
+    "3": "details_update_mod:block/dark_cryptic_vase_top_one"
+  }
+}

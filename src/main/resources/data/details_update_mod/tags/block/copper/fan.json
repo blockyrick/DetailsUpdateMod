@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:waxed_oxidized_copper_fan",
+    "details_update_mod:waxed_weathered_copper_fan",
+    "details_update_mod:waxed_exposed_copper_fan",
+    "details_update_mod:waxed_copper_fan"
+  ]
+}

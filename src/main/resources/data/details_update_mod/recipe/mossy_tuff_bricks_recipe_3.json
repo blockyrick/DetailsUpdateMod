@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:mossy_tuff_bricks",
+  "result": {
+    "id": "details_update_mod:mossy_tuff_bricks_wall",
+    "count": 1
+  }
+}

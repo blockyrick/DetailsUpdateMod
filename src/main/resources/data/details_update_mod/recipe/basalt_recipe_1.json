@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:polished_basalt"
+  },
+  "result": {
+    "id": "details_update_mod:polished_basalt_slab",
+    "count": 6
+  }
+}

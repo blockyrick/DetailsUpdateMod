@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:purple_stained_glass",
+  "result": {
+    "id": "details_update_mod:purple_stained_glass_stairs",
+    "count": 1
+  }
+}

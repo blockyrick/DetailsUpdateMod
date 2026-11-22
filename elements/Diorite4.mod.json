@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STONE#3"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:PolishedDioriteBricks",
+    "stoneCuttingReturnStack": "CUSTOM:PolishedDioriteBricksStairs",
+    "name": "diorite_4",
+    "namespace": "mod"
+  }
+}

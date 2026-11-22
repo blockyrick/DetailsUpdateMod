@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "CUSTOM:MossyMangrovePlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:MossyMangrovePlanks",
+      "Items.STICK",
+      "CUSTOM:MossyMangrovePlanks",
+      "CUSTOM:MossyMangrovePlanks",
+      "Items.STICK",
+      "CUSTOM:MossyMangrovePlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:MossyMangroveFence",
+    "name": "mangrove_recipe_5",
+    "namespace": "mod"
+  }
+}

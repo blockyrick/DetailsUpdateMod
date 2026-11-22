@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "details_update_mod:spooky_weeping_willow_planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "details_update_mod:spooky_weeping_willow_fence",
+    "count": 3
+  }
+}

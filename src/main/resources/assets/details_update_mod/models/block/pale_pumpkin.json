@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/pale_pumpkin_bottom",
+    "up": "details_update_mod:block/pale_pumpkin_top",
+    "north": "details_update_mod:block/pale_pumpkin",
+    "east": "details_update_mod:block/pale_pumpkin",
+    "south": "details_update_mod:block/pale_pumpkin",
+    "west": "details_update_mod:block/pale_pumpkin",
+    "particle": "details_update_mod:block/pale_pumpkin_bottom"
+  }
+}

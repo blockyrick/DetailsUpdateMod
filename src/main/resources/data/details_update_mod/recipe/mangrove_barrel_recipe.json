@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:mangrove_planks",
+    "b": "minecraft:mangrove_slab"
+  },
+  "result": {
+    "id": "details_update_mod:mangrove_barrel",
+    "count": 1
+  }
+}

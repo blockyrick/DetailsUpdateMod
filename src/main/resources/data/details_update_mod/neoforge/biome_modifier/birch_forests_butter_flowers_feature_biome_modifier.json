@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "birch_forest",
+    "old_growth_birch_forest"
+  ],
+  "features": "details_update_mod:birch_forests_butter_flowers_feature",
+  "step": "vegetal_decoration"
+}

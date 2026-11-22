@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "#c:sandstone/blocks"
+  ],
+  "result": {
+    "id": "details_update_mod:red_sandstone_button",
+    "count": 16
+  }
+}

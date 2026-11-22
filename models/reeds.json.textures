@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "marsh_reeds_base_leaves",
+        "1": "marsh_reeds_base_leaves_cats",
+        "missing": "marsh_reeds_base_leaves_cats"
+      },
+      "name": "default"
+    }
+  }
+}

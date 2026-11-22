@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.DARK_OAK_WOOD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.DARK_OAK_WOOD",
+      "Blocks.DARK_OAK_WOOD",
+      "Blocks.DARK_OAK_WOOD"
+    ],
+    "recipeReturnStack": "CUSTOM:DarkOakWoodSlab",
+    "name": "log_slab_recipe_22",
+    "namespace": "mod"
+  }
+}

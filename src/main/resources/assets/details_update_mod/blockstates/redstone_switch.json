@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,is_active=false,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_0"
+    },
+    "facing=north,is_active=true,mode=0": {
+      "model": "details_update_mod:block/redstone_switch_1"
+    },
+    "facing=north,is_active=true,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_2"
+    },
+    "facing=north,is_active=false,mode=0": {
+      "model": "details_update_mod:block/redstone_switch"
+    },
+    "facing=east,is_active=false,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_0",
+      "y": 90
+    },
+    "facing=east,is_active=true,mode=0": {
+      "model": "details_update_mod:block/redstone_switch_1",
+      "y": 90
+    },
+    "facing=east,is_active=true,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_2",
+      "y": 90
+    },
+    "facing=east,is_active=false,mode=0": {
+      "model": "details_update_mod:block/redstone_switch",
+      "y": 90
+    },
+    "facing=south,is_active=false,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_0",
+      "y": 180
+    },
+    "facing=south,is_active=true,mode=0": {
+      "model": "details_update_mod:block/redstone_switch_1",
+      "y": 180
+    },
+    "facing=south,is_active=true,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_2",
+      "y": 180
+    },
+    "facing=south,is_active=false,mode=0": {
+      "model": "details_update_mod:block/redstone_switch",
+      "y": 180
+    },
+    "facing=west,is_active=false,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_0",
+      "y": 270
+    },
+    "facing=west,is_active=true,mode=0": {
+      "model": "details_update_mod:block/redstone_switch_1",
+      "y": 270
+    },
+    "facing=west,is_active=true,mode=1": {
+      "model": "details_update_mod:block/redstone_switch_2",
+      "y": 270
+    },
+    "facing=west,is_active=false,mode=0": {
+      "model": "details_update_mod:block/redstone_switch",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/mangrove_planks",
+    "up": "details_update_mod:block/mangrove_planks",
+    "north": "details_update_mod:block/mangrove_bookshelf",
+    "east": "details_update_mod:block/mangrove_bookshelf",
+    "south": "details_update_mod:block/mangrove_bookshelf",
+    "west": "details_update_mod:block/mangrove_bookshelf",
+    "particle": "details_update_mod:block/mangrove_planks"
+  }
+}

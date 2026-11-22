@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "details_update_mod:the_crypt_of_the_pale_garden",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 8,
+    "separation": 4,
+    "salt": 1148192199
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossySandstoneBricks"
+    ],
+    "cookingBookCategory": "BLOCKS",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:PaleMossySandstoneBricks",
+    "stoneCuttingReturnStack": "CUSTOM:PaleMossySandstoneBricksWall",
+    "name": "sandstone_bricks_recipe_15",
+    "namespace": "mod"
+  }
+}

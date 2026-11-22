@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "red_glass_jar",
+        "1": "jar_inside"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_red_sandstone_bricks",
+    "bottom": "details_update_mod:block/mossy_red_sandstone_bricks",
+    "top": "details_update_mod:block/mossy_red_sandstone_bricks",
+    "side": "details_update_mod:block/mossy_red_sandstone_bricks"
+  }
+}

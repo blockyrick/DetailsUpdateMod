@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "birch_forest",
+    "old_growth_birch_forest"
+  ],
+  "spawners": {
+    "type": "details_update_mod:moobloom",
+    "weight": 64,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

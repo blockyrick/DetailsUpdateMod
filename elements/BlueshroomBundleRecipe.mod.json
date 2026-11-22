@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Items.LEATHER",
+      "CUSTOM:BlueshroomFibersStrings"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "EQUIPMENT",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:BlueshroomFibersStrings",
+      "",
+      "",
+      "Items.LEATHER",
+      ""
+    ],
+    "recipeReturnStack": "Items.BUNDLE",
+    "name": "blueshroom_bundle_recipe",
+    "namespace": "mod"
+  }
+}

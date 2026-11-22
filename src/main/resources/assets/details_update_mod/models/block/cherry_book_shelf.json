@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/cherry_planks",
+    "up": "details_update_mod:block/cherry_planks",
+    "north": "details_update_mod:block/cherry_bookshelf",
+    "east": "details_update_mod:block/cherry_bookshelf",
+    "south": "details_update_mod:block/cherry_bookshelf",
+    "west": "details_update_mod:block/cherry_bookshelf",
+    "particle": "details_update_mod:block/cherry_planks"
+  }
+}

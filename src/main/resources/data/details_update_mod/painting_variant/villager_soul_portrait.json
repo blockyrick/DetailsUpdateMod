@@ -1,0 +1,13 @@
+{
+  "asset_id": "details_update_mod:villager_soul_portrait",
+  "height": 2,
+  "width": 4,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.details_update_mod.villager_soul_portrait.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.details_update_mod.villager_soul_portrait.author"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyStoneBricks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:PaleMossyStoneBricks",
+    "stoneCuttingReturnStack": "CUSTOM:PaleMossyStoneBricksSlab",
+    "name": "pale_mossy_stone_bricks_recipe_2",
+    "namespace": "mod"
+  }
+}

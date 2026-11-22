@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "4": "brown_tinted_glowshroom_fibers_planks"
+      },
+      "name": "default"
+    }
+  }
+}

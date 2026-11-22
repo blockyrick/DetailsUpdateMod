@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "details_update_mod:block/cracked_dark_oak_slab"
+    },
+    "type=top": {
+      "model": "details_update_mod:block/cracked_dark_oak_slab_top"
+    },
+    "type=double": {
+      "model": "details_update_mod:block/cracked_dark_oak_slab_full"
+    }
+  }
+}

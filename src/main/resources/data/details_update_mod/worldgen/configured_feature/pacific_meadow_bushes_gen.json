@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "config": {
+            "to_place": {
+              "type": "minecraft:weighted_state_provider",
+              "entries": [
+                {
+                  "data": {
+                    "Name": "minecraft:bush"
+                  },
+                  "weight": 10
+                },
+                {
+                  "data": {
+                    "Name": "details_update_mod:wild_firefly_bush"
+                  },
+                  "weight": 6
+                },
+                {
+                  "data": {
+                    "Name": "details_update_mod:short_wild_firefly_bush"
+                  },
+                  "weight": 6
+                }
+              ]
+            }
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 64
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:trapezoid",
+              "plateau": 0,
+              "min": -8,
+              "max": 8
+            },
+            "y_spread": {
+              "type": "minecraft:trapezoid",
+              "plateau": 0,
+              "min": -3,
+              "max": 3
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

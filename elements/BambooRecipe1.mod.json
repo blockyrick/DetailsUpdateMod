@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STRIPPED_BAMBOO_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.STRIPPED_BAMBOO_BLOCK",
+      "",
+      "",
+      "Blocks.STRIPPED_BAMBOO_BLOCK",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:StrippedBambooWall",
+    "name": "bamboo_recipe_1",
+    "namespace": "mod"
+  }
+}

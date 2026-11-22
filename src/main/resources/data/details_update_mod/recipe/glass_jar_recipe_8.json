@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "details_update_mod:cork_bark",
+    "b": "minecraft:pink_stained_glass"
+  },
+  "result": {
+    "id": "details_update_mod:pink_stained_glass_jar",
+    "count": 4
+  }
+}

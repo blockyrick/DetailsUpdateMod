@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "details_update_mod:block/cork_oak_planks",
+    "particle": "details_update_mod:block/cork_oak_planks"
+  }
+}

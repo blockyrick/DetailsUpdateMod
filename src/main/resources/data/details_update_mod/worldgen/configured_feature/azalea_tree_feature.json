@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:tree",
+  "config": {
+    "below_trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:rooted_dirt"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:azalea_leaves"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "minecraft:flowering_azalea_leaves"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "details_update_mod:azalea_log"
+      }
+    },
+    "ignore_vines": false,
+    "foliage_placer": {
+      "type": "minecraft:random_spread_foliage_placer",
+      "radius": 3,
+      "offset": 0,
+      "foliage_height": 2,
+      "leaf_placement_attempts": 50
+    },
+    "trunk_placer": {
+      "type": "minecraft:bending_trunk_placer",
+      "base_height": 4,
+      "height_rand_a": 2,
+      "height_rand_b": 1,
+      "bend_length": {
+        "type": "uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      },
+      "min_height_for_leaves": 3
+    },
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 1,
+      "lower_size": 0,
+      "upper_size": 1
+    },
+    "decorators": [
+      {
+        "type": "minecraft:trunk_vine"
+      }
+    ]
+  }
+}

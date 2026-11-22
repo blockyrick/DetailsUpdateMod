@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "details_update_mod:block/short_wild_firefly_bush",
+    "particle": "details_update_mod:block/short_wild_firefly_bush"
+  }
+}

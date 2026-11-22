@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/potted_spring_birch_sapling",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flower_pot"
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:spring_birch_sapling"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "CUSTOM:OrangeTintedGlowshroomFibersPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:OrangeTintedGlowshroomFibersPlanks",
+      "Items.STICK",
+      "CUSTOM:OrangeTintedGlowshroomFibersPlanks",
+      "CUSTOM:OrangeTintedGlowshroomFibersPlanks",
+      "Items.STICK",
+      "CUSTOM:OrangeTintedGlowshroomFibersPlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:OrangeTintedGlowshroomFibersFence",
+    "name": "glowshroom_13",
+    "namespace": "mod"
+  }
+}

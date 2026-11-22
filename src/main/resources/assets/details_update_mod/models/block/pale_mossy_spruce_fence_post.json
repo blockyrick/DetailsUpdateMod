@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_post",
+  "textures": {
+    "texture": "details_update_mod:block/pale_mossy_spruce_planks",
+    "particle": "details_update_mod:block/pale_mossy_spruce_planks"
+  }
+}

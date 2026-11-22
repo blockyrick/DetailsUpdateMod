@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_orientable_trapdoor_open",
+  "textures": {
+    "texture": "details_update_mod:block/purple_tinted_blueshroom_fibers_trapdoor",
+    "particle": "details_update_mod:block/purple_tinted_blueshroom_fibers_trapdoor"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:spruce_planks",
+    "b": "minecraft:moss_block"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_spruce_planks",
+    "count": 8
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "oxided_copper_wall_lantern"
+      },
+      "name": "default"
+    }
+  }
+}

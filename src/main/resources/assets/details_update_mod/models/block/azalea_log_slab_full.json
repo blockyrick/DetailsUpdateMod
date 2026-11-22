@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/azalea_log_top",
+    "bottom": "details_update_mod:block/azalea_log_top",
+    "top": "details_update_mod:block/azalea_log_top",
+    "side": "details_update_mod:block/azalea_log"
+  }
+}

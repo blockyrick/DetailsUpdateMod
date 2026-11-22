@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PLANKS#4"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.PLANKS#4",
+      "Blocks.WOODEN_SLAB#4",
+      "Blocks.PLANKS#4",
+      "Blocks.PLANKS#4",
+      "",
+      "Blocks.PLANKS#4",
+      "Blocks.PLANKS#4",
+      "Blocks.WOODEN_SLAB#4",
+      "Blocks.PLANKS#4"
+    ],
+    "recipeReturnStack": "CUSTOM:AcaciaBarrel",
+    "name": "acacia_barrel_recipe",
+    "namespace": "mod"
+  }
+}

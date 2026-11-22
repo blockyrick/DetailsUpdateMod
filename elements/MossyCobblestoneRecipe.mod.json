@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.MOSS_BLOCK",
+      "Blocks.COBBLESTONE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.COBBLESTONE",
+      "Blocks.COBBLESTONE",
+      "Blocks.COBBLESTONE",
+      "Blocks.COBBLESTONE",
+      "Blocks.MOSS_BLOCK",
+      "Blocks.COBBLESTONE",
+      "Blocks.COBBLESTONE",
+      "Blocks.COBBLESTONE",
+      "Blocks.COBBLESTONE"
+    ],
+    "recipeReturnStack": "Blocks.MOSSY_COBBLESTONE",
+    "name": "mossy_cobblestone",
+    "namespace": "minecraft"
+  }
+}

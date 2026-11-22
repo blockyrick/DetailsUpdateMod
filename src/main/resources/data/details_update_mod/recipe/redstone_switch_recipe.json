@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " a ",
+    "bcd",
+    "eee"
+  ],
+  "key": {
+    "a": "minecraft:copper_nugget",
+    "b": "minecraft:quartz",
+    "c": "minecraft:redstone",
+    "d": "minecraft:lever",
+    "e": "minecraft:smooth_stone_slab"
+  },
+  "result": {
+    "id": "details_update_mod:redstone_switch",
+    "count": 3
+  }
+}

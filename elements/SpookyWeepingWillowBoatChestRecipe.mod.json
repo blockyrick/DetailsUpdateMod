@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CHEST",
+      "CUSTOM:SpookyWeepingWillowBoat"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.CHEST",
+      "",
+      "",
+      "CUSTOM:SpookyWeepingWillowBoat",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SpookyWeepingWillowBoatChest",
+    "name": "spooky_weeping_willow_boat_chest_recipe",
+    "namespace": "mod"
+  }
+}

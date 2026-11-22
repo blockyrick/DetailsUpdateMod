@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PALE_MOSS_BLOCK",
+      "CUSTOM:WindyWoodPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "Blocks.PALE_MOSS_BLOCK",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyWindyCypressPlanks",
+    "name": "pale_mossy_windy_cypress_planks_recipe",
+    "namespace": "mod"
+  }
+}

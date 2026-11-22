@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "4": "cork_oak_planks"
+      },
+      "name": "default"
+    }
+  }
+}

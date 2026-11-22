@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:WindyWoodPlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "",
+      "Items.STICK",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:WindyCypressSign",
+    "name": "windy_cypress_sign_recipe",
+    "namespace": "mod"
+  }
+}

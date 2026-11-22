@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PALE_OAK_PLANKS",
+      "Items.BOOK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.PALE_OAK_PLANKS",
+      "Blocks.PALE_OAK_PLANKS",
+      "Blocks.PALE_OAK_PLANKS",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Blocks.PALE_OAK_PLANKS",
+      "Blocks.PALE_OAK_PLANKS",
+      "Blocks.PALE_OAK_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleOakBookshelf",
+    "name": "pale_oak_book_shelf_recipe",
+    "namespace": "mod"
+  }
+}

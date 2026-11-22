@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/pale_mossy_smooth_basalt_bricks",
+    "bottom": "details_update_mod:block/pale_mossy_smooth_basalt_bricks",
+    "top": "details_update_mod:block/pale_mossy_smooth_basalt_bricks",
+    "side": "details_update_mod:block/pale_mossy_smooth_basalt_bricks"
+  }
+}

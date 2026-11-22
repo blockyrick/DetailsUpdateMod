@@ -1,0 +1,9 @@
+{
+  "parent": "details_update_mod:custom/iron_pipe",
+  "textures": {
+    "all": "details_update_mod:block/iron_pipe_base",
+    "particle": "details_update_mod:block/iron_plate",
+    "0": "details_update_mod:block/iron_pipe",
+    "3": "details_update_mod:block/iron_pipe_base"
+  }
+}

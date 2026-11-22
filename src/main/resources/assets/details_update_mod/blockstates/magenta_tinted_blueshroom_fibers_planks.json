@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "details_update_mod:block/magenta_tinted_blueshroom_fibers_planks"
+    },
+    "facing=east": {
+      "model": "details_update_mod:block/magenta_tinted_blueshroom_fibers_planks",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "details_update_mod:block/magenta_tinted_blueshroom_fibers_planks",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "details_update_mod:block/magenta_tinted_blueshroom_fibers_planks",
+      "y": 270
+    }
+  }
+}

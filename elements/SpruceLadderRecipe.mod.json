@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "Blocks.PLANKS#1"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.STICK",
+      "",
+      "Items.STICK",
+      "Items.STICK",
+      "Blocks.WOODEN_SLAB#1",
+      "Items.STICK",
+      "Items.STICK",
+      "",
+      "Items.STICK"
+    ],
+    "recipeReturnStack": "CUSTOM:SpruceLadder",
+    "name": "spruce_ladder_recipe",
+    "namespace": "mod"
+  }
+}

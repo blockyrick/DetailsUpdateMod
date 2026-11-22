@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/chiseled_copper",
+    "up": "details_update_mod:block/chiseled_copper",
+    "north": "details_update_mod:block/copper_fan",
+    "east": "details_update_mod:block/chiseled_copper",
+    "south": "details_update_mod:block/chiseled_copper",
+    "west": "details_update_mod:block/chiseled_copper",
+    "particle": "details_update_mod:block/chiseled_copper"
+  }
+}

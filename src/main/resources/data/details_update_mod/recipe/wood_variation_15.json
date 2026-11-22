@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:stripped_acacia_wood"
+  },
+  "result": {
+    "id": "details_update_mod:stripped_acacia_wood_slab",
+    "count": 6
+  }
+}

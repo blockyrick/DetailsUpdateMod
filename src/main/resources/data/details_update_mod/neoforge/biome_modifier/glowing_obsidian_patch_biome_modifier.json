@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "nether_wastes",
+  "features": "details_update_mod:glowing_obsidian_patch",
+  "step": "underground_decoration"
+}

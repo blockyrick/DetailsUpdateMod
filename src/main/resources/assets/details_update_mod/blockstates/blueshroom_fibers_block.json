@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "grown=1": {
+      "model": "details_update_mod:block/blueshroom_fibers_block_0"
+    },
+    "grown=0": {
+      "model": "details_update_mod:block/blueshroom_fibers_block"
+    }
+  }
+}

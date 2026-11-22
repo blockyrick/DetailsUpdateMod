@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:polished_granite"
+  ],
+  "result": {
+    "id": "details_update_mod:polished_granite_button",
+    "count": 16
+  }
+}

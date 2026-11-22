@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.MANGROVE_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.MANGROVE_PLANKS",
+      "Blocks.MANGROVE_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyMangrovePlanks",
+    "name": "pale_mossy_mangrove_planks_recipe",
+    "namespace": "mod"
+  }
+}

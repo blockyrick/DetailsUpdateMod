@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:WindyLog"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:WindyLog",
+      "",
+      "",
+      "CUSTOM:WindyLog",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:WindyLogWall",
+    "name": "wood_wall_22",
+    "namespace": "mod"
+  }
+}

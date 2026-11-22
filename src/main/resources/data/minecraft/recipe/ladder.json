@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a a",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "minecraft:oak_slab"
+  },
+  "result": {
+    "id": "minecraft:ladder",
+    "count": 6
+  }
+}

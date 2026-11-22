@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "waxed_weathered_copper_pipe",
+        "3": "waxed_weathered_copper_pipe_base"
+      },
+      "name": "default"
+    }
+  }
+}

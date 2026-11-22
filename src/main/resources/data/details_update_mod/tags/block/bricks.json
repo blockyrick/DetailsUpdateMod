@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:polished_blackstone_bricks",
+    "details_update_mod:sandstone_bricks",
+    "details_update_mod:red_sandstone_bricks",
+    "minecraft:tuff_bricks",
+    "minecraft:resin_bricks",
+    "minecraft:end_stone_bricks",
+    "details_update_mod:polished_diorite_bricks",
+    "minecraft:deepslate_bricks",
+    "details_update_mod:polished_andesite_bricks",
+    "minecraft:nether_bricks",
+    "minecraft:stone_bricks",
+    "details_update_mod:charred_bricks",
+    "details_update_mod:polished_granite_bricks"
+  ]
+}

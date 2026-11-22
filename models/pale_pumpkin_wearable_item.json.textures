@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pale_pumpkin_layer_1"
+      },
+      "name": "default"
+    }
+  }
+}

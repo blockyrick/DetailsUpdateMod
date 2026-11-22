@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "red_sand_path"
+      },
+      "name": "default"
+    }
+  }
+}

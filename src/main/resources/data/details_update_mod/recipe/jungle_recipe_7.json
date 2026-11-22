@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_jungle_planks"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_jungle_pressure_plate",
+    "count": 16
+  }
+}

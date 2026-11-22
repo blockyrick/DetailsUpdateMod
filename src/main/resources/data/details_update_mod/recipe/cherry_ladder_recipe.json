@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "minecraft:cherry_slab"
+  },
+  "result": {
+    "id": "details_update_mod:cherry_ladder",
+    "count": 6
+  }
+}

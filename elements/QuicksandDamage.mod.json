@@ -1,0 +1,12 @@
+{
+  "_fv": 89,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.049999999999999996,
+    "scaling": "always",
+    "effects": "hurt",
+    "normalDeathMessage": "%1$s couldn't escape the quicksands!",
+    "itemDeathMessage": "%1$s was killed by %2$s using %3$s",
+    "playerDeathMessage": "%1$s got stuck in the quicksands and died whilst trying to escape %2$s"
+  }
+}

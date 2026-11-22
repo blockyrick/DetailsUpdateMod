@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a a",
+    " b ",
+    "a a"
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "details_update_mod:iron_plate_grate",
+    "count": 4
+  }
+}

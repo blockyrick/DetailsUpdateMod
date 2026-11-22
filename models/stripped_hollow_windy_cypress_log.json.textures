@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "stripped_windy_log",
+        "1": "stripped_windy_log_top",
+        "missing": "stripped_windy_log"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 5
+  },
+  "additional_wants": {
+    "id": "minecraft:shears"
+  },
+  "gives": {
+    "id": "details_update_mod:glowshroom_fungus",
+    "count": 3
+  },
+  "max_uses": 10,
+  "xp": 5,
+  "reputation_discount": 0.05
+}

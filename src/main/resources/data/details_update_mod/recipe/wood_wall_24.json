@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:pale_oak_log",
+    "minecraft:pale_oak_log"
+  ],
+  "result": {
+    "id": "details_update_mod:pale_oak_log_wall",
+    "count": 8
+  }
+}

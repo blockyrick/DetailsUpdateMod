@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "abb",
+    "ccc",
+    "bba"
+  ],
+  "key": {
+    "a": "minecraft:sugar",
+    "b": "minecraft:wheat",
+    "c": "minecraft:apple"
+  },
+  "result": {
+    "id": "details_update_mod:apple_strudel",
+    "count": 2
+  }
+}

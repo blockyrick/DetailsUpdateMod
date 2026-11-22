@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:granite"
+  },
+  "result": {
+    "id": "details_update_mod:granite_pressure_plate",
+    "count": 16
+  }
+}

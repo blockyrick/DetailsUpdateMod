@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/cork_oak_ladder",
+  "textures": {
+    "all": "details_update_mod:block/cork_oak_ladder",
+    "particle": "details_update_mod:block/cork_oak_ladder",
+    "0": "details_update_mod:block/cork_oak_ladder"
+  }
+}

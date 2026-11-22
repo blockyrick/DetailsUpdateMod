@@ -1,0 +1,25 @@
+{
+  "_fv": 89,
+  "_type": "particle",
+  "definition": {
+    "texture": "dust_puff",
+    "animate": true,
+    "frameDuration": 1,
+    "width": 0.30000000000000004,
+    "height": 0.30000000000000004,
+    "scale": {
+      "fixedValue": 0.8
+    },
+    "fixedScale": false,
+    "speedFactor": -0.1,
+    "gravity": -0.19999999999999998,
+    "maxAge": 16,
+    "maxAgeDiff": 2,
+    "angularVelocity": 0.060000000000000005,
+    "angularAcceleration": 0.01,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": false,
+    "renderType": "OPAQUE"
+  }
+}

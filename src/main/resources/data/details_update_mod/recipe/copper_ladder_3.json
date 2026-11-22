@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:waxed_oxidized_copper",
+  "result": {
+    "id": "details_update_mod:waxed_oxidized_copper_ladder",
+    "count": 6
+  }
+}

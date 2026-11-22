@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:potted_spring_birch_sapling",
+    "details_update_mod:potted_elanofthe_nether",
+    "details_update_mod:potted_cork_oak_sapling",
+    "details_update_mod:potted_golden_birch_sapling",
+    "details_update_mod:potted_spooky_sapling",
+    "details_update_mod:potted_pacific_birch_sapling",
+    "details_update_mod:potted_grown_blueshroom_fibers",
+    "details_update_mod:potted_blueshroom_fibers",
+    "details_update_mod:potted_blueshroom",
+    "details_update_mod:potted_windy_cypress_sapling",
+    "details_update_mod:potted_snowdrop_flower",
+    "details_update_mod:potted_glowing_cave_mushrooms",
+    "details_update_mod:potted_glowshroom",
+    "details_update_mod:potted_butter_flower",
+    "details_update_mod:potted_grown_glowshroom_fibers",
+    "details_update_mod:potted_glowshroom_fibers"
+  ]
+}

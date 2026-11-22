@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:polished_stone",
+  "result": {
+    "id": "details_update_mod:polished_stone_slab",
+    "count": 2
+  }
+}

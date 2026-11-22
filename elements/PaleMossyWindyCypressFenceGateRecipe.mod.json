@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyWindyCypressPlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.STICK",
+      "CUSTOM:PaleMossyWindyCypressPlanks",
+      "Items.STICK",
+      "Items.STICK",
+      "CUSTOM:PaleMossyWindyCypressPlanks",
+      "Items.STICK",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyWindyCypressFenceGate",
+    "name": "pale_mossy_windy_cypress_fence_gate_recipe",
+    "namespace": "mod"
+  }
+}

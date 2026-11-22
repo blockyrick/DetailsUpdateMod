@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "mangrove_swamp",
+  "features": "details_update_mod:mud_slab_generation",
+  "step": "top_layer_modification"
+}

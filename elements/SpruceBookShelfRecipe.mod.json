@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PLANKS#1",
+      "Items.BOOK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.PLANKS#1",
+      "Blocks.PLANKS#1",
+      "Blocks.PLANKS#1",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Blocks.PLANKS#1",
+      "Blocks.PLANKS#1",
+      "Blocks.PLANKS#1"
+    ],
+    "recipeReturnStack": "CUSTOM:SpruceBookShelf",
+    "name": "spruce_book_shelf_recipe",
+    "namespace": "mod"
+  }
+}

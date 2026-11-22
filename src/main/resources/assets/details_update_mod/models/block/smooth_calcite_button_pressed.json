@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_pressed",
+  "textures": {
+    "texture": "details_update_mod:block/polished_calcite",
+    "particle": "details_update_mod:block/polished_calcite"
+  }
+}

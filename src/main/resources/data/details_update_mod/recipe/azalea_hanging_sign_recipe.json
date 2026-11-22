@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bbb",
+    "bbb"
+  ],
+  "key": {
+    "a": "minecraft:iron_chain",
+    "b": "details_update_mod:stripped_azalea_log"
+  },
+  "result": {
+    "id": "details_update_mod:azalea_hanging_sign",
+    "count": 3
+  }
+}

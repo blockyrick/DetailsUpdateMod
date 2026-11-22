@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "rotation=0": {
+      "model": "details_update_mod:block/placed_writable_book_0"
+    },
+    "rotation=1": {
+      "model": "details_update_mod:block/placed_writable_book_1"
+    },
+    "rotation=2": {
+      "model": "details_update_mod:block/placed_writable_book_2"
+    },
+    "rotation=3": {
+      "model": "details_update_mod:block/placed_writable_book_3"
+    }
+  }
+}

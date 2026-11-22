@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "copper_fan",
+        "1": "chiseled_copper",
+        "2": "fan_wind"
+      },
+      "name": "default"
+    }
+  }
+}

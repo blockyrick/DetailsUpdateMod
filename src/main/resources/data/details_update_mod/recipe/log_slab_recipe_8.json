@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:mangrove_log"
+  },
+  "result": {
+    "id": "details_update_mod:mangrove_log_slab",
+    "count": 6
+  }
+}

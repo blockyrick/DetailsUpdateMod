@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/spruce_needles_3",
+  "textures": {
+    "all": "details_update_mod:block/spruce_needles_3",
+    "particle": "details_update_mod:block/spruce_needles",
+    "0": "details_update_mod:block/spruce_needles_3"
+  }
+}

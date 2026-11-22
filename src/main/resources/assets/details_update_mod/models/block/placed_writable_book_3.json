@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/placed_book",
+  "textures": {
+    "all": "details_update_mod:block/placed_book",
+    "particle": "details_update_mod:block/placed_book",
+    "0": "details_update_mod:block/placed_book"
+  }
+}

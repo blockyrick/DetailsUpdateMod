@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "redstone_switch_and_on",
+        "1": "redstone_switch_bottom",
+        "2": "lever"
+      },
+      "name": "default"
+    }
+  }
+}

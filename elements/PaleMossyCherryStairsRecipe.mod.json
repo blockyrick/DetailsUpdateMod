@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyCherryPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PaleMossyCherryPlanks",
+      "",
+      "",
+      "CUSTOM:PaleMossyCherryPlanks",
+      "CUSTOM:PaleMossyCherryPlanks",
+      "",
+      "CUSTOM:PaleMossyCherryPlanks",
+      "CUSTOM:PaleMossyCherryPlanks",
+      "CUSTOM:PaleMossyCherryPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyCherryStairs",
+    "name": "pale_mossy_cherry_stairs_recipe",
+    "namespace": "mod"
+  }
+}

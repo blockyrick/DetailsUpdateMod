@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Items.HONEYCOMB",
+      "CUSTOM:CrystalizedHoney"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.HONEYCOMB",
+      "Items.HONEYCOMB",
+      "Items.HONEYCOMB",
+      "CUSTOM:CrystalizedHoney",
+      "CUSTOM:CrystalizedHoney",
+      "CUSTOM:CrystalizedHoney",
+      "Items.HONEYCOMB",
+      "Items.HONEYCOMB",
+      "Items.HONEYCOMB"
+    ],
+    "recipeReturnStack": "CUSTOM:WaxBlock",
+    "name": "wax_block_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "details_update_mod:custom/yellow_fireflies_glass_jar_hanging",
+  "textures": {
+    "all": "details_update_mod:block/yellow_glass_jar",
+    "particle": "details_update_mod:block/yellow_glass_jar",
+    "0": "details_update_mod:block/yellow_glass_jar",
+    "1": "details_update_mod:block/jar_inside"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/spooky_weeping_willow_pressure_plate",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:spooky_weeping_willow_pressure_plate"
+        }
+      ]
+    }
+  ]
+}

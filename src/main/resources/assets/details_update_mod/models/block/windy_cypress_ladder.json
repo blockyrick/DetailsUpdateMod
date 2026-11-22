@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/windy_ladder",
+  "textures": {
+    "all": "details_update_mod:block/windy_ladder",
+    "particle": "details_update_mod:block/windy_ladder",
+    "1": "details_update_mod:block/windy_ladder"
+  }
+}

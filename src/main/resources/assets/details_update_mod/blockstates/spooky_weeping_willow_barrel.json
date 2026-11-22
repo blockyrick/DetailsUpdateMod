@@ -1,0 +1,110 @@
+{
+  "variants": {
+    "face=floor,facing=north,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0"
+    },
+    "face=floor,facing=north,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel"
+    },
+    "face=floor,facing=east,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "y": 90
+    },
+    "face=floor,facing=east,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "y": 90
+    },
+    "face=floor,facing=south,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "y": 180
+    },
+    "face=floor,facing=south,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "y": 180
+    },
+    "face=floor,facing=west,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "y": 270
+    },
+    "face=floor,facing=west,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "y": 270
+    },
+    "face=wall,facing=north,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 90
+    },
+    "face=wall,facing=north,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 90
+    },
+    "face=wall,facing=east,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 90,
+      "y": 90
+    },
+    "face=wall,facing=east,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 90,
+      "y": 90
+    },
+    "face=wall,facing=south,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 90,
+      "y": 180
+    },
+    "face=wall,facing=south,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 90,
+      "y": 180
+    },
+    "face=wall,facing=west,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 90,
+      "y": 270
+    },
+    "face=wall,facing=west,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 90,
+      "y": 270
+    },
+    "face=ceiling,facing=north,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 180,
+      "y": 180
+    },
+    "face=ceiling,facing=north,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 180,
+      "y": 180
+    },
+    "face=ceiling,facing=east,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 180,
+      "y": 270
+    },
+    "face=ceiling,facing=east,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 180,
+      "y": 270
+    },
+    "face=ceiling,facing=south,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 180
+    },
+    "face=ceiling,facing=south,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 180
+    },
+    "face=ceiling,facing=west,barrel_open=1": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel_0",
+      "x": 180,
+      "y": 90
+    },
+    "face=ceiling,facing=west,barrel_open=0": {
+      "model": "details_update_mod:block/spooky_weeping_willow_barrel",
+      "x": 180,
+      "y": 90
+    }
+  }
+}

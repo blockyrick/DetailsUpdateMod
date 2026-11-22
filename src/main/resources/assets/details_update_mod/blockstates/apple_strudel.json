@@ -1,0 +1,94 @@
+{
+  "variants": {
+    "facing=north,eaten=1": {
+      "model": "details_update_mod:block/apple_strudel_0"
+    },
+    "facing=north,eaten=2": {
+      "model": "details_update_mod:block/apple_strudel_1"
+    },
+    "facing=north,eaten=3": {
+      "model": "details_update_mod:block/apple_strudel_2"
+    },
+    "facing=north,eaten=4": {
+      "model": "details_update_mod:block/apple_strudel_3"
+    },
+    "facing=north,eaten=5": {
+      "model": "details_update_mod:block/apple_strudel_4"
+    },
+    "facing=north,eaten=0": {
+      "model": "details_update_mod:block/apple_strudel"
+    },
+    "facing=east,eaten=1": {
+      "model": "details_update_mod:block/apple_strudel_0",
+      "y": 90
+    },
+    "facing=east,eaten=2": {
+      "model": "details_update_mod:block/apple_strudel_1",
+      "y": 90
+    },
+    "facing=east,eaten=3": {
+      "model": "details_update_mod:block/apple_strudel_2",
+      "y": 90
+    },
+    "facing=east,eaten=4": {
+      "model": "details_update_mod:block/apple_strudel_3",
+      "y": 90
+    },
+    "facing=east,eaten=5": {
+      "model": "details_update_mod:block/apple_strudel_4",
+      "y": 90
+    },
+    "facing=east,eaten=0": {
+      "model": "details_update_mod:block/apple_strudel",
+      "y": 90
+    },
+    "facing=south,eaten=1": {
+      "model": "details_update_mod:block/apple_strudel_0",
+      "y": 180
+    },
+    "facing=south,eaten=2": {
+      "model": "details_update_mod:block/apple_strudel_1",
+      "y": 180
+    },
+    "facing=south,eaten=3": {
+      "model": "details_update_mod:block/apple_strudel_2",
+      "y": 180
+    },
+    "facing=south,eaten=4": {
+      "model": "details_update_mod:block/apple_strudel_3",
+      "y": 180
+    },
+    "facing=south,eaten=5": {
+      "model": "details_update_mod:block/apple_strudel_4",
+      "y": 180
+    },
+    "facing=south,eaten=0": {
+      "model": "details_update_mod:block/apple_strudel",
+      "y": 180
+    },
+    "facing=west,eaten=1": {
+      "model": "details_update_mod:block/apple_strudel_0",
+      "y": 270
+    },
+    "facing=west,eaten=2": {
+      "model": "details_update_mod:block/apple_strudel_1",
+      "y": 270
+    },
+    "facing=west,eaten=3": {
+      "model": "details_update_mod:block/apple_strudel_2",
+      "y": 270
+    },
+    "facing=west,eaten=4": {
+      "model": "details_update_mod:block/apple_strudel_3",
+      "y": 270
+    },
+    "facing=west,eaten=5": {
+      "model": "details_update_mod:block/apple_strudel_4",
+      "y": 270
+    },
+    "facing=west,eaten=0": {
+      "model": "details_update_mod:block/apple_strudel",
+      "y": 270
+    }
+  }
+}

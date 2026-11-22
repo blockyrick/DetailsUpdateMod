@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:gravel_layer"
+  ],
+  "result": {
+    "id": "minecraft:gravel",
+    "count": 1
+  }
+}

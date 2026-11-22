@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:WhiteStainedGlassSlab"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:WhiteStainedGlassSlab",
+      "CUSTOM:WhiteStainedGlassSlab",
+      "CUSTOM:WhiteStainedGlassSlab"
+    ],
+    "recipeReturnStack": "CUSTOM:WhiteStainedGlassDoor",
+    "name": "glass_trapdoor_recipe_16",
+    "namespace": "mod"
+  }
+}

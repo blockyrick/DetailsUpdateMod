@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:acacia_log",
+        "1": "minecraft:acacia_log_top",
+        "2": "minecraft:stripped_acacia_log"
+      }
+    }
+  }
+}

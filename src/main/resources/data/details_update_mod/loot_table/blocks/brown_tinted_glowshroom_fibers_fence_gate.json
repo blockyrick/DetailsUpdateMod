@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/brown_tinted_glowshroom_fibers_fence_gate",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:brown_tinted_glowshroom_fibers_fence_gate"
+        }
+      ]
+    }
+  ]
+}

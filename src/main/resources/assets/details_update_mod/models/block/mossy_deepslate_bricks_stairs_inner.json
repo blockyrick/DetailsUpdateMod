@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_deepslate_bricks",
+    "bottom": "details_update_mod:block/mossy_deepslate_bricks",
+    "top": "details_update_mod:block/mossy_deepslate_bricks",
+    "side": "details_update_mod:block/mossy_deepslate_bricks"
+  }
+}

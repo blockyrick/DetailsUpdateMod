@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:cherry_log",
+        "1": "minecraft:cherry_log_top",
+        "2": "minecraft:stripped_cherry_log"
+      }
+    }
+  }
+}

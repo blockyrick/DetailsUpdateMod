@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.DIRT#0",
+      "Items.GOLD_NUGGET"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Items.GOLD_NUGGET",
+      "Blocks.DIRT#0",
+      "Items.GOLD_NUGGET",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:DirtGoldCluster",
+    "name": "dirt_gold_cluster_recipe",
+    "namespace": "mod"
+  }
+}

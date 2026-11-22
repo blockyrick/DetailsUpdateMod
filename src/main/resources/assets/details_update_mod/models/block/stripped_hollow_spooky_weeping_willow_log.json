@@ -1,0 +1,10 @@
+{
+  "parent": "details_update_mod:custom/stripped_hollow_spooky_weeping_willow_log",
+  "textures": {
+    "all": "details_update_mod:block/stripped_spooky_weeping_willow_log",
+    "particle": "details_update_mod:block/stripped_spooky_weeping_willow_log",
+    "0": "details_update_mod:block/stripped_spooky_weeping_willow_log",
+    "1": "details_update_mod:block/stripped_spooky_weeping_willow_log_top",
+    "missing": "details_update_mod:block/stripped_spooky_weeping_willow_log"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:gravel_path",
+    "details_update_mod:sand_path",
+    "details_update_mod:coarse_dirt_slab",
+    "details_update_mod:mud_slab",
+    "details_update_mod:gravel_layer",
+    "details_update_mod:red_sand_layer",
+    "details_update_mod:dirt_gold_cluster",
+    "details_update_mod:dirt_slab",
+    "details_update_mod:red_sand_path",
+    "details_update_mod:sand_layer",
+    "details_update_mod:snow_path",
+    "details_update_mod:quicksand",
+    "details_update_mod:dirt_hole"
+  ]
+}

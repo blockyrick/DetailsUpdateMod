@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:sandstone_bricks",
+    "b": "minecraft:pale_moss_block"
+  },
+  "result": {
+    "id": "details_update_mod:pale_mossy_sandstone_bricks",
+    "count": 8
+  }
+}

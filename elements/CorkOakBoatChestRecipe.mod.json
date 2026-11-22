@@ -1,0 +1,33 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:CorkOakPlanks",
+      "CUSTOM:CorkOakBoat",
+      "Blocks.CHEST"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.CHEST",
+      "",
+      "",
+      "CUSTOM:CorkOakBoat",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:CorkOakBoatChest",
+    "name": "cork_oak_boat_chest_recipe",
+    "namespace": "mod"
+  }
+}

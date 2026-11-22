@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/blueshroom_stem",
+    "bottom": "details_update_mod:block/blueshroom_stem",
+    "top": "details_update_mod:block/blueshroom_stem",
+    "side": "details_update_mod:block/blueshroom_stem"
+  }
+}

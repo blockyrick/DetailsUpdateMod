@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "details_update_mod:block/orange_tinted_glowshroom_fibers_planks"
+    },
+    "facing=east": {
+      "model": "details_update_mod:block/orange_tinted_glowshroom_fibers_planks",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "details_update_mod:block/orange_tinted_glowshroom_fibers_planks",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "details_update_mod:block/orange_tinted_glowshroom_fibers_planks",
+      "y": 270
+    }
+  }
+}

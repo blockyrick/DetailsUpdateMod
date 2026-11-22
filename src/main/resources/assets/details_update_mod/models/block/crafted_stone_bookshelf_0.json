@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/stone_bookshelf_bottom",
+    "up": "details_update_mod:block/stone_bookshelf_top",
+    "north": "details_update_mod:block/stone_bookshelf_variant_1",
+    "east": "details_update_mod:block/stone_bookshelf_side",
+    "south": "details_update_mod:block/stone_bookshelf_side",
+    "west": "details_update_mod:block/stone_bookshelf_side",
+    "particle": "details_update_mod:block/stone_bookshelf_bottom"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "minecraft:block/warped_stem_top",
+    "bottom": "minecraft:block/warped_stem_top",
+    "top": "minecraft:block/warped_stem_top",
+    "side": "minecraft:block/warped_stem"
+  }
+}

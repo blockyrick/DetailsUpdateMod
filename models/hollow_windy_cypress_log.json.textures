@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "windy_cypress_log",
+        "1": "windy_cypress_log_top",
+        "2": "stripped_windy_log"
+      }
+    }
+  }
+}

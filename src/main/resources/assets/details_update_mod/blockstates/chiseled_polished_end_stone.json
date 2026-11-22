@@ -1,0 +1,43 @@
+{
+  "variants": {
+    "design=1": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_0"
+    },
+    "design=2": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_1"
+    },
+    "design=3": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_2"
+    },
+    "design=4": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_3"
+    },
+    "design=5": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_4"
+    },
+    "design=6": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_5"
+    },
+    "design=7": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_6"
+    },
+    "design=8": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_7"
+    },
+    "design=9": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_8"
+    },
+    "design=10": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_9"
+    },
+    "design=11": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_10"
+    },
+    "design=12": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone_11"
+    },
+    "design=0": {
+      "model": "details_update_mod:block/chiseled_polished_end_stone"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/gravel_layer_5",
+  "textures": {
+    "all": "minecraft:block/gravel",
+    "particle": "minecraft:block/gravel",
+    "0": "minecraft:block/gravel"
+  }
+}

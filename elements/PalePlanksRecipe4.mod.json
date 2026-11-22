@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyOakPlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PaleMossyOakPlanks",
+      "Items.STICK",
+      "CUSTOM:PaleMossyOakPlanks",
+      "CUSTOM:PaleMossyOakPlanks",
+      "Items.STICK",
+      "CUSTOM:PaleMossyOakPlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyOakFence",
+    "name": "pale_planks_recipe_4",
+    "namespace": "mod"
+  }
+}

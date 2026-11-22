@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:smooth_basalt_bricks",
+    "details_update_mod:corrupted_deepslate_bricks",
+    "details_update_mod:cracked_polished_granite_bricks",
+    "minecraft:tuff_bricks",
+    "details_update_mod:mossy_polished_andesite_bricks",
+    "minecraft:end_stone_bricks",
+    "details_update_mod:polished_diorite_bricks",
+    "details_update_mod:mossy_polished_granite_bricks",
+    "details_update_mod:cracked_mud_bricks",
+    "details_update_mod:cracked_tuff_bricks",
+    "details_update_mod:polished_andesite_bricks",
+    "details_update_mod:pale_mossy_smooth_basalt_bricks",
+    "details_update_mod:pale_mossy_stone_bricks",
+    "minecraft:stone_bricks",
+    "details_update_mod:mossy_polished_diorite_bricks",
+    "details_update_mod:mossy_smooth_basalt_bricks",
+    "details_update_mod:cracked_polished_andesite_bricks",
+    "details_update_mod:pale_mossy_polished_diorite_bricks",
+    "details_update_mod:mossy_deepslate_bricks",
+    "details_update_mod:pale_mossy_polished_andesite_bricks",
+    "minecraft:deepslate_bricks",
+    "details_update_mod:voided_end_stone_bricks",
+    "details_update_mod:pale_mossy_deepslate_bricks",
+    "details_update_mod:pale_mossy_polished_granite_bricks",
+    "details_update_mod:pale_mossy_end_stone_bricks",
+    "details_update_mod:cracked_polished_diorite_bricks",
+    "details_update_mod:polished_granite_bricks"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "bdb"
+  ],
+  "key": {
+    "a": "details_update_mod:azalea_planks",
+    "b": "minecraft:cobbled_deepslate",
+    "c": "minecraft:iron_ingot",
+    "d": "minecraft:redstone"
+  },
+  "result": {
+    "id": "minecraft:piston",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/snow_path",
+  "textures": {
+    "all": "details_update_mod:block/snow_path",
+    "particle": "details_update_mod:block/snow_path",
+    "0": "details_update_mod:block/snow_path"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/tinted_cross",
+  "textures": {
+    "cross": "details_update_mod:block/fireflies_bush_texture_model",
+    "particle": "details_update_mod:block/fireflies_bush_texture_model"
+  }
+}

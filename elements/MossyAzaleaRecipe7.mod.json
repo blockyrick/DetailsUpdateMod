@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyAzaleaPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:MossyAzaleaPlanks",
+      "CUSTOM:MossyAzaleaPlanks",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:MossyAzaleaPressurePlate",
+    "name": "mossy_azalea_recipe_7",
+    "namespace": "mod"
+  }
+}

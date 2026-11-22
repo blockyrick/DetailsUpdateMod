@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "details_update_mod:block/cracked_crimson_planks",
+    "particle": "details_update_mod:block/cracked_crimson_planks"
+  }
+}

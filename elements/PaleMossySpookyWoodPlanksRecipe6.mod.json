@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossySpookyWeepingWillowPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:PaleMossySpookyWeepingWillowPlanks",
+      "CUSTOM:PaleMossySpookyWeepingWillowPlanks",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossySpookyWeepingWillowPressurePlate",
+    "name": "pale_mossy_spooky_wood_planks_recipe_6",
+    "namespace": "mod"
+  }
+}

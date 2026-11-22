@@ -1,0 +1,14 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "Boat",
+    "name": "Windy Cypress Boat",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "CUSTOM:Miscellaneous"
+    ],
+    "entityTexture": "windy_wood_boat",
+    "itemTexture": "windy_wood_boat"
+  }
+}

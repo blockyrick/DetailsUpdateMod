@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.BRICK_BLOCK",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.BRICK_BLOCK",
+      "Blocks.BRICK_BLOCK",
+      "Blocks.BRICK_BLOCK",
+      "Blocks.BRICK_BLOCK",
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.BRICK_BLOCK",
+      "Blocks.BRICK_BLOCK",
+      "Blocks.BRICK_BLOCK",
+      "Blocks.BRICK_BLOCK"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyBricks",
+    "name": "pale_mossy_bricks_recipe",
+    "namespace": "mod"
+  }
+}

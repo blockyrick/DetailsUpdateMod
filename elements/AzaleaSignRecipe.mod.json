@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:AzaleaPlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:AzaleaPlanks",
+      "CUSTOM:AzaleaPlanks",
+      "CUSTOM:AzaleaPlanks",
+      "CUSTOM:AzaleaPlanks",
+      "CUSTOM:AzaleaPlanks",
+      "CUSTOM:AzaleaPlanks",
+      "",
+      "Items.STICK",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:AzaleaSign",
+    "name": "azalea_sign_recipe",
+    "namespace": "mod"
+  }
+}

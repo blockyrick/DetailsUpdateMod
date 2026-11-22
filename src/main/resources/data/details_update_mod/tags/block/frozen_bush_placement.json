@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:podzol",
+    "minecraft:grass_block",
+    "minecraft:snow_block",
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt",
+    "minecraft:pale_moss_block",
+    "minecraft:packed_ice",
+    "minecraft:moss_block"
+  ]
+}

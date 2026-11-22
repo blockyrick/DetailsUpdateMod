@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:birch_planks",
+    "b": "minecraft:book"
+  },
+  "result": {
+    "id": "details_update_mod:birch_book_shelf",
+    "count": 1
+  }
+}

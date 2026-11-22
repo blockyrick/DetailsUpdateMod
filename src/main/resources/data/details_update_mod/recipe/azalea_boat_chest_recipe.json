@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:chest",
+    "b": "details_update_mod:azalea_boat"
+  },
+  "result": {
+    "id": "details_update_mod:azalea_boat_chest",
+    "count": 1
+  }
+}

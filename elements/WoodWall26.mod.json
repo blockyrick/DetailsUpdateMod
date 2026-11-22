@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:StrippedCorkOakLog"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:StrippedCorkOakLog",
+      "",
+      "",
+      "CUSTOM:StrippedCorkOakLog",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:StrippedCorkOakLogWall",
+    "name": "wood_wall_26",
+    "namespace": "mod"
+  }
+}

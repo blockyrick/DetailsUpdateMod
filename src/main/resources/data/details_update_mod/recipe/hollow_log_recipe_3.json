@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:birch_log",
+  "result": {
+    "id": "details_update_mod:hollow_birch_log",
+    "count": 1
+  }
+}

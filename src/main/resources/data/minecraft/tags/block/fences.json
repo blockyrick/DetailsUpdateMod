@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:light_blue_concrete_fence",
+    "details_update_mod:waxed_copper_fence",
+    "details_update_mod:blue_concrete_fence",
+    "details_update_mod:black_concrete_fence",
+    "details_update_mod:cyan_concrete_fence",
+    "details_update_mod:waxed_exposed_copper_fence",
+    "details_update_mod:light_gray_concrete_fence",
+    "details_update_mod:yellow_concrete_fence",
+    "details_update_mod:red_concrete_fence",
+    "details_update_mod:lime_concrete_fence",
+    "details_update_mod:green_concrete_fence",
+    "details_update_mod:iron_plate_fence",
+    "details_update_mod:orange_concrete_fence",
+    "details_update_mod:gray_concrete_fence",
+    "details_update_mod:brown_concrete_fence",
+    "details_update_mod:waxed_oxidized_copper_fence",
+    "details_update_mod:white_concrete_fence",
+    "details_update_mod:magenta_concrete_fence",
+    "details_update_mod:pink_concrete_fence",
+    "details_update_mod:waxed_weathered_copper_fence",
+    "details_update_mod:purple_concrete_fence"
+  ]
+}

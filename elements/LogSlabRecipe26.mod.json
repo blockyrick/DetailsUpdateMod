@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PALE_OAK_WOOD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.PALE_OAK_WOOD",
+      "Blocks.PALE_OAK_WOOD",
+      "Blocks.PALE_OAK_WOOD"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleOakWoodSlab",
+    "name": "log_slab_recipe_26",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STONE#5"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:PolishedAndesiteBricks",
+    "stoneCuttingReturnStack": "CUSTOM:PolishedAndesiteBricksSlab",
+    "name": "andesite_9",
+    "namespace": "mod"
+  }
+}

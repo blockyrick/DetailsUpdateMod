@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "waxed_weathered_copper_ladder"
+      },
+      "name": "default"
+    }
+  }
+}

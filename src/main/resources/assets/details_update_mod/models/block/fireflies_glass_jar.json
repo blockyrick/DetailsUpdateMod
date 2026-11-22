@@ -1,0 +1,9 @@
+{
+  "parent": "details_update_mod:custom/fireflies_glass_jar",
+  "textures": {
+    "all": "details_update_mod:block/glass_jar",
+    "particle": "details_update_mod:block/glass_jar",
+    "0": "details_update_mod:block/glass_jar",
+    "1": "details_update_mod:block/jar_inside"
+  }
+}

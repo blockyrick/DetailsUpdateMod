@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "badlands",
+    "warped_forest",
+    "nether_wastes",
+    "soul_sand_valley",
+    "basalt_deltas",
+    "savanna",
+    "crimson_forest",
+    "eroded_badlands",
+    "wooded_badlands",
+    "windswept_savanna",
+    "desert",
+    "savanna_plateau"
+  ]
+}

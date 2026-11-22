@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:red_sandstone_bricks",
+    "b": "minecraft:moss_block"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_red_sandstone_bricks",
+    "count": 8
+  }
+}

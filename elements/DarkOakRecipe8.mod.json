@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyDarkOakPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:MossyDarkOakPlanks",
+      "CUSTOM:MossyDarkOakPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyDarkOakPressurePlate",
+    "name": "dark_oak_recipe_8",
+    "namespace": "mod"
+  }
+}

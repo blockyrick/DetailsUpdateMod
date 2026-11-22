@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:mangrove_log",
+  "result": {
+    "id": "details_update_mod:hollow_mangrove_log",
+    "count": 1
+  }
+}

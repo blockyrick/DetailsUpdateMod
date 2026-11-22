@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "details_update_mod:leaf_litter_compost"
+  },
+  "result": {
+    "id": "minecraft:leaf_litter",
+    "count": 9
+  }
+}

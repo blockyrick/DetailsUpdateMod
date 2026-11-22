@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:oak_planks",
+    "b": "minecraft:book"
+  },
+  "result": {
+    "id": "minecraft:bookshelf",
+    "count": 1
+  }
+}

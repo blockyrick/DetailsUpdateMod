@@ -1,0 +1,7 @@
+{
+  "parent": "details_update_mod:custom/gold_chisel",
+  "textures": {
+    "0": "details_update_mod:block/gold_chisel",
+    "particle": "details_update_mod:item/gold_chisel"
+  }
+}

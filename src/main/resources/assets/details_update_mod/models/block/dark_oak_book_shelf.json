@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/dark_oak_planks",
+    "up": "details_update_mod:block/dark_oak_planks",
+    "north": "details_update_mod:block/dark_oak_bookshelf",
+    "east": "details_update_mod:block/dark_oak_bookshelf",
+    "south": "details_update_mod:block/dark_oak_bookshelf",
+    "west": "details_update_mod:block/dark_oak_bookshelf",
+    "particle": "details_update_mod:block/dark_oak_planks"
+  }
+}

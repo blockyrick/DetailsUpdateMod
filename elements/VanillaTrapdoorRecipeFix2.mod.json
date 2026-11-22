@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PLANKS#2"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Blocks.PLANKS#2",
+      "Blocks.PLANKS#2",
+      "Blocks.PLANKS#2",
+      "Blocks.PLANKS#2",
+      "Blocks.PLANKS#2",
+      "Blocks.PLANKS#2"
+    ],
+    "recipeReturnStack": "Blocks.BIRCH_TRAPDOOR",
+    "name": "birch_trapdoor",
+    "namespace": "minecraft"
+  }
+}

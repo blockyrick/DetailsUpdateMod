@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "details_update_mod:block/smooth_calcite_pressure_plate"
+    },
+    "powered=true": {
+      "model": "details_update_mod:block/smooth_calcite_pressure_plate_down"
+    }
+  }
+}

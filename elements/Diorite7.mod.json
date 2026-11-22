@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STONE#3"
+    ],
+    "cookingBookCategory": "BLOCKS",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "smeltingInputStack": "CUSTOM:PolishedDioriteBricks",
+    "smeltingReturnStack": "CUSTOM:CrackedPolishedDioriteBricks",
+    "name": "diorite_7",
+    "namespace": "mod"
+  }
+}

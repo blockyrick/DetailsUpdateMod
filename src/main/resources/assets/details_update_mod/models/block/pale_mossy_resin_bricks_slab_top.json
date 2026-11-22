@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "details_update_mod:block/pale_mossy_resin_bricks",
+    "bottom": "details_update_mod:block/pale_mossy_resin_bricks",
+    "top": "details_update_mod:block/pale_mossy_resin_bricks",
+    "side": "details_update_mod:block/pale_mossy_resin_bricks"
+  }
+}

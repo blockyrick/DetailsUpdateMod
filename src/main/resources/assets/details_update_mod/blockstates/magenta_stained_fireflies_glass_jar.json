@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=true": {
+      "model": "details_update_mod:block/magenta_stained_fireflies_glass_jar_0"
+    },
+    "hanging=false": {
+      "model": "details_update_mod:block/magenta_stained_fireflies_glass_jar"
+    }
+  }
+}

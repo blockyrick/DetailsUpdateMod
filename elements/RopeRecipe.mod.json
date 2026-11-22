@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Items.STRING",
+      "Items.SLIME_BALL"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.STRING",
+      "",
+      "Items.SLIME_BALL",
+      "Items.STRING",
+      "Items.SLIME_BALL",
+      "",
+      "Items.STRING",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Rope",
+    "name": "rope_recipe",
+    "namespace": "mod"
+  }
+}

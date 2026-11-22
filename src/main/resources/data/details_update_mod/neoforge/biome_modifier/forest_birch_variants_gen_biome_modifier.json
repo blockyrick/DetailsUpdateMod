@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "forest",
+  "features": "details_update_mod:forest_birch_variants_gen",
+  "step": "vegetal_decoration"
+}

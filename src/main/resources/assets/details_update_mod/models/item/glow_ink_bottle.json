@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "details_update_mod:item/glowing_ink_bottle"
+  }
+}

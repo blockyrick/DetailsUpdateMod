@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyWindyCypressPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:PaleMossyWindyCypressPlanks",
+      "CUSTOM:PaleMossyWindyCypressPlanks",
+      "CUSTOM:PaleMossyWindyCypressPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyWindyCypressSlab",
+    "name": "pale_mossy_windy_cypress_slab_recipe",
+    "namespace": "mod"
+  }
+}

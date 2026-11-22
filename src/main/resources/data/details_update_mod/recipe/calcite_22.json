@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:mossy_smooth_calcite_bricks",
+  "result": {
+    "id": "details_update_mod:mossy_smooth_calcite_bricks_slab",
+    "count": 2
+  }
+}

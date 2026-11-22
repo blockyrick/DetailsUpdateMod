@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CRIMSON_HYPHAE"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.CRIMSON_HYPHAE",
+      "Blocks.CRIMSON_HYPHAE",
+      "Blocks.CRIMSON_HYPHAE"
+    ],
+    "recipeReturnStack": "CUSTOM:CrimsonHyphaeSlab",
+    "name": "log_slab_recipe_21",
+    "namespace": "mod"
+  }
+}

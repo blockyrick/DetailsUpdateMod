@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:GravelLayer"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "CUSTOM:GravelLayer",
+      "CUSTOM:GravelLayer",
+      "CUSTOM:GravelLayer",
+      "CUSTOM:GravelLayer",
+      "",
+      "CUSTOM:GravelLayer",
+      "CUSTOM:GravelLayer",
+      "CUSTOM:GravelLayer",
+      "CUSTOM:GravelLayer"
+    ],
+    "recipeReturnStack": "Blocks.GRAVEL",
+    "name": "gravel_block_from_layer_recipe",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/spruce_ladder",
+  "textures": {
+    "all": "details_update_mod:block/spruce_ladder",
+    "particle": "details_update_mod:block/spruce_ladder",
+    "1": "details_update_mod:block/spruce_ladder"
+  }
+}

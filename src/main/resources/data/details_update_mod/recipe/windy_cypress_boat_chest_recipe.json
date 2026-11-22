@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:chest",
+    "b": "details_update_mod:windy_cypress_boat"
+  },
+  "result": {
+    "id": "details_update_mod:windy_cypress_boat_chest",
+    "count": 1
+  }
+}

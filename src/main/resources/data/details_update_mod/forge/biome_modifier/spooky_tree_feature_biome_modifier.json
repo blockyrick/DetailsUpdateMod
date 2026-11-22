@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "mangrove_swamp",
+    "swamp",
+    "dark_forest"
+  ],
+  "features": "details_update_mod:spooky_tree_feature",
+  "step": "vegetal_decoration"
+}

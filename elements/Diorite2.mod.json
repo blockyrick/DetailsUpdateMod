@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STONE#3"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.STONE#3",
+      "Blocks.STONE#3",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:DioritePressurePlate",
+    "name": "diorite_2",
+    "namespace": "mod"
+  }
+}

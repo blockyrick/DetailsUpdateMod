@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:windy_cypress_planks",
+    "details_update_mod:windy_cypress_leaves"
+  ],
+  "result": {
+    "id": "details_update_mod:mossy_windy_cypress_planks",
+    "count": 1
+  }
+}

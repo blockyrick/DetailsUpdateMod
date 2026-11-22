@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:stripped_cork_oak_log",
+    "details_update_mod:stripped_cork_oak_log"
+  ],
+  "result": {
+    "id": "details_update_mod:stripped_cork_oak_log_wall",
+    "count": 8
+  }
+}

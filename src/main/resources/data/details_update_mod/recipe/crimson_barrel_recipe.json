@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:crimson_planks",
+    "b": "minecraft:crimson_slab"
+  },
+  "result": {
+    "id": "details_update_mod:crimson_barrel",
+    "count": 1
+  }
+}

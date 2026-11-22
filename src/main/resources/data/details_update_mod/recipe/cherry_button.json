@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:cherry_planks"
+  },
+  "result": {
+    "id": "minecraft:cherry_button",
+    "count": 16
+  }
+}

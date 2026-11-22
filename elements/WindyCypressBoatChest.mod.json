@@ -1,0 +1,14 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "ChestBoat",
+    "name": "Windy Cypress Boat with Chest",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "CUSTOM:Miscellaneous"
+    ],
+    "entityTexture": "windy_wood_chest_boat_entity",
+    "itemTexture": "windy_wood_chest_boat"
+  }
+}

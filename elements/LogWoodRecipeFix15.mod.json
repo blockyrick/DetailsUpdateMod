@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STRIPPED_CRIMSON_STEM"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.STRIPPED_CRIMSON_STEM",
+      "Blocks.STRIPPED_CRIMSON_STEM",
+      "",
+      "Blocks.STRIPPED_CRIMSON_STEM",
+      "Blocks.STRIPPED_CRIMSON_STEM"
+    ],
+    "recipeReturnStack": "Blocks.STRIPPED_CRIMSON_HYPHAE",
+    "name": "stripped_crimson_hyphae",
+    "namespace": "minecraft"
+  }
+}

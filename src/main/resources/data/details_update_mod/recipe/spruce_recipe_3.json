@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_spruce_planks"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_spruce_stairs",
+    "count": 4
+  }
+}

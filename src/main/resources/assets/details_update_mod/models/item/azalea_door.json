@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "details_update_mod:item/azalea_door_item"
+  }
+}

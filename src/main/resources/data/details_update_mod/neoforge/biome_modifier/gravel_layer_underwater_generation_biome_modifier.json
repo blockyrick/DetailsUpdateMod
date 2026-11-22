@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "cold_ocean",
+    "deep_cold_ocean",
+    "deep_frozen_ocean",
+    "deep_ocean",
+    "frozen_ocean",
+    "ocean",
+    "frozen_river",
+    "river",
+    "mangrove_swamp",
+    "swamp"
+  ],
+  "features": "details_update_mod:gravel_layer_underwater_generation",
+  "step": "top_layer_modification"
+}

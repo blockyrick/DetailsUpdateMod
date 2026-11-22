@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:pale_moss_block"
+  },
+  "result": {
+    "id": "details_update_mod:pale_moss_slab",
+    "count": 6
+  }
+}

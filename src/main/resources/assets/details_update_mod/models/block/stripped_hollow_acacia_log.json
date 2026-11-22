@@ -1,0 +1,10 @@
+{
+  "parent": "details_update_mod:custom/stripped_hollow_acacia_log",
+  "textures": {
+    "all": "minecraft:block/stripped_acacia_log_top",
+    "particle": "minecraft:block/stripped_acacia_log_top",
+    "0": "minecraft:block/stripped_acacia_log",
+    "1": "minecraft:block/stripped_acacia_log_top",
+    "missing": "minecraft:block/stripped_acacia_log"
+  }
+}

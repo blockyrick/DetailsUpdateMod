@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SpookyWoodLog"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SpookyWoodLog",
+      "CUSTOM:SpookyWoodLog",
+      "",
+      "CUSTOM:SpookyWoodLog",
+      "CUSTOM:SpookyWoodLog",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SpookyWoodWood",
+    "name": "spooky_wood_wood_recipe",
+    "namespace": "mod"
+  }
+}

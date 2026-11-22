@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "wooden_fence",
+    "unlockingItems": [
+      "CUSTOM:PaleMossyBirchPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:PaleMossyBirchPlanks",
+      "Items.STICK",
+      "CUSTOM:PaleMossyBirchPlanks",
+      "CUSTOM:PaleMossyBirchPlanks",
+      "Items.STICK",
+      "CUSTOM:PaleMossyBirchPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyBirchFence",
+    "name": "pale_mossy_birch_fence_recipe",
+    "namespace": "mod"
+  }
+}

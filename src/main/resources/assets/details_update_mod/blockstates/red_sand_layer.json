@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "layer=1": {
+      "model": "details_update_mod:block/red_sand_layer_0"
+    },
+    "layer=2": {
+      "model": "details_update_mod:block/red_sand_layer_1"
+    },
+    "layer=3": {
+      "model": "details_update_mod:block/red_sand_layer_2"
+    },
+    "layer=4": {
+      "model": "details_update_mod:block/red_sand_layer_3"
+    },
+    "layer=5": {
+      "model": "details_update_mod:block/red_sand_layer_4"
+    },
+    "layer=6": {
+      "model": "details_update_mod:block/red_sand_layer_5"
+    },
+    "layer=7": {
+      "model": "details_update_mod:block/red_sand_layer_6"
+    },
+    "layer=0": {
+      "model": "details_update_mod:block/red_sand_layer"
+    }
+  }
+}

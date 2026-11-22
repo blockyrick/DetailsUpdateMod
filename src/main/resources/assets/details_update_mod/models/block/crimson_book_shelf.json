@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/crimson_planks",
+    "up": "details_update_mod:block/crimson_planks",
+    "north": "details_update_mod:block/crimson_bookshelf",
+    "east": "details_update_mod:block/crimson_bookshelf",
+    "south": "details_update_mod:block/crimson_bookshelf",
+    "west": "details_update_mod:block/crimson_bookshelf",
+    "particle": "details_update_mod:block/crimson_planks"
+  }
+}

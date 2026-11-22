@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/wild_cattails",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:wild_cattails",
+          "conditions": [
+            {
+              "block": "details_update_mod:wild_cattails",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

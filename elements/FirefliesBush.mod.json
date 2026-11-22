@@ -1,0 +1,102 @@
+{
+  "_fv": 89,
+  "_type": "plant",
+  "definition": {
+    "renderType": 120,
+    "texture": "fireflies_bush_texture_model",
+    "customModelName": "Cross model",
+    "itemTexture": "fireflies_bush",
+    "particleTexture": "",
+    "tintType": "Grass",
+    "isItemTinted": false,
+    "plantType": "normal",
+    "suspiciousStewEffect": "GLOWING",
+    "suspiciousStewDuration": 100,
+    "secondaryTreeChance": 0.1,
+    "trees": [
+      null,
+      null
+    ],
+    "flowerTrees": [
+      null,
+      null
+    ],
+    "megaTrees": [
+      null,
+      null
+    ],
+    "growapableSpawnType": "Plains",
+    "growapableMaxHeight": 3,
+    "customBoundingBox": true,
+    "disableOffset": true,
+    "boundingBoxes": [
+      {
+        "mx": 2.0,
+        "my": 0.0,
+        "mz": 2.0,
+        "Mx": 14.0,
+        "My": 14.0,
+        "Mz": 14.0,
+        "subtract": false
+      }
+    ],
+    "name": "Fireflies Bush",
+    "specialInformation": {
+      "fixedValue": [
+        "The original Firefly Bush.",
+        "Added in 2023 before Mojang."
+      ]
+    },
+    "creativeTabs": [
+      "OP_BLOCKS"
+    ],
+    "hardness": 0.7,
+    "resistance": 0.0,
+    "luminance": 0,
+    "unbreakable": false,
+    "isSolid": false,
+    "isWaterloggable": false,
+    "hasBlockItem": true,
+    "maxStackSize": 64,
+    "rarity": "COMMON",
+    "immuneToFire": false,
+    "soundOnStep": "SWEET_BERRY_BUSH",
+    "isCustomSoundType": false,
+    "breakSound": "",
+    "stepSound": "",
+    "placeSound": "",
+    "hitSound": "",
+    "fallSound": "",
+    "useLootTableForDrops": false,
+    "customDrop": "",
+    "dropAmount": 1,
+    "xpAmountMin": 0,
+    "xpAmountMax": 0,
+    "forceTicking": false,
+    "emissiveRendering": false,
+    "hasTileEntity": false,
+    "isReplaceable": false,
+    "colorOnMap": "FOLIAGE",
+    "creativePickItem": "",
+    "offsetType": "XYZ",
+    "aiPathNodeType": "DEFAULT",
+    "strippingResult": "",
+    "ignitedByLava": false,
+    "flammability": 100,
+    "fireSpreadSpeed": 60,
+    "jumpFactor": 1.0,
+    "speedFactor": 1.0,
+    "canBePlacedOn": [
+      "TAG:minecraft:dirt",
+      "Blocks.MOSS_BLOCK",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "isBonemealable": false,
+    "frequencyOnChunks": 0,
+    "generateFeature": false,
+    "restrictionBiomes": [],
+    "generationType": "Grass",
+    "patchSize": 1,
+    "generateAtAnyHeight": false
+  }
+}

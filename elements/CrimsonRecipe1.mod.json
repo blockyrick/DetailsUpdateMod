@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.MOSS_BLOCK",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyCrimsonPlanks",
+    "name": "crimson_recipe_1",
+    "namespace": "mod"
+  }
+}

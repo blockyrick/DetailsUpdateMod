@@ -1,0 +1,7 @@
+{
+  "parent": "block/pressure_plate_down",
+  "textures": {
+    "texture": "details_update_mod:block/mossy_jungle_planks",
+    "particle": "details_update_mod:block/mossy_jungle_planks"
+  }
+}

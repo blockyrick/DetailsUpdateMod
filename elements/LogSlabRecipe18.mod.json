@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.BIRCH_WOOD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.BIRCH_WOOD",
+      "Blocks.BIRCH_WOOD",
+      "Blocks.BIRCH_WOOD"
+    ],
+    "recipeReturnStack": "CUSTOM:BirchWoodSlab",
+    "name": "log_slab_recipe_18",
+    "namespace": "mod"
+  }
+}

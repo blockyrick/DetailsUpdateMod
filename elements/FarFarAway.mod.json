@@ -1,0 +1,22 @@
+{
+  "_fv": 89,
+  "_type": "achievement",
+  "definition": {
+    "achievementName": "Far, Far, Away...",
+    "achievementDescription": "Travel further from the Spawn in search for the mythic Far Lands!",
+    "achievementIcon": "CUSTOM:FarLands",
+    "background": "Default",
+    "disableDisplay": false,
+    "showPopup": true,
+    "announceToChat": true,
+    "hideIfNotCompleted": true,
+    "rewardLoot": [
+      "FarFarAwayAdvLootTable"
+    ],
+    "rewardRecipes": [],
+    "rewardXP": 10,
+    "achievementType": "challenge",
+    "parent": "adventure/adventuring_time",
+    "triggerxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"advancement_trigger\" deletable=\"false\" x=\"148\" y=\"40\"><next><shadow type=\"custom_trigger\"></shadow></next></block></xml>"
+  }
+}

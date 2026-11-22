@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CRIMSON_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_SLAB",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_PLANKS",
+      "Blocks.CRIMSON_SLAB",
+      "Blocks.CRIMSON_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:CrimsonBarrel",
+    "name": "crimson_barrel_recipe",
+    "namespace": "mod"
+  }
+}

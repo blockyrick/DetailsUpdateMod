@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:glowing_obsidian",
+  "result": {
+    "id": "details_update_mod:glowing_obsidian_slab",
+    "count": 2
+  }
+}

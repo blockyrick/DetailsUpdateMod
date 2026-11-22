@@ -1,0 +1,7 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "minecraft:block/polished_diorite",
+    "particle": "minecraft:block/polished_diorite"
+  }
+}

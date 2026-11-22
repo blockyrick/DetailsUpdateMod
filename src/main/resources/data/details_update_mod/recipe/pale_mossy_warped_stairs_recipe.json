@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:pale_mossy_warped_planks"
+  },
+  "result": {
+    "id": "details_update_mod:pale_mossy_warped_stairs",
+    "count": 6
+  }
+}

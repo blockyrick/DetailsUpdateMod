@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:firefly_bush",
+    "details_update_mod:fireflies_bush",
+    "details_update_mod:wild_firefly_bush",
+    "details_update_mod:short_wild_firefly_bush"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/birch_planks",
+    "up": "details_update_mod:block/birch_planks",
+    "north": "details_update_mod:block/birch_bookshelf",
+    "east": "details_update_mod:block/birch_bookshelf",
+    "south": "details_update_mod:block/birch_bookshelf",
+    "west": "details_update_mod:block/birch_bookshelf",
+    "particle": "details_update_mod:block/birch_planks"
+  }
+}

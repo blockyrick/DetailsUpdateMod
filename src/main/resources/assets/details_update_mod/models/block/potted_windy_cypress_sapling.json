@@ -1,0 +1,7 @@
+{
+  "parent": "block/flower_pot_cross",
+  "textures": {
+    "plant": "details_update_mod:block/windy_tree_sapling",
+    "particle": "details_update_mod:block/windy_tree_sapling"
+  }
+}

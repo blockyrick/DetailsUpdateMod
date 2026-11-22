@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:pale_oak_planks",
+    "b": "minecraft:pale_oak_slab"
+  },
+  "result": {
+    "id": "details_update_mod:pale_oak_barrel",
+    "count": 1
+  }
+}

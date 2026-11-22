@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.POLISHED_BASALT"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.POLISHED_BASALT",
+      "Blocks.POLISHED_BASALT",
+      "Blocks.POLISHED_BASALT"
+    ],
+    "recipeReturnStack": "CUSTOM:PolishedBasaltSlab",
+    "name": "basalt_recipe_1",
+    "namespace": "mod"
+  }
+}

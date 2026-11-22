@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "desert_rock_texture"
+      },
+      "name": "default"
+    }
+  }
+}

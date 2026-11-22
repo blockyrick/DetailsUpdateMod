@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:azalea_log",
+  "result": {
+    "id": "details_update_mod:hollow_azalea_log",
+    "count": 1
+  }
+}

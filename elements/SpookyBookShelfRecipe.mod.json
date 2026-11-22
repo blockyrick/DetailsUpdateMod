@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SpookyWoodPlanks",
+      "Items.BOOK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SpookyWoodPlanks",
+      "CUSTOM:SpookyWoodPlanks",
+      "CUSTOM:SpookyWoodPlanks",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Items.BOOK",
+      "CUSTOM:SpookyWoodPlanks",
+      "CUSTOM:SpookyWoodPlanks",
+      "CUSTOM:SpookyWoodPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:SpookyBookShelf",
+    "name": "spooky_book_shelf_recipe",
+    "namespace": "mod"
+  }
+}

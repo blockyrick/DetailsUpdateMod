@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:cherry_wood"
+  },
+  "result": {
+    "id": "details_update_mod:cherry_wood_slab",
+    "count": 6
+  }
+}

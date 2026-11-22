@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_fence_gate",
+  "textures": {
+    "texture": "details_update_mod:block/mossy_birch_planks",
+    "particle": "details_update_mod:block/mossy_birch_planks"
+  }
+}

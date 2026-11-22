@@ -1,0 +1,93 @@
+{
+  "_fv": 89,
+  "_type": "villagertrade",
+  "definition": {
+    "villagerProfession": "WANDERING_TRADER",
+    "trades": [
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 3,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:WindyTreeSapling",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 10,
+        "xp": 3,
+        "priceMultiplier": 0.03
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 5,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:SpookyTreeSapling",
+        "countOffer": 2,
+        "level": 1,
+        "maxTrades": 10,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 3,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:CorkOakSapling",
+        "countOffer": 1,
+        "level": 1,
+        "maxTrades": 10,
+        "xp": 5,
+        "priceMultiplier": 0.03
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 5,
+        "price2": "Items.SHEARS",
+        "countPrice2": 1,
+        "offer": "CUSTOM:GlowshroomFungus",
+        "countOffer": 3,
+        "level": 1,
+        "maxTrades": 10,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 2,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:FrozenBush",
+        "countOffer": 3,
+        "level": 1,
+        "maxTrades": 10,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.EMERALD",
+        "countPrice1": 5,
+        "price2": "Items.SHEARS",
+        "countPrice2": 1,
+        "offer": "CUSTOM:BlueshroomFungus",
+        "countOffer": 3,
+        "level": 1,
+        "maxTrades": 10,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      },
+      {
+        "price1": "Items.BUCKET",
+        "countPrice1": 1,
+        "price2": "",
+        "countPrice2": 1,
+        "offer": "CUSTOM:QuicksandBucket",
+        "countOffer": 1,
+        "level": 2,
+        "maxTrades": 10,
+        "xp": 5,
+        "priceMultiplier": 0.05
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "details_update_mod:block/pale_mossy_andesite_slab"
+    },
+    "type=top": {
+      "model": "details_update_mod:block/pale_mossy_andesite_slab_top"
+    },
+    "type=double": {
+      "model": "details_update_mod:block/pale_mossy_andesite_slab_full"
+    }
+  }
+}

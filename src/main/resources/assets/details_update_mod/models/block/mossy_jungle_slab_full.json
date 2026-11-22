@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_jungle_planks",
+    "bottom": "details_update_mod:block/mossy_jungle_planks",
+    "top": "details_update_mod:block/mossy_jungle_planks",
+    "side": "details_update_mod:block/mossy_jungle_planks"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:polished_granite",
+    "details_update_mod:polished_end_stone",
+    "minecraft:polished_diorite",
+    "details_update_mod:chiseled_polished_andesite",
+    "details_update_mod:chiseled_polished_end_stone",
+    "details_update_mod:polished_stone",
+    "details_update_mod:chiseled_polished_granite",
+    "minecraft:tuff_bricks",
+    "minecraft:resin_bricks",
+    "minecraft:polished_tuff",
+    "minecraft:polished_blackstone",
+    "minecraft:sandstone",
+    "minecraft:red_sandstone",
+    "details_update_mod:chiseled_polished_diorite",
+    "minecraft:deepslate",
+    "details_update_mod:chiseled_polished_stone",
+    "minecraft:quartz_block",
+    "minecraft:polished_andesite",
+    "minecraft:stone_bricks",
+    "minecraft:nether_bricks"
+  ]
+}

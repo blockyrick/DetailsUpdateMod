@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "details_update_mod:pale_mossy_birch_planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "details_update_mod:pale_mossy_birch_fence",
+    "count": 3
+  }
+}

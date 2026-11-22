@@ -1,0 +1,379 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": {
+        "type": "details_update_mod:structure_feature",
+        "config": {
+          "structure": "details_update_mod:boulder_1",
+          "random_rotation": true,
+          "random_mirror": true,
+          "ignored_blocks": "minecraft:structure_block",
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_1",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -2,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_1",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -3,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_2",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_2",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -2,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_2",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -3,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_3",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_3",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -2,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_3",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -3,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_4",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_4",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -2,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_4",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -3,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_5",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.2,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_5",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -2,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_5",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block",
+              "offset": [
+                0,
+                -3,
+                0
+              ]
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_1",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block"
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_2",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block"
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_3",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block"
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_4",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block"
+            }
+          },
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.4,
+        "feature": {
+          "feature": {
+            "type": "details_update_mod:structure_feature",
+            "config": {
+              "structure": "details_update_mod:boulder_5",
+              "random_rotation": true,
+              "random_mirror": true,
+              "ignored_blocks": "minecraft:structure_block"
+            }
+          },
+          "placement": []
+        }
+      }
+    ]
+  }
+}

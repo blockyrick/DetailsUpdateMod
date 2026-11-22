@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/polished_endstone",
+    "bottom": "details_update_mod:block/polished_endstone",
+    "top": "details_update_mod:block/polished_endstone",
+    "side": "details_update_mod:block/polished_endstone"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/pale_oak_planks",
+    "up": "minecraft:block/pale_oak_planks",
+    "north": "details_update_mod:block/pale_oak_bookshelf",
+    "east": "details_update_mod:block/pale_oak_bookshelf",
+    "south": "details_update_mod:block/pale_oak_bookshelf",
+    "west": "details_update_mod:block/pale_oak_bookshelf",
+    "particle": "minecraft:block/pale_oak_planks"
+  }
+}

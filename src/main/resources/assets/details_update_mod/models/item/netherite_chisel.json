@@ -1,0 +1,7 @@
+{
+  "parent": "details_update_mod:custom/netherite_chisel",
+  "textures": {
+    "0": "details_update_mod:block/netherite_chisel",
+    "particle": "details_update_mod:item/netherite_chisel"
+  }
+}

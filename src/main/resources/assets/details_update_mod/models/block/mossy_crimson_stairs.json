@@ -1,0 +1,9 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_crimson_planks",
+    "bottom": "details_update_mod:block/mossy_crimson_planks",
+    "top": "details_update_mod:block/mossy_crimson_planks",
+    "side": "details_update_mod:block/mossy_crimson_planks"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:MossyDeepslateBricks",
+    "stoneCuttingReturnStack": "CUSTOM:MossyDeepslateBricksWall",
+    "name": "mossy_polished_deepslate_bricks_recipe_4",
+    "namespace": "mod"
+  }
+}

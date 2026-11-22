@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:diorite",
+    "minecraft:coarse_dirt",
+    "minecraft:andesite",
+    "minecraft:mycelium",
+    "minecraft:coal_ore",
+    "minecraft:stone",
+    "minecraft:granite",
+    "minecraft:emerald_ore",
+    "minecraft:gold_ore",
+    "minecraft:lapis_ore",
+    "minecraft:deepslate_coal_ore",
+    "minecraft:deepslate",
+    "minecraft:iron_ore",
+    "minecraft:redstone_ore",
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_redstone_ore",
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:moss_block",
+    "details_update_mod:overworld_quartz_ore",
+    "minecraft:copper_ore"
+  ]
+}

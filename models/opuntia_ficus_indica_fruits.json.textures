@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:cactus_bottom",
+        "1": "minecraft:cactus_side",
+        "2": "minecraft:cactus_top",
+        "3": "ficus_indica"
+      }
+    }
+  }
+}

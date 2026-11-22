@@ -1,0 +1,8 @@
+{
+  "comparator_output": 7,
+  "description": {
+    "translate": "item.details_update_mod.alive.desc"
+  },
+  "length_in_seconds": 90,
+  "sound_event": "details_update_mod:disc_alive"
+}

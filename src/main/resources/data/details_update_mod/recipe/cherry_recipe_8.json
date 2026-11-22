@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_cherry_planks"
+  },
+  "result": {
+    "id": "minecraft:stick",
+    "count": 4
+  }
+}

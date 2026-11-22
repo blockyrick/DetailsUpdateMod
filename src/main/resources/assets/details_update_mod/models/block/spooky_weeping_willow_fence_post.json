@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_post",
+  "textures": {
+    "texture": "details_update_mod:block/spooky_weeping_willow_planks",
+    "particle": "details_update_mod:block/spooky_weeping_willow_planks"
+  }
+}

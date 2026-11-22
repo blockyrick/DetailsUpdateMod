@@ -1,0 +1,33 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.COBBLED_DEEPSLATE",
+      "Items.REDSTONE",
+      "Items.BOW"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.COBBLED_DEEPSLATE",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Items.BOW",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Blocks.COBBLED_DEEPSLATE",
+      "Items.REDSTONE",
+      "Blocks.COBBLED_DEEPSLATE"
+    ],
+    "recipeReturnStack": "Blocks.DISPENSER",
+    "name": "dispenser_by_cobbled_deepslate_recipe",
+    "namespace": "mod"
+  }
+}

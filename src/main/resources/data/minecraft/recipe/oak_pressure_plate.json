@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:oak_planks"
+  },
+  "result": {
+    "id": "minecraft:oak_pressure_plate",
+    "count": 16
+  }
+}

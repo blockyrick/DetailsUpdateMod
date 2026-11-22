@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:WindyWoodPlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:WindyWoodPlanks",
+      "Items.STICK",
+      "CUSTOM:WindyWoodPlanks",
+      "CUSTOM:WindyWoodPlanks",
+      "Items.STICK",
+      "CUSTOM:WindyWoodPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:WindyWoodFence",
+    "name": "windy_wood_fence_recipe",
+    "namespace": "mod"
+  }
+}

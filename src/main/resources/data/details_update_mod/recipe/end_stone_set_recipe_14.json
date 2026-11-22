@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:end_stone",
+  "result": {
+    "id": "details_update_mod:end_stone_stairs",
+    "count": 1
+  }
+}

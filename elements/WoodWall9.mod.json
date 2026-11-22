@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STRIPPED_WARPED_STEM"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.STRIPPED_WARPED_STEM",
+      "",
+      "",
+      "Blocks.STRIPPED_WARPED_STEM",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:StrippedWarpedStemWall",
+    "name": "wood_wall_9",
+    "namespace": "mod"
+  }
+}

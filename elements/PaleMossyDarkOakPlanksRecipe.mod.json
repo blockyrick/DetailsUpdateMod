@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.PLANKS#5"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.PLANKS#5",
+      "Blocks.PLANKS#5",
+      "Blocks.PLANKS#5",
+      "Blocks.PLANKS#5",
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.PLANKS#5",
+      "Blocks.PLANKS#5",
+      "Blocks.PLANKS#5",
+      "Blocks.PLANKS#5"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyDarkOakPlanks",
+    "name": "pale_mossy_dark_oak_planks_recipe",
+    "namespace": "mod"
+  }
+}

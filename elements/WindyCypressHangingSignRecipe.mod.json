@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:StrippedWindyLog",
+      "Blocks.CHAIN"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.CHAIN",
+      "",
+      "Blocks.CHAIN",
+      "CUSTOM:StrippedWindyLog",
+      "CUSTOM:StrippedWindyLog",
+      "CUSTOM:StrippedWindyLog",
+      "CUSTOM:StrippedWindyLog",
+      "CUSTOM:StrippedWindyLog",
+      "CUSTOM:StrippedWindyLog"
+    ],
+    "recipeReturnStack": "CUSTOM:WindyCypressHangingSign",
+    "name": "windy_cypress_hanging_sign_recipe",
+    "namespace": "mod"
+  }
+}

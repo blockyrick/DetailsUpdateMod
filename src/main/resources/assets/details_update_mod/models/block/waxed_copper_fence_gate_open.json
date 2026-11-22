@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_fence_gate_open",
+  "textures": {
+    "texture": "details_update_mod:block/copper_block",
+    "particle": "details_update_mod:block/copper_block"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:tuff"
+  },
+  "result": {
+    "id": "details_update_mod:tuff_pressure_plate",
+    "count": 16
+  }
+}

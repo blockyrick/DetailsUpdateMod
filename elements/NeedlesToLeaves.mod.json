@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:SpruceNeedles"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles",
+      "CUSTOM:SpruceNeedles"
+    ],
+    "recipeReturnStack": "Blocks.LEAVES#1",
+    "name": "needles_to_leaves",
+    "namespace": "mod"
+  }
+}

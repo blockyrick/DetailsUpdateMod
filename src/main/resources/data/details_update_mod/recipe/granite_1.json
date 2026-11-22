@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:granite"
+  ],
+  "result": {
+    "id": "details_update_mod:granite_button",
+    "count": 16
+  }
+}

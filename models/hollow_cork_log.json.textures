@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "cork_oak_log",
+        "1": "cork_oak_log_top",
+        "2": "stripped_cork_oak_log"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/pressure_plate_up",
+  "textures": {
+    "texture": "details_update_mod:block/polished_stone",
+    "particle": "details_update_mod:block/polished_stone"
+  }
+}

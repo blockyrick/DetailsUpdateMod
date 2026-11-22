@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.MOSS_BLOCK",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyCherryPlanks",
+    "name": "cherry_recipe_1",
+    "namespace": "mod"
+  }
+}

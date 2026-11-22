@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.LEAF_LITTER"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER",
+      "Blocks.LEAF_LITTER"
+    ],
+    "recipeReturnStack": "CUSTOM:LeafLitterCompost",
+    "name": "leaf_litter_compost_recipe",
+    "namespace": "mod"
+  }
+}

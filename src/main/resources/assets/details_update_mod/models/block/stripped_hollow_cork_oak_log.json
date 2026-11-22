@@ -1,0 +1,10 @@
+{
+  "parent": "details_update_mod:custom/stripped_hollow_cork_log",
+  "textures": {
+    "all": "details_update_mod:block/stripped_cork_oak_log_top",
+    "particle": "details_update_mod:block/stripped_cork_oak_log_top",
+    "0": "details_update_mod:block/stripped_cork_oak_log",
+    "1": "details_update_mod:block/stripped_cork_oak_log_top",
+    "missing": "details_update_mod:block/stripped_cork_oak_log"
+  }
+}

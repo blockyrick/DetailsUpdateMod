@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "4": "dark_oak_planks"
+      },
+      "name": "default"
+    }
+  }
+}

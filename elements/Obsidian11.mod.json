@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Blasting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.OBSIDIAN"
+    ],
+    "cookingBookCategory": "BLOCKS",
+    "xpReward": 2.1,
+    "cookingTime": 400,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "blastingInputStack": "Blocks.OBSIDIAN",
+    "blastingReturnStack": "CUSTOM:GlowingObsidian",
+    "name": "obsidian_11",
+    "namespace": "mod"
+  }
+}

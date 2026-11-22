@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyAzaleaPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:MossyAzaleaPlanks",
+      "CUSTOM:MossyAzaleaPlanks",
+      "CUSTOM:MossyAzaleaPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyAzaleaSlab",
+    "name": "mossy_azalea_recipe_3",
+    "namespace": "mod"
+  }
+}

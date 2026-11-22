@@ -1,0 +1,13 @@
+{
+  "asset_id": "details_update_mod:ender_rings",
+  "height": 2,
+  "width": 4,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.details_update_mod.ender_rings.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.details_update_mod.ender_rings.author"
+  }
+}

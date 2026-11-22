@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PolishedGraniteBricks",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PolishedGraniteBricks",
+      "CUSTOM:PolishedGraniteBricks",
+      "CUSTOM:PolishedGraniteBricks",
+      "CUSTOM:PolishedGraniteBricks",
+      "Blocks.PALE_MOSS_BLOCK",
+      "CUSTOM:PolishedGraniteBricks",
+      "CUSTOM:PolishedGraniteBricks",
+      "CUSTOM:PolishedGraniteBricks",
+      "CUSTOM:PolishedGraniteBricks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyPolishedGraniteBricks",
+    "name": "granite_19",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:acacia_planks",
+    "minecraft:acacia_leaves"
+  ],
+  "result": {
+    "id": "details_update_mod:mossy_acacia_planks",
+    "count": 1
+  }
+}

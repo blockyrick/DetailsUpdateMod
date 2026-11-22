@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:BrownTintedGlowshroomFibersPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:BrownTintedGlowshroomFibersPlanks",
+      "CUSTOM:BrownTintedGlowshroomFibersPlanks",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:BrownTintedGlowshroomFibersPressurePlate",
+    "name": "glowshroom_22",
+    "namespace": "mod"
+  }
+}

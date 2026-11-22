@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "lever": "cobbled_deepslate_lever",
+        "base": "minecraft:cobbled_deepslate"
+      }
+    }
+  }
+}

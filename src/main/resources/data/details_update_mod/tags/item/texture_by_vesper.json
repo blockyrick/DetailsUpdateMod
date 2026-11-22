@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:grown_cattails",
+    "details_update_mod:wild_cattails",
+    "details_update_mod:crafted_stone_bookshelf",
+    "details_update_mod:cattails"
+  ]
+}

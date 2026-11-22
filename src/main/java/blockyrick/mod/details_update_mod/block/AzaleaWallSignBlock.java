@@ -1,0 +1,25 @@
+package blockyrick.mod.details_update_mod.block;
+
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.WallSignBlock;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.core.Direction;
+import net.minecraft.core.BlockPos;
+
+import blockyrick.mod.details_update_mod.init.DetailsUpdateModModWoodTypes;
+import blockyrick.mod.details_update_mod.init.DetailsUpdateModModBlocks;
+
+public class AzaleaWallSignBlock extends WallSignBlock {
+	public AzaleaWallSignBlock(BlockBehaviour.Properties properties) {
+		super(DetailsUpdateModModWoodTypes.AZALEA_SIGN_WOOD_TYPE, properties.sound(SoundType.WOOD).strength(1f, 0f).noCollision().ignitedByLava().instrument(NoteBlockInstrument.BASS).forceSolidOn()
+				.overrideLootTable(DetailsUpdateModModBlocks.AZALEA_SIGN.get().getLootTable()).overrideDescription(DetailsUpdateModModBlocks.AZALEA_SIGN.get().getDescriptionId()));
+	}
+
+	@Override
+	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
+		return 20;
+	}
+}

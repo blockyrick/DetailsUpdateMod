@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.END_BRICKS",
+      "Blocks.MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.MOSS_BLOCK",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS",
+      "Blocks.END_BRICKS"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyEndStonebricks",
+    "name": "end_stone_set_recipe_2",
+    "namespace": "mod"
+  }
+}

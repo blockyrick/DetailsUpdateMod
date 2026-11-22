@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "CUSTOM:PaleMossyAcaciaPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PaleMossyAcaciaPlanks",
+      "Items.STICK",
+      "CUSTOM:PaleMossyAcaciaPlanks",
+      "CUSTOM:PaleMossyAcaciaPlanks",
+      "Items.STICK",
+      "CUSTOM:PaleMossyAcaciaPlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyAcaciaFence",
+    "name": "pale_mossy_acacia_recipe_4",
+    "namespace": "mod"
+  }
+}

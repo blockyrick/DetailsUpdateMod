@@ -1,0 +1,7 @@
+{
+  "parent": "block/pressure_plate_up",
+  "textures": {
+    "texture": "details_update_mod:block/pale_mossy_windy_cypress_planks",
+    "particle": "details_update_mod:block/pale_mossy_windy_cypress_planks"
+  }
+}

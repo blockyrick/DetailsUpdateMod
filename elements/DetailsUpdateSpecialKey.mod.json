@@ -1,0 +1,11 @@
+{
+  "_fv": 89,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "LCONTROL",
+    "keyBindingName": "Details Update Utility Key",
+    "keyBindingCategoryKey": "gameplay",
+    "onKeyPressed": "DetailsUpdateSpecialKeyOnKeyPressed",
+    "onKeyReleased": "DetailsUpdateSpecialKeyOnKeyReleased"
+  }
+}

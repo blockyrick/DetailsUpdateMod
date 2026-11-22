@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:RedSandstoneBricks",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:RedSandstoneBricks",
+      "CUSTOM:RedSandstoneBricks",
+      "CUSTOM:RedSandstoneBricks",
+      "CUSTOM:RedSandstoneBricks",
+      "Blocks.PALE_MOSS_BLOCK",
+      "CUSTOM:RedSandstoneBricks",
+      "CUSTOM:RedSandstoneBricks",
+      "CUSTOM:RedSandstoneBricks",
+      "CUSTOM:RedSandstoneBricks"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyRedSandstoneBricks",
+    "name": "red_sandstone_bricks_recipe_12",
+    "namespace": "mod"
+  }
+}

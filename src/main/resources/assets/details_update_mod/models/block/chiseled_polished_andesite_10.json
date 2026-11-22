@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "details_update_mod:block/chiseled_polished_andesite_design_12",
+    "particle": "details_update_mod:block/chiseled_polished_andesite_design_1"
+  }
+}

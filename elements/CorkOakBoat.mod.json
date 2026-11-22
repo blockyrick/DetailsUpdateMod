@@ -1,0 +1,14 @@
+{
+  "_fv": 89,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "Boat",
+    "name": "Cork Oak Boat",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "CUSTOM:Miscellaneous"
+    ],
+    "entityTexture": "cork_oak_boat",
+    "itemTexture": "cork_oak_boat"
+  }
+}

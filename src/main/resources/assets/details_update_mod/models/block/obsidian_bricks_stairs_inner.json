@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/obsidian_bricks",
+    "bottom": "details_update_mod:block/obsidian_bricks",
+    "top": "details_update_mod:block/obsidian_bricks",
+    "side": "details_update_mod:block/obsidian_bricks"
+  }
+}

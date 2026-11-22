@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aa",
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "details_update_mod:windy_cypress_planks"
+  },
+  "result": {
+    "id": "details_update_mod:windy_cypress_door",
+    "count": 3
+  }
+}

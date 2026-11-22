@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter",
+    "minecraft:leaf_litter"
+  ],
+  "result": {
+    "id": "minecraft:brown_dye",
+    "count": 1
+  }
+}

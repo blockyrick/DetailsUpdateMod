@@ -1,0 +1,7 @@
+{
+  "parent": "block/door_bottom",
+  "textures": {
+    "bottom": "details_update_mod:blocks/windy_door_bottom",
+    "top": "details_update_mod:blocks/windy_door_top"
+  }
+}

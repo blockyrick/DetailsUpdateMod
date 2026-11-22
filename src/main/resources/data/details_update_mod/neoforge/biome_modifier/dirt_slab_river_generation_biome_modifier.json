@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "frozen_river",
+    "river"
+  ],
+  "features": "details_update_mod:dirt_slab_river_generation",
+  "step": "top_layer_modification"
+}

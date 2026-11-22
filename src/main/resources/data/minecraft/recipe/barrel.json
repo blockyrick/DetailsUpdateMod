@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:spruce_planks",
+    "b": "minecraft:spruce_slab"
+  },
+  "result": {
+    "id": "minecraft:barrel",
+    "count": 1
+  }
+}

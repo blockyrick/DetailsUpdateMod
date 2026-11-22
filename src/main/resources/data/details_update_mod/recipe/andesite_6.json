@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:mossy_andesite"
+  ],
+  "result": {
+    "id": "details_update_mod:mossy_andesite_button",
+    "count": 16
+  }
+}

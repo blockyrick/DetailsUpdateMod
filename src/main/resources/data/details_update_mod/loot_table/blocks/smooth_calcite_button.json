@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/smooth_calcite_button",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:smooth_calcite_button"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/glowshroom_fibers_planks",
+    "bottom": "details_update_mod:block/glowshroom_fibers_planks",
+    "top": "details_update_mod:block/glowshroom_fibers_planks",
+    "side": "details_update_mod:block/glowshroom_fibers_planks"
+  }
+}

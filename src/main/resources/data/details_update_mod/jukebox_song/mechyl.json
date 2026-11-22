@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.details_update_mod.mechyl.desc"
+  },
+  "length_in_seconds": 152,
+  "sound_event": "details_update_mod:disc_mechyl"
+}

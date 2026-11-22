@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "apple_strudel_model_texture"
+      }
+    }
+  }
+}

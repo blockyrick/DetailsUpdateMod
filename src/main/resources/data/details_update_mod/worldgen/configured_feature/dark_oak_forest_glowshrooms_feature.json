@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "config": {
+            "to_place": {
+              "type": "minecraft:weighted_state_provider",
+              "entries": [
+                {
+                  "data": {
+                    "Name": "details_update_mod:grown_glowhsroom_fibers"
+                  },
+                  "weight": 3
+                },
+                {
+                  "data": {
+                    "Name": "details_update_mod:glowshroom_fibers"
+                  },
+                  "weight": 6
+                },
+                {
+                  "data": {
+                    "Name": "details_update_mod:glowshroom_fungus"
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          }
+        },
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 50
+          },
+          {
+            "type": "minecraft:random_offset",
+            "xz_spread": {
+              "type": "minecraft:trapezoid",
+              "plateau": 0,
+              "min": -4,
+              "max": 4
+            },
+            "y_spread": {
+              "type": "minecraft:trapezoid",
+              "plateau": 0,
+              "min": -3,
+              "max": 3
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

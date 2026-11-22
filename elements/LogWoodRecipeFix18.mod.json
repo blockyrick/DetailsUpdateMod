@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STRIPPED_MANGROVE_LOG"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.STRIPPED_MANGROVE_LOG",
+      "Blocks.STRIPPED_MANGROVE_LOG",
+      "",
+      "Blocks.STRIPPED_MANGROVE_LOG",
+      "Blocks.STRIPPED_MANGROVE_LOG"
+    ],
+    "recipeReturnStack": "Blocks.STRIPPED_MANGROVE_LOG",
+    "name": "stripped_mangrove_log",
+    "namespace": "minecraft"
+  }
+}

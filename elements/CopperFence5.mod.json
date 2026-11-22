@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.WAXED_OXIDIZED_COPPER"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "Blocks.WAXED_OXIDIZED_COPPER",
+    "stoneCuttingReturnStack": "CUSTOM:WaxedOxidizedCopperFence",
+    "name": "copper_fence_5",
+    "namespace": "mod"
+  }
+}

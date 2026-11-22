@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Items.STICK",
+      "CUSTOM:MossyCorkOakPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Items.STICK",
+      "CUSTOM:MossyCorkOakPlanks",
+      "Items.STICK",
+      "Items.STICK",
+      "CUSTOM:MossyCorkOakPlanks",
+      "Items.STICK"
+    ],
+    "recipeReturnStack": "CUSTOM:MossyCorkOakFenceGate",
+    "name": "mossy_cork_oak_fence_gate_recipe",
+    "namespace": "mod"
+  }
+}

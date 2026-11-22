@@ -1,0 +1,7 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "details_update_mod:block/mossy_smooth_basalt_bricks",
+    "particle": "details_update_mod:block/mossy_smooth_basalt_bricks"
+  }
+}

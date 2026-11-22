@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "details_update_mod:block/elan_of_the_nether",
+    "particle": "details_update_mod:block/elan_of_the_nether"
+  }
+}

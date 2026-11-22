@@ -1,0 +1,7 @@
+{
+  "parent": "block/fence_side",
+  "textures": {
+    "texture": "details_update_mod:block/purple_tinted_blueshroom_fibers_planks",
+    "particle": "details_update_mod:block/purple_tinted_blueshroom_fibers_planks"
+  }
+}

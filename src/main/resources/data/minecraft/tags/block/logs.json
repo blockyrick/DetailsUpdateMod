@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:cork_oak_log",
+    "details_update_mod:stripped_spooky_weeping_willow_log",
+    "details_update_mod:stripped_cork_oak_log",
+    "details_update_mod:windy_cypress_log",
+    "details_update_mod:spooky_weeping_willow_log",
+    "details_update_mod:azalea_log",
+    "details_update_mod:stripped_windy_cypress_log"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_fv": 89,
+  "_type": "painting",
+  "definition": {
+    "texture": "villager_soul_painting.png",
+    "width": 64,
+    "height": 32,
+    "title": "Spectrum of the past",
+    "author": "BlockyRick"
+  }
+}

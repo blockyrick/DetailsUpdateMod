@@ -1,0 +1,38 @@
+{
+  "pipe_air_flowing": {
+    "subtitle": "subtitles.pipe_air_flowing",
+    "sounds": [
+      {
+        "name": "details_update_mod:pipe_active_flow_sound",
+        "stream": false
+      }
+    ]
+  },
+  "disc_mechyl": {
+    "subtitle": "subtitles.disc_mechyl",
+    "sounds": [
+      {
+        "name": "details_update_mod:mechyl",
+        "stream": true
+      }
+    ]
+  },
+  "disc_alive": {
+    "subtitle": "subtitles.disc_alive",
+    "sounds": [
+      {
+        "name": "details_update_mod:alive",
+        "stream": true
+      }
+    ]
+  },
+  "disc_far_lands": {
+    "subtitle": "subtitles.disc_far_lands",
+    "sounds": [
+      {
+        "name": "details_update_mod:far_lands",
+        "stream": true
+      }
+    ]
+  }
+}

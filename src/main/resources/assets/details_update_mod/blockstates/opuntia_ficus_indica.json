@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "details_update_mod:block/opuntia_ficus_indica"
+    },
+    "facing=east": {
+      "model": "details_update_mod:block/opuntia_ficus_indica",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "details_update_mod:block/opuntia_ficus_indica",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "details_update_mod:block/opuntia_ficus_indica",
+      "y": 270
+    }
+  }
+}

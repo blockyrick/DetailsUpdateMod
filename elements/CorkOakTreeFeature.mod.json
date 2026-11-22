@@ -1,0 +1,13 @@
+{
+  "_fv": 89,
+  "_type": "feature",
+  "definition": {
+    "skipPlacement": false,
+    "generationStep": "VEGETAL_DECORATION",
+    "restrictionBiomes": [
+      "savanna",
+      "savanna_rock"
+    ],
+    "featurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"feature_container\" deletable=\"false\" x=\"40\" y=\"40\"><value name=\"feature\"><block type=\"feature_custom_structure\"><field name=\"structure\">cork_oak_wild</field><field name=\"x\">-5</field><field name=\"y\">-1</field><field name=\"z\">-4</field><field name=\"random_rotation\">TRUE</field><field name=\"random_mirror\">TRUE</field><value name=\"ignored_blocks\"><block type=\"block_holderset_list\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"1\"></mutation><field name=\"block0\">Blocks.STRUCTURE_BLOCK</field></block></value></block></value><next><block type=\"placement_rarity\"><field name=\"rarity\">98</field><next><block type=\"placement_in_square\"><next><block type=\"placement_heightmap\"><field name=\"heightmap\">OCEAN_FLOOR_WG</field><next><block type=\"placement_surface_water_depth\"><field name=\"depth\">0</field><comment pinned=\"false\" h=\"80\" w=\"160\">This is how deep the water can be for the tree to generate. If the value is 0, the tree will never be submerged</comment><next><block type=\"placement_environment_scan_advanced\"><field name=\"maxSteps\">1</field><field name=\"direction\">DOWN</field><value name=\"searchCondition\"><block type=\"block_predicate_is_air\"></block></value><value name=\"condition\"><block type=\"block_predicate_matching_blocks\"><field name=\"x\">0</field><field name=\"y\">-1</field><field name=\"z\">0</field><value name=\"blockSet\"><block type=\"block_holderset_list\"><mutation xmlns=\"http://www.w3.org/1999/xhtml\" inputs=\"3\"></mutation><field name=\"block0\">Blocks.DIRT#0</field><field name=\"block1\">Blocks.GRASS</field><field name=\"block2\">Blocks.DIRT#1</field></block></value></block></value><next><block type=\"placement_biome_filter\"></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
+  }
+}

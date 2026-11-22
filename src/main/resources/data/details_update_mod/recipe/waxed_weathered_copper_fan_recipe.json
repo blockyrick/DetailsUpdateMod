@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "minecraft:redstone",
+    "b": "minecraft:waxed_weathered_chiseled_copper",
+    "c": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "details_update_mod:waxed_weathered_copper_fan",
+    "count": 1
+  }
+}

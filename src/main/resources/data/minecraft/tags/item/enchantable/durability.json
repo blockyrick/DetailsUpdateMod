@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:copper_chisel",
+    "details_update_mod:iron_chisel",
+    "details_update_mod:flint_chisel",
+    "details_update_mod:glow_ink_bottle",
+    "details_update_mod:wooden_chisel",
+    "details_update_mod:netherite_chisel",
+    "details_update_mod:golden_chisel",
+    "details_update_mod:diamond_chisel"
+  ]
+}

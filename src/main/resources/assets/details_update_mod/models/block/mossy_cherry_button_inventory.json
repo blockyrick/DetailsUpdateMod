@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "details_update_mod:block/mossy_cherry_planks",
+    "particle": "details_update_mod:block/mossy_cherry_planks"
+  }
+}

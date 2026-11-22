@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STAINED_GLASS#1"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "Blocks.STAINED_GLASS#1",
+    "stoneCuttingReturnStack": "CUSTOM:OrangeStainedGlassSlab",
+    "name": "glass_recipe_17",
+    "namespace": "mod"
+  }
+}

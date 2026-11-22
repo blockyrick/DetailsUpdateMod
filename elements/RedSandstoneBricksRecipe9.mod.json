@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyRedSandstoneBricks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:MossyRedSandstoneBricks",
+    "stoneCuttingReturnStack": "CUSTOM:MossyRedSandstoneBricksWall",
+    "name": "red_sandstone_bricks_recipe_9",
+    "namespace": "mod"
+  }
+}

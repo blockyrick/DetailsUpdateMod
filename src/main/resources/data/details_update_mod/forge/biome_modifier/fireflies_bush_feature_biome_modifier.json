@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "mangrove_swamp",
+    "swamp"
+  ],
+  "features": "details_update_mod:fireflies_bush_feature",
+  "step": "vegetal_decoration"
+}

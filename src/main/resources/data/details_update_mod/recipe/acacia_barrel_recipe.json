@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:acacia_planks",
+    "b": "minecraft:acacia_slab"
+  },
+  "result": {
+    "id": "details_update_mod:acacia_barrel",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:andesite"
+  ],
+  "result": {
+    "id": "details_update_mod:andesite_button",
+    "count": 16
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CHERRY_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.CHERRY_SLAB",
+      "Blocks.CHERRY_SLAB"
+    ],
+    "recipeReturnStack": "CUSTOM:CherryTiles",
+    "name": "cherry_recipe_0",
+    "namespace": "mod"
+  }
+}

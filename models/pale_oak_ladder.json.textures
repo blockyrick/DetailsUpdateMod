@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pale_oak_ladder"
+      },
+      "name": "default"
+    }
+  }
+}

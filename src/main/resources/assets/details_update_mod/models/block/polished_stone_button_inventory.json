@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "details_update_mod:block/polished_stone",
+    "particle": "details_update_mod:block/polished_stone"
+  }
+}

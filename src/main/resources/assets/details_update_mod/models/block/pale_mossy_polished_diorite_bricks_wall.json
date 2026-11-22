@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "details_update_mod:block/pale_mossy_polished_diorite_bricks",
+    "particle": "details_update_mod:block/pale_mossy_polished_diorite_bricks"
+  }
+}

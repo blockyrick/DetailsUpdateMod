@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/pale_mossy_bricks",
+    "bottom": "details_update_mod:block/pale_mossy_bricks",
+    "top": "details_update_mod:block/pale_mossy_bricks",
+    "side": "details_update_mod:block/pale_mossy_bricks"
+  }
+}

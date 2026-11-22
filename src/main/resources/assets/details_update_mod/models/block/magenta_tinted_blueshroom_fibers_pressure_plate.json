@@ -1,0 +1,7 @@
+{
+  "parent": "block/pressure_plate_up",
+  "textures": {
+    "texture": "details_update_mod:block/magenta_tinted_blueshroom_fibers_planks",
+    "particle": "details_update_mod:block/magenta_tinted_blueshroom_fibers_planks"
+  }
+}

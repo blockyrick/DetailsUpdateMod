@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "details_update_mod:block/spruce_planks",
+    "up": "details_update_mod:block/spruce_planks",
+    "north": "details_update_mod:block/spruce_bookshelf",
+    "east": "details_update_mod:block/spruce_bookshelf",
+    "south": "details_update_mod:block/spruce_bookshelf",
+    "west": "details_update_mod:block/spruce_bookshelf",
+    "particle": "details_update_mod:block/spruce_planks"
+  }
+}

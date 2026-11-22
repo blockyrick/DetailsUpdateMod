@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/pale_mossy_azalea_planks",
+    "bottom": "details_update_mod:block/pale_mossy_azalea_planks",
+    "top": "details_update_mod:block/pale_mossy_azalea_planks",
+    "side": "details_update_mod:block/pale_mossy_azalea_planks"
+  }
+}

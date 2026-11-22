@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CHERRY_PLANKS",
+      "Items.BOOK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Items.BOOK",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS",
+      "Blocks.CHERRY_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:CherryBookShelf",
+    "name": "cherry_book_shelf_recipe",
+    "namespace": "mod"
+  }
+}

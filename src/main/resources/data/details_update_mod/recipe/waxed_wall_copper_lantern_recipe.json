@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:waxed_copper_lantern",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "details_update_mod:waxed_copper_wall_lantern",
+    "count": 1
+  }
+}

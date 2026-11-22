@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "river",
+  "features": "details_update_mod:river_gold_cluster",
+  "step": "underground_decoration"
+}

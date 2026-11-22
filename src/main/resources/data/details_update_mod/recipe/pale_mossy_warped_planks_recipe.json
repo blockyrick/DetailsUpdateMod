@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:warped_planks",
+    "b": "minecraft:pale_moss_block"
+  },
+  "result": {
+    "id": "details_update_mod:pale_mossy_warped_planks",
+    "count": 8
+  }
+}

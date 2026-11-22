@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:warped_stem",
+        "1": "minecraft:warped_stem_top",
+        "2": "minecraft:stripped_warped_stem"
+      }
+    }
+  }
+}

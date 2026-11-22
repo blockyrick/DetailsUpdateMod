@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CALCITE",
+      "CUSTOM:PolishedCalcite"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:PolishedCalcite",
+      "CUSTOM:PolishedCalcite",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PolishedCalcitePressurePlate",
+    "name": "calcite_19",
+    "namespace": "mod"
+  }
+}

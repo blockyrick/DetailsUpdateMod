@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "pale_pumpkin",
+        "1": "pale_pumpkin_bottom",
+        "2": "pale_pumpkin_top"
+      },
+      "name": "default"
+    }
+  }
+}

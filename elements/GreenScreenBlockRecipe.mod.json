@@ -1,0 +1,33 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Items.DYE#10",
+      "Items.GLOWSTONE_DUST",
+      "Blocks.GLASS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.DYE#10",
+      "",
+      "Items.GLOWSTONE_DUST",
+      "Blocks.GLASS",
+      "Items.GLOWSTONE_DUST",
+      "",
+      "Items.DYE#10",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:GreenScreenBlock",
+    "name": "green_screen_block_recipe",
+    "namespace": "mod"
+  }
+}

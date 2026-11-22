@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "details_update_mod:block/stripped_blueshroom_stem",
+    "bottom": "details_update_mod:block/stripped_blueshroom_stem",
+    "top": "details_update_mod:block/stripped_blueshroom_stem",
+    "side": "details_update_mod:block/stripped_blueshroom_stem"
+  }
+}

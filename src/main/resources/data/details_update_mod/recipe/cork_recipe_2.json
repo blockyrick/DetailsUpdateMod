@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "details_update_mod:cork_oak_planks"
+  ],
+  "result": {
+    "id": "details_update_mod:cork_oak_button",
+    "count": 16
+  }
+}

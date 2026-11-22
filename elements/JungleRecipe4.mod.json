@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyJunglePlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:MossyJunglePlanks",
+      "Items.STICK",
+      "CUSTOM:MossyJunglePlanks",
+      "CUSTOM:MossyJunglePlanks",
+      "Items.STICK",
+      "CUSTOM:MossyJunglePlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:MossyJungleFence",
+    "name": "jungle_recipe_4",
+    "namespace": "mod"
+  }
+}

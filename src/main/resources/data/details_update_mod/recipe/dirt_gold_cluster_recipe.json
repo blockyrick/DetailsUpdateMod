@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:gold_nugget",
+    "minecraft:dirt",
+    "minecraft:gold_nugget"
+  ],
+  "result": {
+    "id": "details_update_mod:dirt_gold_cluster",
+    "count": 1
+  }
+}

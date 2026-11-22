@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "frozen_peaks",
+    "frozen_river",
+    "ice_spikes",
+    "jagged_peaks",
+    "snowy_slopes",
+    "snowy_beach",
+    "snowy_plains",
+    "snowy_taiga"
+  ],
+  "features": "details_update_mod:snowdrop_flower_placement",
+  "step": "vegetal_decoration"
+}

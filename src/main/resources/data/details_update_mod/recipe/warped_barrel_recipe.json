@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "a a",
+    "aba"
+  ],
+  "key": {
+    "a": "minecraft:warped_planks",
+    "b": "minecraft:warped_slab"
+  },
+  "result": {
+    "id": "details_update_mod:warped_barrel",
+    "count": 1
+  }
+}

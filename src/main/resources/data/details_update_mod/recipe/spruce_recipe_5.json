@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_spruce_planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_spruce_fence",
+    "count": 3
+  }
+}

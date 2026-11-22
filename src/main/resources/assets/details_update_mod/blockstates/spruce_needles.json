@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,needles=1": {
+      "model": "details_update_mod:block/spruce_needles_0"
+    },
+    "facing=north,needles=2": {
+      "model": "details_update_mod:block/spruce_needles_1"
+    },
+    "facing=north,needles=3": {
+      "model": "details_update_mod:block/spruce_needles_2"
+    },
+    "facing=north,needles=0": {
+      "model": "details_update_mod:block/spruce_needles"
+    },
+    "facing=east,needles=1": {
+      "model": "details_update_mod:block/spruce_needles_0",
+      "y": 90
+    },
+    "facing=east,needles=2": {
+      "model": "details_update_mod:block/spruce_needles_1",
+      "y": 90
+    },
+    "facing=east,needles=3": {
+      "model": "details_update_mod:block/spruce_needles_2",
+      "y": 90
+    },
+    "facing=east,needles=0": {
+      "model": "details_update_mod:block/spruce_needles",
+      "y": 90
+    },
+    "facing=south,needles=1": {
+      "model": "details_update_mod:block/spruce_needles_0",
+      "y": 180
+    },
+    "facing=south,needles=2": {
+      "model": "details_update_mod:block/spruce_needles_1",
+      "y": 180
+    },
+    "facing=south,needles=3": {
+      "model": "details_update_mod:block/spruce_needles_2",
+      "y": 180
+    },
+    "facing=south,needles=0": {
+      "model": "details_update_mod:block/spruce_needles",
+      "y": 180
+    },
+    "facing=west,needles=1": {
+      "model": "details_update_mod:block/spruce_needles_0",
+      "y": 270
+    },
+    "facing=west,needles=2": {
+      "model": "details_update_mod:block/spruce_needles_1",
+      "y": 270
+    },
+    "facing=west,needles=3": {
+      "model": "details_update_mod:block/spruce_needles_2",
+      "y": 270
+    },
+    "facing=west,needles=0": {
+      "model": "details_update_mod:block/spruce_needles",
+      "y": 270
+    }
+  }
+}

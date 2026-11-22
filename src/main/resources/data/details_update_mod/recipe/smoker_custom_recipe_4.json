@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "details_update_mod:spooky_weeping_willow_log",
+    "b": "minecraft:furnace"
+  },
+  "result": {
+    "id": "minecraft:smoker",
+    "count": 1
+  }
+}

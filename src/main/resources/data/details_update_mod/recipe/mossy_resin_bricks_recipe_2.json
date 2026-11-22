@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "details_update_mod:mossy_resin_bricks",
+  "result": {
+    "id": "details_update_mod:mossy_resin_bricks_slab",
+    "count": 2
+  }
+}

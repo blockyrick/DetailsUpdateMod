@@ -1,0 +1,7 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "details_update_mod:block/cattail_stage_2_top",
+    "particle": "details_update_mod:block/cattail_stage_2_top"
+  }
+}

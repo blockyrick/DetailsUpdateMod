@@ -1,0 +1,32 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:IronPlateBlock",
+      "Items.IRON_INGOT"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:IronPlateBlock",
+      "Items.IRON_INGOT",
+      "CUSTOM:IronPlateBlock",
+      "CUSTOM:IronPlateBlock",
+      "Items.IRON_INGOT",
+      "CUSTOM:IronPlateBlock",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:IronPlateFence",
+    "name": "iron_derivative_recipe_3",
+    "namespace": "mod"
+  }
+}

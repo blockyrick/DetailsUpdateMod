@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CRIMSON_STEM"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "Blocks.CRIMSON_STEM",
+    "stoneCuttingReturnStack": "CUSTOM:HollowCrimsonStem",
+    "name": "hollow_log_recipe_6",
+    "namespace": "mod"
+  }
+}

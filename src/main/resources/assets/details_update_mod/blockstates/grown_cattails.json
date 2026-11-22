@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "details_update_mod:block/grown_cattails"
+    },
+    "half=lower": {
+      "model": "details_update_mod:block/grown_cattails_bottom"
+    }
+  }
+}

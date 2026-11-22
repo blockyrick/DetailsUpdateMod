@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:cyan_concrete",
+  "result": {
+    "id": "details_update_mod:cyan_concrete_pressure_plate",
+    "count": 8
+  }
+}

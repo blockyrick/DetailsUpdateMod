@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/overworld_quartz_ore",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:quartz_crystal",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

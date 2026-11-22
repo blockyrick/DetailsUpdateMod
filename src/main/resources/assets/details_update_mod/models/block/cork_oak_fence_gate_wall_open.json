@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_fence_gate_wall_open",
+  "textures": {
+    "texture": "details_update_mod:block/cork_oak_planks",
+    "particle": "details_update_mod:block/cork_oak_planks"
+  }
+}

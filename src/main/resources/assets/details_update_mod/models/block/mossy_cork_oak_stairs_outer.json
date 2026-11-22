@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_cork_oak_planks",
+    "bottom": "details_update_mod:block/mossy_cork_oak_planks",
+    "top": "details_update_mod:block/mossy_cork_oak_planks",
+    "side": "details_update_mod:block/mossy_cork_oak_planks"
+  }
+}

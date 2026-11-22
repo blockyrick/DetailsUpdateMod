@@ -1,0 +1,7 @@
+{
+  "parent": "block/flower_pot_cross",
+  "textures": {
+    "plant": "details_update_mod:block/glowshroom_fungus",
+    "particle": "details_update_mod:block/glowshroom_fungus"
+  }
+}

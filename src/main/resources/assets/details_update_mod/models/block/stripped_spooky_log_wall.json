@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "details_update_mod:block/stripped_spooky_weeping_willow_log",
+    "particle": "details_update_mod:block/stripped_spooky_weeping_willow_log"
+  }
+}

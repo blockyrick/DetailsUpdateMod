@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:stripped_blueshroom_hyphae"
+  },
+  "result": {
+    "id": "details_update_mod:stripped_blueshroom_hyphae_slab",
+    "count": 6
+  }
+}

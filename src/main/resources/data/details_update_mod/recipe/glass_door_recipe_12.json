@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:blue_stained_glass"
+  },
+  "result": {
+    "id": "details_update_mod:blue_stained_glass_door",
+    "count": 3
+  }
+}

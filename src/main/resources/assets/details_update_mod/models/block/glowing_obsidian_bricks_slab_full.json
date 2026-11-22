@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "details_update_mod:block/glowing_obsidian_bricks",
+    "bottom": "details_update_mod:block/glowing_obsidian_bricks",
+    "top": "details_update_mod:block/glowing_obsidian_bricks",
+    "side": "details_update_mod:block/glowing_obsidian_bricks"
+  }
+}

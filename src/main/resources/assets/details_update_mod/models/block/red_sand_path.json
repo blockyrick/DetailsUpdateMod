@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/red_sand_path",
+  "textures": {
+    "all": "details_update_mod:block/red_sand_path",
+    "particle": "details_update_mod:block/red_sand_path",
+    "0": "details_update_mod:block/red_sand_path"
+  }
+}

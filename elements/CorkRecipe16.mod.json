@@ -1,0 +1,31 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:CorkOakLog"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:CorkOakLog",
+      "CUSTOM:CorkOakLog",
+      "",
+      "CUSTOM:CorkOakLog",
+      "CUSTOM:CorkOakLog",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:CorkOakWood",
+    "name": "cork_recipe_16",
+    "namespace": "mod"
+  }
+}

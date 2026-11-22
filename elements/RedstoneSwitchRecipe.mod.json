@@ -1,0 +1,35 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.STONE_SLAB#0",
+      "Items.REDSTONE",
+      "Items.QUARTZ",
+      "Items.COPPER_NUGGET",
+      "Blocks.LEVER"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "REDSTONE",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.COPPER_NUGGET",
+      "",
+      "Items.QUARTZ",
+      "Items.REDSTONE",
+      "Blocks.LEVER",
+      "Blocks.STONE_SLAB#0",
+      "Blocks.STONE_SLAB#0",
+      "Blocks.STONE_SLAB#0"
+    ],
+    "recipeReturnStack": "CUSTOM:RedstoneSwitch",
+    "name": "redstone_switch_recipe",
+    "namespace": "mod"
+  }
+}

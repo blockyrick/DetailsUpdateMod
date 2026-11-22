@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "details_update_mod:far_lands"
+    },
+    "title": {
+      "translate": "advancements.far_far_away.title"
+    },
+    "description": {
+      "translate": "advancements.far_far_away.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "far_far_away_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 10,
+    "loot": [
+      "details_update_mod:entities/far_far_away_adv_loot_table"
+    ]
+  },
+  "parent": "minecraft:adventure/adventuring_time"
+}

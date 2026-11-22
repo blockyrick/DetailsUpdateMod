@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "details_update_mod:mossy_stone_wall",
+    "details_update_mod:mossy_stone",
+    "details_update_mod:mossy_stone_button",
+    "details_update_mod:mossy_stone_stairs",
+    "details_update_mod:mossy_stone_slab",
+    "details_update_mod:mossy_stone_pressure_plate"
+  ]
+}

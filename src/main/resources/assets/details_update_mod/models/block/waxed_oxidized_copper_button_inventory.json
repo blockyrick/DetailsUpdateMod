@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "details_update_mod:block/oxidized_copper",
+    "particle": "details_update_mod:block/oxidized_copper"
+  }
+}

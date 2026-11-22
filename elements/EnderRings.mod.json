@@ -1,0 +1,11 @@
+{
+  "_fv": 89,
+  "_type": "painting",
+  "definition": {
+    "texture": "end_rings_painting",
+    "width": 64,
+    "height": 32,
+    "title": "Ender Rings",
+    "author": "BlockyRick"
+  }
+}

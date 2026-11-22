@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "plains",
+    "sunflower_plains",
+    "meadow"
+  ],
+  "features": "details_update_mod:windy_tree_gen_feature",
+  "step": "vegetal_decoration"
+}

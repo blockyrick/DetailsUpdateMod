@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "details_update_mod:block/windy_wood_planks",
+    "bottom": "details_update_mod:block/windy_wood_planks",
+    "top": "details_update_mod:block/windy_wood_planks",
+    "side": "details_update_mod:block/windy_wood_planks"
+  }
+}

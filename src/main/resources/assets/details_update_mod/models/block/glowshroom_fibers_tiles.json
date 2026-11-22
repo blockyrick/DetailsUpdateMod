@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/glowshroom_fibers_tiles",
+  "textures": {
+    "all": "details_update_mod:block/glowshroom_fibers_planks",
+    "particle": "details_update_mod:block/glowshroom_fibers_planks",
+    "4": "details_update_mod:block/glowshroom_fibers_planks"
+  }
+}

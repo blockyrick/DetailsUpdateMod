@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "minecraft:dirt",
+        "1": "dirt_hole",
+        "2": "dirt_hole_void"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": "details_update_mod:glowshroom_stem"
+  },
+  "result": {
+    "id": "details_update_mod:glowshroom_stem_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:red_sand"
+  ],
+  "result": {
+    "id": "details_update_mod:red_sand_layer",
+    "count": 8
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "details_update_mod:blueshroom_hyphae"
+  ],
+  "result": {
+    "id": "details_update_mod:blueshroom_fibers_planks",
+    "count": 4
+  }
+}

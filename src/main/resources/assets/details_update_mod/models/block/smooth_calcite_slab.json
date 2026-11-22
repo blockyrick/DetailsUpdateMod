@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "details_update_mod:block/polished_calcite",
+    "bottom": "details_update_mod:block/polished_calcite",
+    "top": "details_update_mod:block/polished_calcite",
+    "side": "details_update_mod:block/polished_calcite"
+  }
+}

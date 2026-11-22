@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/potted_elanofthe_nether",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flower_pot"
+        }
+      ]
+    },
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:elan_of_the_nether"
+        }
+      ]
+    }
+  ]
+}

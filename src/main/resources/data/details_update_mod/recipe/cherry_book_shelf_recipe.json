@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:cherry_planks",
+    "b": "minecraft:book"
+  },
+  "result": {
+    "id": "details_update_mod:cherry_book_shelf",
+    "count": 1
+  }
+}

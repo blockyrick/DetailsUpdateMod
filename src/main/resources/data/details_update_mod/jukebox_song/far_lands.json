@@ -1,0 +1,8 @@
+{
+  "comparator_output": 1,
+  "description": {
+    "translate": "item.details_update_mod.far_lands.desc"
+  },
+  "length_in_seconds": 294,
+  "sound_event": "details_update_mod:disc_far_lands"
+}

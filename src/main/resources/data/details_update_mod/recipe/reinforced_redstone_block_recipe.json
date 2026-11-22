@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "details_update_mod:reinforced_redstone_block",
+    "count": 4
+  }
+}

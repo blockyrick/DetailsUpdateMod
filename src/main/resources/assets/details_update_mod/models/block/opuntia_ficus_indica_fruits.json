@@ -1,0 +1,11 @@
+{
+  "parent": "details_update_mod:custom/opuntia_ficus_indica_fruits",
+  "textures": {
+    "all": "minecraft:block/cactus_side",
+    "particle": "minecraft:block/cactus_side",
+    "0": "minecraft:block/cactus_bottom",
+    "1": "minecraft:block/cactus_side",
+    "2": "minecraft:block/cactus_top",
+    "3": "details_update_mod:block/ficus_indica"
+  }
+}

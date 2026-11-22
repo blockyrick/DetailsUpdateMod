@@ -1,0 +1,10 @@
+{
+  "parent": "details_update_mod:custom/redstone_switch_and_off",
+  "textures": {
+    "all": "details_update_mod:block/redstone_switch_bottom",
+    "particle": "details_update_mod:block/redstone_switch_bottom",
+    "0": "details_update_mod:block/redstone_switch_and",
+    "1": "details_update_mod:block/redstone_switch_bottom",
+    "2": "details_update_mod:block/lever"
+  }
+}

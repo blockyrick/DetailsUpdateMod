@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "4": "spooky_weeping_willow_planks"
+      }
+    }
+  }
+}
