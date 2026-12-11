@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Generic",
@@ -50,6 +50,7 @@
         ]
       }
     ],
+    "lootTableToModify": "minecraft:gameplay/sniffer_digging",
     "name": "gameplay/custom_sniffer_loot_table",
     "namespace": "mod"
   }

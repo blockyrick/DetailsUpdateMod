@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_side",
+  "textures": {
+    "wall": "details_update_mod:block/mossy_cinnabar_bricks",
+    "particle": "details_update_mod:block/mossy_cinnabar_bricks"
+  }
+}

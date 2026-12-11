@@ -11,7 +11,7 @@ import net.minecraft.core.BlockPos;
 
 public class ReinforcedRedstoneBlockBlock extends Block {
 	public ReinforcedRedstoneBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.COPPER).strength(3f, 30f).pushReaction(PushReaction.BLOCK));
+		super(properties.sound(SoundType.COPPER).strength(3f, 30f).pushReaction(PushReaction.IMMOVEABLE));
 	}
 
 	@Override

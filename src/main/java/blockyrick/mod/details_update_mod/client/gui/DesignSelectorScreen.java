@@ -29,8 +29,8 @@ public class DesignSelectorScreen extends AbstractContainerScreen<DesignSelector
 	private Button button_set;
 	private static final Identifier BACKGROUND = Identifier.parse("details_update_mod:textures/screens/design_selector.png");
 
-	public DesignSelectorScreen(DesignSelectorMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 49);
+	public DesignSelectorScreen(DesignSelectorMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 49);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

@@ -121,6 +121,7 @@ public class DetailsUpdateModModBlockEntities {
 			WhiteStainedGlassJarBlockEntity::new);
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<YellowStainedGlassJarBlockEntity>> YELLOW_STAINED_GLASS_JAR = register("yellow_stained_glass_jar", DetailsUpdateModModBlocks.YELLOW_STAINED_GLASS_JAR,
 			YellowStainedGlassJarBlockEntity::new);
+	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PoplarBarrelBlockEntity>> POPLAR_BARREL = register("poplar_barrel", DetailsUpdateModModBlocks.POPLAR_BARREL, PoplarBarrelBlockEntity::new);
 
 	// Start of user code block custom block entities
 	// End of user code block custom block entities
@@ -189,5 +190,6 @@ public class DetailsUpdateModModBlockEntities {
 		event.registerBlockEntity(Capabilities.Item.BLOCK, RED_STAINED_GLASS_JAR.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, WHITE_STAINED_GLASS_JAR.get(), WorldlyContainerWrapper::new);
 		event.registerBlockEntity(Capabilities.Item.BLOCK, YELLOW_STAINED_GLASS_JAR.get(), WorldlyContainerWrapper::new);
+		event.registerBlockEntity(Capabilities.Item.BLOCK, POPLAR_BARREL.get(), WorldlyContainerWrapper::new);
 	}
 }

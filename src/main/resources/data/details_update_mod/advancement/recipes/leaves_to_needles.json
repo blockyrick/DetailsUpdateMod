@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:leaves_to_needles"
+        "recipes": "details_update_mod:leaves_to_needles"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

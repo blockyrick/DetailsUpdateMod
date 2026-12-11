@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:lingering_potion",
+    "potion_contents": {
+      "potions": "minecraft:mundane"
+    }
+  },
+  "reagent": {
+    "item": "minecraft:glow_ink_sac"
+  },
+  "output": {
+    "id": "details_update_mod:glow_ink_bottle"
+  }
+}

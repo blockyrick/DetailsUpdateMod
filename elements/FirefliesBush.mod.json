@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "plant",
   "definition": {
     "renderType": 120,
@@ -44,7 +44,7 @@
     "specialInformation": {
       "fixedValue": [
         "The original Firefly Bush.",
-        "Added in 2023 before Mojang."
+        "§7 Added in 2023 before the official by Mojang."
       ]
     },
     "creativeTabs": [

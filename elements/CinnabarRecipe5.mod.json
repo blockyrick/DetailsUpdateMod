@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.CINNABAR_BRICKS",
+      "Blocks.CINNABAR_BRICKS"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyCinnabarBricks",
+    "name": "cinnabar_recipe_5",
+    "namespace": "mod"
+  }
+}

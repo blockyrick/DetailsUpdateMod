@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/mossy_cinnabar_bricks_stairs",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:mossy_cinnabar_bricks_stairs"
+        }
+      ]
+    }
+  ]
+}

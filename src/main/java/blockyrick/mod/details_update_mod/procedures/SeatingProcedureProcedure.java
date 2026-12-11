@@ -8,9 +8,11 @@ import net.neoforged.bus.api.Event;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.server.permissions.LevelBasedPermissionSet;
@@ -32,6 +34,8 @@ public class SeatingProcedureProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -47,34 +51,34 @@ public class SeatingProcedureProcedure {
 					&& world.getBlockState(BlockPos.containing(x, y + 2, z)).canOcclude() == false && world.getBlockState(BlockPos.containing(x, y, z)).canOcclude()
 					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:not_seats"))) == false) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				if (world instanceof ServerLevel _level)
 					_level.getServer().getCommands().performPrefixedCommand(
-							new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+							new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 							("kill @e[type=armor_stand,tag=seat,x=" + x + ",y=" + y + ",z=" + z + ",distance=..1.5]"));
 				if (((world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("minecraft:stairs")))
 						|| (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("minecraft:slabs")))) == true) {
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(
-								new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 								("summon armor_stand " + (x + 0.5) + " " + (y + 0.5) + " " + (z + 0.5) + " {Tags:[\"seat\"],Invisible:1b,NoGravity:1b,Marker:1b}"));
 					{
 						Entity _ent = entity;
 						if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 							_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-									LevelBasedPermissionSet.OWNER, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "ride @s mount @e[type=armor_stand,tag=seat,distance=..4,limit=1,sort=nearest]");
+									LevelBasedPermissionSet.OWNER, _ent.level().getServer(), _ent), "ride @s mount @e[type=armor_stand,tag=seat,distance=..4,limit=1,sort=nearest]");
 						}
 					}
 				} else {
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(
-								new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 								("summon armor_stand " + (x + 0.5) + " " + (y + 1.01) + " " + (z + 0.5) + " {Tags:[\"seat\"],Invisible:1b,NoGravity:1b,Marker:1b}"));
 					{
 						Entity _ent = entity;
 						if (!_ent.level().isClientSide() && _ent.level().getServer() != null) {
 							_ent.level().getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, _ent.position(), _ent.getRotationVector(), _ent.level() instanceof ServerLevel ? (ServerLevel) _ent.level() : null,
-									LevelBasedPermissionSet.OWNER, _ent.getName().getString(), _ent.getDisplayName(), _ent.level().getServer(), _ent), "ride @s mount @e[type=armor_stand,tag=seat,distance=..4,limit=1,sort=nearest]");
+									LevelBasedPermissionSet.OWNER, _ent.level().getServer(), _ent), "ride @s mount @e[type=armor_stand,tag=seat,distance=..4,limit=1,sort=nearest]");
 						}
 					}
 				}

@@ -89,9 +89,4 @@ public class StrippedHollowPaleOakLogBlock extends Block implements SimpleWaterl
 		}
 		return super.updateShape(state, world, scheduledTickAccess, currentPos, facing, facingPos, facingState, random);
 	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 20;
-	}
 }

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:stripped_birch_wood"
+        "recipes": "minecraft:stripped_birch_wood"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

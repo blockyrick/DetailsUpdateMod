@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "minecraft:poplar_planks"
+  },
+  "result": {
+    "id": "minecraft:poplar_pressure_plate",
+    "count": 16
+  }
+}

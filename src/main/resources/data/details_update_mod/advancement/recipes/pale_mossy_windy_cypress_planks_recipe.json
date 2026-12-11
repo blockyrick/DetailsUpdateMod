@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:pale_mossy_windy_cypress_planks_recipe"
+        "recipes": "details_update_mod:pale_mossy_windy_cypress_planks_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -11,12 +11,14 @@ import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.Container;
+import net.minecraft.util.Prediction;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.permissions.LevelBasedPermissionSet;
 import net.minecraft.server.level.ServerLevel;
@@ -66,11 +68,11 @@ public class JarRightclickedProcedure {
 				}
 			} else if (entity.getData(DetailsUpdateModModVariables.PLAYER_VARIABLES).special_key == 1) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).copy();
 					_setstack.setCount(itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).getCount());
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
@@ -82,7 +84,7 @@ public class JarRightclickedProcedure {
 			}
 			if (effects == 1) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.barrel.open")), SoundSource.NEUTRAL, (float) 0.5, 2);
@@ -92,12 +94,12 @@ public class JarRightclickedProcedure {
 				}
 				if (world instanceof ServerLevel _level)
 					_level.getServer().getCommands().performPrefixedCommand(
-							new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+							new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 							("kill @e[type=item_display,tag=idw_jar,x=" + x + ",y=" + y + ",z=" + z + ",distance=..1]"));
 				if (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).getCount() > 0) {
 					if (world instanceof ServerLevel _level)
 						_level.getServer().getCommands().performPrefixedCommand(
-								new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+								new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 								("summon item_display " + (x + 0.5) + " " + (y + 0.3) + " " + (z + 0.5) + " {Tags:[\"idw_jar\"],item:{id:\"" + GetItemIdProcedure.execute(itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy())
 										+ "\",count:1},item_display:\"fixed\",billboard:\"vertical\",transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[0.6f,0.6f,0.6f],view_range:0.25f}}"));
 				}
@@ -113,7 +115,7 @@ public class JarRightclickedProcedure {
 				effects = 0;
 			} else if (effects == 2) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.barrel.open")), SoundSource.NEUTRAL, (float) 0.5, 2);
@@ -123,7 +125,7 @@ public class JarRightclickedProcedure {
 				}
 				if (world instanceof ServerLevel _level)
 					_level.getServer().getCommands().performPrefixedCommand(
-							new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, "", Component.literal(""), _level.getServer(), null).withSuppressedOutput(),
+							new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 							("kill @e[type=item_display,tag=idw_jar,x=" + x + ",y=" + y + ",z=" + z + ",distance=..1]"));
 				DetailsUpdateModMod.queueServerWork(15, () -> {
 					if (world instanceof Level _level) {

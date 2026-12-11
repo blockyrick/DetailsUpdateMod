@@ -27,6 +27,7 @@
     "details_update_mod:cork_oak_pressure_plate",
     "details_update_mod:pale_mossy_dark_oak_pressure_plate",
     "details_update_mod:pale_mossy_cork_oak_pressure_plate",
+    "details_update_mod:mossy_poplar_pressure_plate",
     "details_update_mod:mossy_spooky_weeping_willow_pressure_plate",
     "details_update_mod:pale_mossy_cherry_pressure_plate",
     "details_update_mod:magenta_tinted_blueshroom_fibers_pressure_plate",
@@ -38,6 +39,7 @@
     "details_update_mod:orange_tinted_glowshroom_fibers_pressure_plate",
     "details_update_mod:mossy_crimson_pressure_plate",
     "details_update_mod:pale_mossy_oak_pressure_plate",
+    "details_update_mod:pale_mossy_poplar_pressure_plate",
     "details_update_mod:spooky_weeping_willow_pressure_plate"
   ]
 }

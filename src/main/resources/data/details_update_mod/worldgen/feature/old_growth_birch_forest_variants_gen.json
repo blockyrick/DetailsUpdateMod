@@ -1,0 +1,182 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "minecraft:no_op"
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.3,
+      "feature": {
+        "feature": {
+          "type": "minecraft:tree",
+          "below_trunk_provider": {
+            "type": "minecraft:rule_based",
+            "rules": [
+              {
+                "if_true": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:cannot_replace_below_tree_trunk"
+                  }
+                },
+                "then": {
+                  "id": "minecraft:dirt"
+                }
+              }
+            ]
+          },
+          "foliage_provider": {
+            "id": "details_update_mod:spring_birch_leaves"
+          },
+          "trunk_provider": {
+            "id": "minecraft:birch_log"
+          },
+          "ignore_vines": true,
+          "foliage_placer": {
+            "type": "minecraft:blob_foliage_placer",
+            "radius": 2,
+            "offset": 0,
+            "height": 3
+          },
+          "trunk_placer": {
+            "type": "minecraft:straight_trunk_placer",
+            "base_height": 10,
+            "height_rand_a": 2,
+            "height_rand_b": 1
+          },
+          "minimum_size": {
+            "type": "minecraft:two_layers_feature_size",
+            "limit": 1,
+            "lower_size": 0,
+            "upper_size": 1
+          },
+          "decorators": [
+            {
+              "type": "minecraft:beehive",
+              "probability": 0.02
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.3,
+      "feature": {
+        "feature": {
+          "type": "minecraft:tree",
+          "below_trunk_provider": {
+            "type": "minecraft:rule_based",
+            "rules": [
+              {
+                "if_true": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:cannot_replace_below_tree_trunk"
+                  }
+                },
+                "then": {
+                  "id": "minecraft:dirt"
+                }
+              }
+            ]
+          },
+          "foliage_provider": {
+            "id": "details_update_mod:golden_birch_leaves"
+          },
+          "trunk_provider": {
+            "id": "minecraft:birch_log"
+          },
+          "ignore_vines": true,
+          "foliage_placer": {
+            "type": "minecraft:blob_foliage_placer",
+            "radius": 2,
+            "offset": 0,
+            "height": 3
+          },
+          "trunk_placer": {
+            "type": "minecraft:straight_trunk_placer",
+            "base_height": 10,
+            "height_rand_a": 2,
+            "height_rand_b": 1
+          },
+          "minimum_size": {
+            "type": "minecraft:two_layers_feature_size",
+            "limit": 1,
+            "lower_size": 0,
+            "upper_size": 1
+          },
+          "decorators": [
+            {
+              "type": "minecraft:beehive",
+              "probability": 0.02
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.5,
+      "feature": {
+        "feature": {
+          "type": "minecraft:tree",
+          "below_trunk_provider": {
+            "type": "minecraft:rule_based",
+            "rules": [
+              {
+                "if_true": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:cannot_replace_below_tree_trunk"
+                  }
+                },
+                "then": {
+                  "id": "minecraft:dirt"
+                }
+              }
+            ]
+          },
+          "foliage_provider": {
+            "id": "details_update_mod:pacific_birch_leaves"
+          },
+          "trunk_provider": {
+            "id": "minecraft:birch_log"
+          },
+          "ignore_vines": true,
+          "foliage_placer": {
+            "type": "minecraft:blob_foliage_placer",
+            "radius": 2,
+            "offset": 0,
+            "height": 3
+          },
+          "trunk_placer": {
+            "type": "minecraft:straight_trunk_placer",
+            "base_height": 10,
+            "height_rand_a": 2,
+            "height_rand_b": 1
+          },
+          "minimum_size": {
+            "type": "minecraft:two_layers_feature_size",
+            "limit": 1,
+            "lower_size": 0,
+            "upper_size": 1
+          },
+          "decorators": [
+            {
+              "type": "minecraft:beehive",
+              "probability": 0.02
+            }
+          ]
+        },
+        "placement": []
+      }
+    }
+  ]
+}

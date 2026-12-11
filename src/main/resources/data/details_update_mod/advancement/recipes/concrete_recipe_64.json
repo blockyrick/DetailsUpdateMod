@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:concrete_recipe_64"
+        "recipes": "details_update_mod:concrete_recipe_64"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

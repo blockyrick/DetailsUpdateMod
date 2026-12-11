@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:diorite_7"
+        "recipes": "details_update_mod:diorite_7"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -12,14 +12,16 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.util.ProblemReporter;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
@@ -39,6 +41,8 @@ public class FrozenBushWaxingProcedureProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -50,7 +54,7 @@ public class FrozenBushWaxingProcedureProcedure {
 			return;
 		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == Items.HONEYCOMB && DetailsUpdateModModBlocks.FROZEN_BUSH.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof ServerLevel _level)
 				_level.sendParticles(ParticleTypes.WAX_ON, x, y, z, 5, 1, 1, 1, 0.4);
 			{
@@ -92,10 +96,9 @@ public class FrozenBushWaxingProcedureProcedure {
 			if (entity instanceof Player _plr8 && _plr8.gameMode() == GameType.SURVIVAL) {
 				(entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).shrink(1);
 			}
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem
-				&& DetailsUpdateModModBlocks.WAXED_FROZEN_BUSH.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && DetailsUpdateModModBlocks.WAXED_FROZEN_BUSH.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof ServerLevel _level)
 				_level.sendParticles(ParticleTypes.WAX_OFF, x, y, z, 5, 1, 1, 1, 0.4);
 			{

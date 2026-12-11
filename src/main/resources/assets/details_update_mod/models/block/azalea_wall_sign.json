@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_sign",
+  "textures": {
+    "all": "details_update_mod:block/signs/azalea_sign",
+    "particle": "details_update_mod:block/azalea_planks"
+  }
+}

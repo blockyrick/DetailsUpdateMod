@@ -9,9 +9,11 @@ import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerLevel;
@@ -33,6 +35,8 @@ public class ColorReactionProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -45,7 +49,7 @@ public class ColorReactionProcedure {
 		if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_PLANKS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -78,7 +82,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_STAIRS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -111,7 +115,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_SLAB.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -144,7 +148,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_FENCE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -177,7 +181,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_FENCE_GATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -210,7 +214,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_PRESSURE_PLATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -243,7 +247,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_BUTTON.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -276,7 +280,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.BLUESHROOM_FIBERS_TILES.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -310,7 +314,7 @@ public class ColorReactionProcedure {
 		if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_PLANKS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -343,7 +347,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_STAIRS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -376,7 +380,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_SLAB.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -409,7 +413,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_FENCE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -442,7 +446,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_FENCE_GATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -475,7 +479,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_PRESSURE_PLATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -508,7 +512,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_BUTTON.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -541,7 +545,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.PURPLE_TINTED_BLUESHROOM_FIBERS_TILES.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -575,7 +579,7 @@ public class ColorReactionProcedure {
 		if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_PLANKS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -608,7 +612,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_STAIRS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -641,7 +645,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_SLAB.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -674,7 +678,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_FENCE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -707,7 +711,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_FENCE_GATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -740,7 +744,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_PRESSURE_PLATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -773,7 +777,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_BUTTON.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -806,7 +810,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.GLOWSHROOM_FIBERS_TILES.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -840,7 +844,7 @@ public class ColorReactionProcedure {
 		if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_PLANKS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -873,7 +877,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_STAIRS.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -906,7 +910,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_SLAB.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -939,7 +943,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_FENCE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -972,7 +976,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_FENCE_GATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -1005,7 +1009,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_PRESSURE_PLATE.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -1038,7 +1042,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_BUTTON.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);
@@ -1071,7 +1075,7 @@ public class ColorReactionProcedure {
 		} else if (DetailsUpdateModModBlocks.ORANGE_TINTED_GLOWSHROOM_FIBERS_TILES.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DetailsUpdateModModItems.GLOW_INK_BOTTLE.get()) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.glow_ink_sac.use")), SoundSource.NEUTRAL, 1, 1);

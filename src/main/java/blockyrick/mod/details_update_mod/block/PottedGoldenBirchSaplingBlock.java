@@ -5,14 +5,12 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.resources.Identifier;
 
 import blockyrick.mod.details_update_mod.init.DetailsUpdateModModBlocks;
 
 public class PottedGoldenBirchSaplingBlock extends FlowerPotBlock {
 	public PottedGoldenBirchSaplingBlock(BlockBehaviour.Properties properties) {
-		super(() -> (FlowerPotBlock) Blocks.FLOWER_POT, () -> DetailsUpdateModModBlocks.GOLDEN_BIRCH_SAPLING.get(), properties.instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
-		((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(Identifier.parse("details_update_mod:golden_birch_sapling"), () -> this);
+		super(() -> (FlowerPotBlock) Blocks.FLOWER_POT, () -> DetailsUpdateModModBlocks.GOLDEN_BIRCH_SAPLING.get(), properties.instabreak().noOcclusion().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 	}
 
 	@Override

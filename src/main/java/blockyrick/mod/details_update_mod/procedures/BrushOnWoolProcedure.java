@@ -10,11 +10,13 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.BlockTags;
@@ -34,6 +36,8 @@ public class BrushOnWoolProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -48,11 +52,11 @@ public class BrushOnWoolProcedure {
 		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == Items.BRUSH
 				&& (entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).is(ItemTags.create(Identifier.parse("details_update_mod:dyes")))
 				&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks")))) {
-			if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.WHITE_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WHITE_WOOL)) {
+			if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.white()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.white())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.WHITE_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.white().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -66,11 +70,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.ORANGE_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.ORANGE_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.orange()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.orange())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.ORANGE_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.orange().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -84,11 +88,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.RED_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.RED_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.red()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.red())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.RED_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.red().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -102,11 +106,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.GREEN_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.GREEN_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.green()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.green())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.GREEN_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.green().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -120,11 +124,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.BROWN_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.BROWN_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.brown()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.brown())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.BROWN_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.brown().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -138,11 +142,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.BLUE_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.BLUE_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.blue()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.blue())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.BLUE_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.blue().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -156,11 +160,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.PURPLE_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.PURPLE_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.purple()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.purple())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.PURPLE_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.purple().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -174,11 +178,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.CYAN_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.CYAN_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.cyan()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.cyan())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.CYAN_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.cyan().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -192,11 +196,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.LIGHT_GRAY_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.LIGHT_GRAY_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.lightGray()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.lightGray())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.LIGHT_GRAY_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.lightGray().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -210,11 +214,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.GRAY_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.GRAY_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.gray()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.gray())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.GRAY_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.gray().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -228,11 +232,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.PINK_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.PINK_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.pink()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.pink())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.PINK_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.pink().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -246,11 +250,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.LIME_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.LIME_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.lime()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.lime())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.LIME_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.lime().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -264,11 +268,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.YELLOW_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.YELLOW_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.yellow()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.yellow())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.YELLOW_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.yellow().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -282,11 +286,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.LIGHT_BLUE_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.LIGHT_BLUE_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.lightBlue()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.lightBlue())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.LIGHT_BLUE_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.lightBlue().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -300,11 +304,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.MAGENTA_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.MAGENTA_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.magenta()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.magenta())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.MAGENTA_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.magenta().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -318,11 +322,11 @@ public class BrushOnWoolProcedure {
 				}
 				damage = 1;
 				effects = 1;
-			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.BLACK_DYE
-					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.BLACK_WOOL)) {
+			} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).getItem() == Items.DYE.black()
+					&& (world.getBlockState(BlockPos.containing(x, y, z))).is(BlockTags.create(Identifier.parse("details_update_mod:wool_blocks"))) && !((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == Blocks.WOOL.black())) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = Blocks.BLACK_WOOL.defaultBlockState();
+					BlockState _bs = Blocks.WOOL.black().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -339,7 +343,7 @@ public class BrushOnWoolProcedure {
 			}
 			if (effects == 1) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.dye.use")), SoundSource.BLOCKS, (float) 0.5, 1);

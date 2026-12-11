@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "sulfur_caves",
+  "features": "details_update_mod:sulfur_ores",
+  "step": "underground_decoration"
+}

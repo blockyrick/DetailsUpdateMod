@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:cork_recipe_14"
+        "recipes": "details_update_mod:cork_recipe_14"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

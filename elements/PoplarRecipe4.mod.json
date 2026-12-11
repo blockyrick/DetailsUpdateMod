@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyPoplarPlanks",
+      "Items.STICK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:MossyPoplarPlanks",
+      "Items.STICK",
+      "CUSTOM:MossyPoplarPlanks",
+      "CUSTOM:MossyPoplarPlanks",
+      "Items.STICK",
+      "CUSTOM:MossyPoplarPlanks",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:MossyPoplarFence",
+    "name": "poplar_recipe_4",
+    "namespace": "mod"
+  }
+}

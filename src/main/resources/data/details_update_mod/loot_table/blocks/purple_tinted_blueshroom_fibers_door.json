@@ -3,25 +3,21 @@
   "random_sequence": "details_update_mod:blocks/purple_tinted_blueshroom_fibers_door",
   "pools": [
     {
-      "rolls": 1.0,
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ],
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "details_update_mod:purple_tinted_blueshroom_fibers_door",
-          "conditions": [
-            {
-              "block": "details_update_mod:purple_tinted_blueshroom_fibers_door",
-              "condition": "minecraft:block_state_property",
-              "properties": {
-                "half": "lower"
-              }
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "details_update_mod:purple_tinted_blueshroom_fibers_door",
+            "state": {
+              "half": "lower"
             }
-          ]
+          }
         }
       ]
     }

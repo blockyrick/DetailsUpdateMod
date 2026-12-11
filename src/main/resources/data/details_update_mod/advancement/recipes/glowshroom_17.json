@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:glowshroom_17"
+        "recipes": "details_update_mod:glowshroom_17"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

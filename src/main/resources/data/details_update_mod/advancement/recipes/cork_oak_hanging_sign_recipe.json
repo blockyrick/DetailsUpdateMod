@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:cork_oak_hanging_sign_recipe"
+        "recipes": "details_update_mod:cork_oak_hanging_sign_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

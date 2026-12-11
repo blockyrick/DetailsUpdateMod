@@ -13,13 +13,15 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.util.ProblemReporter;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
@@ -39,6 +41,8 @@ public class CrackedPlanksProcedureProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -51,7 +55,7 @@ public class CrackedPlanksProcedureProcedure {
 		double damage = 0;
 		double effects = 0;
 		if (!world.isClientSide()) {
-			if (entity.getData(DetailsUpdateModModVariables.PLAYER_VARIABLES).special_key == 1 && (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem) {
+			if (entity.getData(DetailsUpdateModModVariables.PLAYER_VARIABLES).special_key == 1 && (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES)) {
 				if (Blocks.ACACIA_PLANKS == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 					{
 						BlockPos _bp = BlockPos.containing(x, y, z);
@@ -1010,8 +1014,72 @@ public class CrackedPlanksProcedureProcedure {
 					}
 					damage = 1;
 					effects = 1;
+				} else if (Blocks.POPLAR_PLANKS == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+					{
+						BlockPos _bp = BlockPos.containing(x, y, z);
+						BlockState _bs = DetailsUpdateModModBlocks.CRACKED_POPLAR_PLANKS.get().defaultBlockState();
+						BlockState _bso = world.getBlockState(_bp);
+						for (Property<?> _propertyOld : _bso.getProperties()) {
+							Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
+							if (_propertyNew != null && _bs.getValue(_propertyNew) != null)
+								try {
+									_bs = _bs.setValue(_propertyNew, _bso.getValue(_propertyOld));
+								} catch (Exception e) {
+								}
+						}
+						BlockEntity _be = world.getBlockEntity(_bp);
+						CompoundTag _bnbt = null;
+						if (_be != null) {
+							_bnbt = _be.saveWithFullMetadata(world.registryAccess());
+							_be.setRemoved();
+						}
+						world.setBlock(_bp, _bs, 3);
+						if (_bnbt != null) {
+							_be = world.getBlockEntity(_bp);
+							if (_be != null) {
+								try {
+									_be.loadWithComponents(TagValueInput.create(ProblemReporter.DISCARDING, world.registryAccess(), _bnbt));
+								} catch (Exception ignored) {
+								}
+							}
+						}
+					}
+					damage = 1;
+					effects = 1;
+				} else if (Blocks.POPLAR_SLAB == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+					{
+						BlockPos _bp = BlockPos.containing(x, y, z);
+						BlockState _bs = DetailsUpdateModModBlocks.CRACKED_POPLAR_SLAB.get().defaultBlockState();
+						BlockState _bso = world.getBlockState(_bp);
+						for (Property<?> _propertyOld : _bso.getProperties()) {
+							Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
+							if (_propertyNew != null && _bs.getValue(_propertyNew) != null)
+								try {
+									_bs = _bs.setValue(_propertyNew, _bso.getValue(_propertyOld));
+								} catch (Exception e) {
+								}
+						}
+						BlockEntity _be = world.getBlockEntity(_bp);
+						CompoundTag _bnbt = null;
+						if (_be != null) {
+							_bnbt = _be.saveWithFullMetadata(world.registryAccess());
+							_be.setRemoved();
+						}
+						world.setBlock(_bp, _bs, 3);
+						if (_bnbt != null) {
+							_be = world.getBlockEntity(_bp);
+							if (_be != null) {
+								try {
+									_be.loadWithComponents(TagValueInput.create(ProblemReporter.DISCARDING, world.registryAccess(), _bnbt));
+								} catch (Exception ignored) {
+								}
+							}
+						}
+					}
+					damage = 1;
+					effects = 1;
 				}
-				if (!(entity instanceof Player _plr93 && _plr93.getAbilities().instabuild) && damage == 1) {
+				if (!(entity instanceof Player _plr99 && _plr99.getAbilities().instabuild) && damage == 1) {
 					if (world instanceof ServerLevel _level) {
 						(entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).hurtAndBreak(1, _level, null, _stkprov -> {
 						});
@@ -1020,7 +1088,7 @@ public class CrackedPlanksProcedureProcedure {
 				}
 				if (effects == 1) {
 					if (entity instanceof LivingEntity _entity)
-						_entity.swing(InteractionHand.MAIN_HAND, true);
+						_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 					if (world instanceof Level _level) {
 						if (!_level.isClientSide()) {
 							_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.zombie.break_wooden_door")), SoundSource.BLOCKS, (float) 0.3, (float) 0.7);

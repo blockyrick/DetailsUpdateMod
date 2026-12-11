@@ -32,7 +32,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			} else if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z - 1), 0).copy()).getItem() == (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem()
@@ -48,7 +48,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			}
@@ -65,7 +65,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			} else if ((itemFromBlockInventory(world, BlockPos.containing(x + 1, y, z), 0).copy()).getItem() == (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem()
@@ -81,7 +81,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			}
@@ -98,7 +98,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			} else if ((itemFromBlockInventory(world, BlockPos.containing(x, y, z + 1), 0).copy()).getItem() == (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem()
@@ -114,7 +114,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			}
@@ -131,7 +131,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			} else if ((itemFromBlockInventory(world, BlockPos.containing(x - 1, y, z), 0).copy()).getItem() == (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem()
@@ -147,7 +147,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			}
@@ -164,7 +164,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			} else if ((itemFromBlockInventory(world, BlockPos.containing(x, y + 1, z), 0).copy()).getItem() == (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem()
@@ -180,7 +180,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			}
@@ -197,7 +197,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			} else if ((itemFromBlockInventory(world, BlockPos.containing(x, y - 1, z), 0).copy()).getItem() == (itemFromBlockInventory(world, BlockPos.containing(x, y, z), 0).copy()).getItem()
@@ -213,7 +213,7 @@ public class PipeItemsMoveProcedureProcedure {
 				if (world instanceof ServerLevel _serverLevel) {
 					BlockEntity _be = _serverLevel.getBlockEntity(BlockPos.containing(x, y, z));
 					if (_be instanceof Container _container) {
-						_container.getItem(0).shrink(1);
+						_container.removeItem(0, 1);
 					}
 				}
 			}

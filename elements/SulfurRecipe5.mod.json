@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.PALE_MOSS_BLOCK"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.SULFUR_BRICKS",
+      "Blocks.SULFUR_BRICKS"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossySulfurBricks",
+    "name": "sulfur_recipe_5",
+    "namespace": "mod"
+  }
+}

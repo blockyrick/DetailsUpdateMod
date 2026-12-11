@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:iron_plate_door_recipe"
+        "recipes": "details_update_mod:iron_plate_door_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

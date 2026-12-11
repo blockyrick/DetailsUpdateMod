@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:poplar_log",
+    "minecraft:poplar_log"
+  ],
+  "result": {
+    "id": "details_update_mod:poplar_log_wall",
+    "count": 8
+  }
+}

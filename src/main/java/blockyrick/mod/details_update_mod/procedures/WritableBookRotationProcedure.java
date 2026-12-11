@@ -10,8 +10,10 @@ import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.resources.Identifier;
@@ -29,6 +31,8 @@ public class WritableBookRotationProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -42,7 +46,7 @@ public class WritableBookRotationProcedure {
 		if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == DetailsUpdateModModBlocks.PLACED_WRITABLE_BOOK.get()
 				&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "rotation") instanceof IntegerProperty _getip3 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip3) : -1) == 0) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			{
 				int _value = (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "rotation") instanceof IntegerProperty _getip6 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip6) : -1) + 1;
 				BlockPos _pos = BlockPos.containing(x, y, z);
@@ -60,7 +64,7 @@ public class WritableBookRotationProcedure {
 		} else if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == DetailsUpdateModModBlocks.PLACED_WRITABLE_BOOK.get()
 				&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "rotation") instanceof IntegerProperty _getip12 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip12) : -1) == 1) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.item_frame.rotate_item")), SoundSource.NEUTRAL, 1, 1);
@@ -78,7 +82,7 @@ public class WritableBookRotationProcedure {
 		} else if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == DetailsUpdateModModBlocks.PLACED_WRITABLE_BOOK.get()
 				&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "rotation") instanceof IntegerProperty _getip21 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip21) : -1) == 2) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.item_frame.rotate_item")), SoundSource.NEUTRAL, 1, 1);
@@ -96,7 +100,7 @@ public class WritableBookRotationProcedure {
 		} else if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == DetailsUpdateModModBlocks.PLACED_WRITABLE_BOOK.get()
 				&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "rotation") instanceof IntegerProperty _getip30 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip30) : -1) == 3) {
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.item_frame.rotate_item")), SoundSource.NEUTRAL, 1, 1);

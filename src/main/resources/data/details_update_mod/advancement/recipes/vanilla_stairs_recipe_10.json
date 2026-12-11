@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:spruce_stairs"
+        "recipes": "minecraft:spruce_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

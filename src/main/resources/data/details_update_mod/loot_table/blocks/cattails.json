@@ -3,25 +3,21 @@
   "random_sequence": "details_update_mod:blocks/cattails",
   "pools": [
     {
-      "rolls": 1.0,
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ],
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "details_update_mod:cattails",
-          "conditions": [
-            {
-              "block": "details_update_mod:cattails",
-              "condition": "minecraft:block_state_property",
-              "properties": {
-                "half": "lower"
-              }
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "details_update_mod:cattails",
+            "state": {
+              "half": "lower"
             }
-          ]
+          }
         }
       ]
     }

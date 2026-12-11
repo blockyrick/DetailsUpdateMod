@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:stripped_poplar_wood"
+  },
+  "result": {
+    "id": "details_update_mod:stripped_poplar_wood_stair",
+    "count": 6
+  }
+}

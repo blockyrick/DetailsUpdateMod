@@ -42,7 +42,7 @@ public class RedstoneSwitchBlock extends Block {
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public RedstoneSwitchBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.IRON).strength(1f, 4.5f).noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false).instrument(NoteBlockInstrument.IRON_XYLOPHONE));
+		super(properties.sound(SoundType.IRON).strength(1f, 4.5f).noOcclusion().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false).instrument(NoteBlockInstrument.IRON_XYLOPHONE));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(IS_ACTIVE, false).setValue(MODE, 0));
 	}
 
@@ -120,7 +120,7 @@ public class RedstoneSwitchBlock extends Block {
 	}
 
 	@Override
-	public boolean canConnectRedstone(BlockState state, BlockGetter world, BlockPos pos, Direction side) {
+	protected boolean shouldRedstoneWireConnectTo(BlockState state, BlockGetter world, BlockPos pos, Direction side) {
 		return true;
 	}
 

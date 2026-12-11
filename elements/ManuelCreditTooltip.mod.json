@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "procedure",
   "definition": {
     "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"276\" y=\"131\"><field name=\"trigger\">tooltip_event</field><next><block type=\"controls_if\"><value name=\"IF0\"><block type=\"compare_mcitems_oredictionary\"><value name=\"a\"><block type=\"itemstack_to_mcitem\"></block></value><value name=\"b\"><block type=\"text\"><field name=\"TEXT\">details_update_mod:texture_by_manuel</field></block></value></block></value><statement name=\"DO0\"><block type=\"new_tooltip_line\"><value name=\"tooltiptext\"><block type=\"text\"><field name=\"TEXT\">§7Texture by: ManuelXXVI</field></block></value></block></statement></block></next></block></xml>",

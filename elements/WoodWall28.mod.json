@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.POPLAR_LOG"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "Blocks.POPLAR_LOG",
+      "",
+      "",
+      "Blocks.POPLAR_LOG",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:PoplarLogWall",
+    "name": "wood_wall_28",
+    "namespace": "mod"
+  }
+}

@@ -40,9 +40,10 @@ import io.netty.buffer.Unpooled;
 
 import blockyrick.mod.details_update_mod.world.inventory.IronPlatePipeGuiMenu;
 import blockyrick.mod.details_update_mod.procedures.ItemPipeOnTickProcedureProcedure;
+import blockyrick.mod.details_update_mod.init.DetailsUpdateModModMenus;
 import blockyrick.mod.details_update_mod.block.entity.IronPlatePipeBlockEntity;
 
-public class IronPlatePipeBlock extends Block implements SimpleWaterloggedBlock, EntityBlock {
+public class IronPlatePipeBlock extends Block implements SimpleWaterloggedBlock, EntityBlock, DetailsUpdateModModMenus.BoundBlock {
 	public static final EnumProperty<Direction> FACING = DirectionalBlock.FACING;
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 	public static final IntegerProperty PUSH = IntegerProperty.create("push", 0, 15);
@@ -158,6 +159,11 @@ public class IronPlatePipeBlock extends Block implements SimpleWaterloggedBlock,
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return IronPlatePipeGuiMenu.class;
 	}
 
 	@Override

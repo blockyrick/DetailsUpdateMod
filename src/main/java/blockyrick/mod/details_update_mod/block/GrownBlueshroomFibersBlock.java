@@ -15,7 +15,6 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.entity.InsideBlockEffectApplier;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 import blockyrick.mod.details_update_mod.procedures.BlueshroomFibersEntityCollidesInTheBlockProcedure;
@@ -25,22 +24,12 @@ public class GrownBlueshroomFibersBlock extends FlowerBlock {
 	private static final VoxelShape SHAPE = box(2, 0, 2, 14, 14, 14);
 
 	public GrownBlueshroomFibersBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.POISON, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.ROOTS).instabreak().lightLevel(state -> 2).noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY));
+		super(MobEffects.POISON, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.ROOTS).instabreak().lightLevel(state -> 2).noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.POPPED));
 	}
 
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return SHAPE;
-	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 100;
-	}
-
-	@Override
-	public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 60;
 	}
 
 	@Override

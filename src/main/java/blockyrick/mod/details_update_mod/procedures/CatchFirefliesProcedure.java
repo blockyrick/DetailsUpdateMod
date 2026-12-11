@@ -7,11 +7,14 @@ import net.neoforged.bus.api.Event;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.util.Prediction;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.sounds.SoundSource;
@@ -31,6 +34,8 @@ public class CatchFirefliesProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
@@ -49,7 +54,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -57,7 +62,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.BLACK_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -65,7 +70,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.BLUE_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -73,7 +78,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.BROWN_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -81,7 +86,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.CYAN_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -89,7 +94,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.GRAY_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -97,7 +102,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.GREEN_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -105,7 +110,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.LIGHT_BLUE_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -113,7 +118,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.LIGHT_GRAY_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -121,7 +126,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.LIME_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -129,7 +134,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.MAGENTA_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -137,7 +142,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.ORANGE_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -145,7 +150,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.PINK_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -153,7 +158,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.PURPLE_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -161,7 +166,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.RED_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -169,7 +174,7 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.WHITE_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
@@ -177,14 +182,14 @@ public class CatchFirefliesProcedure {
 				if (entity instanceof Player _player) {
 					ItemStack _setstack = new ItemStack(DetailsUpdateModModBlocks.YELLOW_STAINED_FIREFLIES_GLASS_JAR.get()).copy();
 					_setstack.setCount(1);
-					_player.getInventory().placeItemBackInInventory(_setstack);
+					_player.getInventory().placeItemBackInInventory(_setstack, Prediction.SERVER_ONLY);
 				}
 				damage = 1;
 				effects = 1;
 			}
 			if (effects == 1) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.beehive.work")), SoundSource.BLOCKS, (float) 0.8, 1);

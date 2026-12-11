@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:sandstone_bricks_recipe_5"
+        "recipes": "details_update_mod:sandstone_bricks_recipe_5"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

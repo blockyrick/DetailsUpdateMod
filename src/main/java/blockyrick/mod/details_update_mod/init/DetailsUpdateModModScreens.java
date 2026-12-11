@@ -34,6 +34,7 @@ public class DetailsUpdateModModScreens {
 		event.register(DetailsUpdateModModMenus.SPOOKY_WEEPING_WILLOW_BARREL_GUI.get(), SpookyWeepingWillowBarrelGuiScreen::new);
 		event.register(DetailsUpdateModModMenus.WARPED_BARREL_GUI.get(), WarpedBarrelGuiScreen::new);
 		event.register(DetailsUpdateModModMenus.WINDY_CYPRESS_BARREL_GUI.get(), WindyCypressBarrelGuiScreen::new);
+		event.register(DetailsUpdateModModMenus.POPLAR_BARREL_GUI.get(), PoplarBarrelGuiScreen::new);
 	}
 
 	public interface ScreenAccessor {

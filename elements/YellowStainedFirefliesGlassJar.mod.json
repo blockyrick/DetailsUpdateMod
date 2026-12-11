@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "block",
   "definition": {
     "texture": "yellow_glass_jar",
@@ -14,6 +14,7 @@
     "enablePitch": false,
     "emissiveRendering": false,
     "displayFluidOverlay": false,
+    "multipartModel": false,
     "states": [
       {
         "texture": "yellow_glass_jar",
@@ -138,7 +139,7 @@
       "CUSTOM:Colorfull"
     ],
     "destroyTool": "Not specified",
-    "customDrop": "Blocks.AIR",
+    "customDrop": "",
     "dropAmount": 0,
     "xpAmountMin": 0,
     "xpAmountMax": 0,
@@ -153,6 +154,7 @@
     "tickRandomly": false,
     "isReplaceable": false,
     "canProvidePower": false,
+    "forceRedstoneConductor": false,
     "emittedRedstonePower": {
       "fixedValue": 15.0
     },

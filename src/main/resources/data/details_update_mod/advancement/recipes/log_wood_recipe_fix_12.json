@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:stripped_acacia_wood"
+        "recipes": "minecraft:stripped_acacia_wood"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -11,6 +11,7 @@ import net.neoforged.neoforge.client.network.ClientPacketDistributor;
 
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.inventory.MenuType;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.core.registries.Registries;
@@ -46,6 +47,7 @@ public class DetailsUpdateModModMenus {
 			() -> IMenuTypeExtension.create(SpookyWeepingWillowBarrelGuiMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<WarpedBarrelGuiMenu>> WARPED_BARREL_GUI = REGISTRY.register("warped_barrel_gui", () -> IMenuTypeExtension.create(WarpedBarrelGuiMenu::new));
 	public static final DeferredHolder<MenuType<?>, MenuType<WindyCypressBarrelGuiMenu>> WINDY_CYPRESS_BARREL_GUI = REGISTRY.register("windy_cypress_barrel_gui", () -> IMenuTypeExtension.create(WindyCypressBarrelGuiMenu::new));
+	public static final DeferredHolder<MenuType<?>, MenuType<PoplarBarrelGuiMenu>> POPLAR_BARREL_GUI = REGISTRY.register("poplar_barrel_gui", () -> IMenuTypeExtension.create(PoplarBarrelGuiMenu::new));
 
 	public interface MenuAccessor {
 		Map<String, Object> getMenuState();
@@ -57,7 +59,7 @@ public class DetailsUpdateModModMenus {
 			if (player instanceof ServerPlayer serverPlayer) {
 				PacketDistributor.sendToPlayer(serverPlayer, new MenuStateUpdateMessage(elementType, name, elementState));
 			} else if (player.level().isClientSide()) {
-				if (Minecraft.getInstance().screen instanceof DetailsUpdateModModScreens.ScreenAccessor accessor && needClientUpdate)
+				if (Minecraft.getInstance().gui.screen() instanceof DetailsUpdateModModScreens.ScreenAccessor accessor && needClientUpdate)
 					accessor.updateMenuState(elementType, name, elementState);
 				ClientPacketDistributor.sendToServer(new MenuStateUpdateMessage(elementType, name, elementState));
 			}
@@ -70,5 +72,9 @@ public class DetailsUpdateModModMenus {
 				return defaultValue;
 			}
 		}
+	}
+
+	public interface BoundBlock {
+		Class<? extends AbstractContainerMenu> getBoundMenuClass();
 	}
 }

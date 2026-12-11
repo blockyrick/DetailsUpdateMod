@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_hanging_sign_rot_0",
+  "textures": {
+    "all": "details_update_mod:block/signs/hanging/cork_oak_hanging_sign",
+    "particle": "details_update_mod:block/cork_oak_planks"
+  }
+}

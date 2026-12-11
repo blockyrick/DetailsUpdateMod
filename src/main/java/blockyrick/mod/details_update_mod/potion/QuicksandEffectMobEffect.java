@@ -9,7 +9,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffectCategory;
-import net.minecraft.world.effect.InstantenousMobEffect;
+import net.minecraft.world.effect.InstantaneousMobEffect;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
@@ -19,7 +19,7 @@ import blockyrick.mod.details_update_mod.init.DetailsUpdateModModMobEffects;
 import blockyrick.mod.details_update_mod.DetailsUpdateModMod;
 
 @EventBusSubscriber
-public class QuicksandEffectMobEffect extends InstantenousMobEffect {
+public class QuicksandEffectMobEffect extends InstantaneousMobEffect {
 	public QuicksandEffectMobEffect() {
 		super(MobEffectCategory.HARMFUL, -1);
 		this.withSoundOnAdded(BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.mud.hit")));
@@ -38,7 +38,7 @@ public class QuicksandEffectMobEffect extends InstantenousMobEffect {
 			}
 
 			@Override
-			public boolean renderInventoryText(MobEffectInstance instance, AbstractContainerScreen<?> screen, GuiGraphicsExtractor guiGraphics, int x, int y, int blitOffset) {
+			public boolean extractInventoryText(MobEffectInstance instance, AbstractContainerScreen<?> screen, GuiGraphicsExtractor graphics, int x, int y, int canvasWidth, int color) {
 				return false;
 			}
 

@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:basalt_recipe_11"
+        "recipes": "details_update_mod:basalt_recipe_11"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

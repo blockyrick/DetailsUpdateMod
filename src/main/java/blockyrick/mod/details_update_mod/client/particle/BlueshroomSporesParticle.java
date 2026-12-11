@@ -38,6 +38,7 @@ public class BlueshroomSporesParticle extends SingleQuadParticle {
 		this.xd = vx * 0.6;
 		this.yd = vy * 0.6;
 		this.zd = vz * 0.6;
+		this.setSprite(spriteSet.get(this.random));
 	}
 
 	@Override

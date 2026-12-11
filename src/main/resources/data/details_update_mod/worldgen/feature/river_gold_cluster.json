@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:netherrack_replace_blobs",
+  "target": "minecraft:dirt",
+  "state": "details_update_mod:dirt_gold_cluster",
+  "radius": 1
+}

@@ -1,0 +1,2468 @@
+{
+  "values": {
+    "details_update_mod:windy_cypress_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_wood": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_windy_cypress_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_windy_cypress_wood": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_fence_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_pressure_plate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_button": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_door": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_trapdoor": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spooky_weeping_willow_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spooky_weeping_willow_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_tiles": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_pressure_plate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spooky_weeping_willow_button": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_windy_cypress_button": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:oak_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_acacia_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_birch_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_dark_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_spruce_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spruce_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spruce_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_jungle_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:fireflies_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:dirt_hole": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mud_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:moss_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dirt_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:sand_path": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:red_sand_path": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:gravel_path": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:wax_block": {
+      "burn_odds": 40,
+      "ignite_odds": 2
+    },
+    "details_update_mod:mossy_cherry_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cherry_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cherry_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cherry_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cherry_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cherry_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cherry_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_bookshelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_book_shelf": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spruce_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_bookshelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_mangrove_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:iron_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_acacia_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_birch_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_dark_oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cherry_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_jungle_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_mangrove_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spooky_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spruce_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spruce_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_windy_cypress_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:bamboo_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_bamboo_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:iron_plate_trap_door": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_stem": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_stem": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:purple_tinted_blueshroom_fibers_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_fibers": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:grown_blueshroom_fibers": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:blueshroom_fibers_block": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_hyphae": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_block": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:grown_glowhsroom_fibers": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:glowshroom_hyphae": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_fibers_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:orange_tinted_glowshroom_fibers_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:carved_pale_pumpkin": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_jack_o_lantern": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_sapling": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:blueshroom_fungus": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:glowshroom_fungus": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:pale_pumpkin_plant": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:pale_pumpkin": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_pale_oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_bookshelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:magenta_tinted_blueshroom_fibers_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:cork_oak_sapling": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:cork_oak_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:waxed_copper_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:waxed_exposed_copper_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:waxed_weathered_copper_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:brown_tinted_glowshroom_fibers_trap_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cork_oak_log": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cork_oak_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_bookshelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cork_oak_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_cork_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_moss_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:coarse_dirt_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:frozen_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:waxed_frozen_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:waxed_oxidized_copper_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:snowdrop_flower": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:elan_of_the_nether": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:cattails": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:grown_cattails": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:wild_cattails": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:stripped_acacia_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cherry_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_birch_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cork_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_oak_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_dark_oak_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_jungle_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_mangrove_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_pale_oak_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spooky_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spruce_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_acacia_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cherry_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_birch_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cork_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_oak_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_dark_oak_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_jungle_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_mangrove_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_pale_oak_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spooky_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spruce_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_windy_cypress_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_windy_cypress_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_wall_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_wall_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_wall_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_wall_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_wall_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_wall_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:snow_path": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_wood": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_wood_wall": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_azalea_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_azalea_wood": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_azalea_wood_wall": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_wall_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_wall_hanging_sign": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_ladder": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_book_shelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_acacia_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_azalea_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_birch_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_cherry_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_dark_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_jungle_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_mangrove_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_pale_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_spooky_weeping_willow_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_spruce_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_windy_cypress_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_acacia_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_azalea_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_birch_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_cherry_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_dark_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_jungle_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_mangrove_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_pale_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_spooky_weeping_willow_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_spruce_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_windy_cypress_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:crimson_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:oak_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:warped_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:wild_firefly_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:short_wild_firefly_bush": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:grass_clowers": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:grass_clowers_stage_1": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:grass_clowers_stage_2": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:golden_birch_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pacific_birch_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spring_birch_leaves": {
+      "burn_odds": 30,
+      "ignite_odds": 0
+    },
+    "details_update_mod:golden_birch_sapling": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:pacific_birch_sapling": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:spring_birch_sapling": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:azalea_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:grass_clowers_stage_3": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:butter_flower": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:hollow_cork_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_cork_oak_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_azalea_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_azalea_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowing_cave_mushrooms": {
+      "burn_odds": 100,
+      "ignite_odds": 60
+    },
+    "details_update_mod:sand_layer": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:red_sand_layer": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:gravel_layer": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_acacia_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_azalea_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_azalea_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_birch_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_birch_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_birch_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_birch_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_birch_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:azalea_door": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_trapdoor": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_cherry_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cherry_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cherry_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cherry_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cherry_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cherry_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cherry_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_cork_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_dark_oak_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_jungle_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_mangrove_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_spruce_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:pale_mossy_windy_cypress_button": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "details_update_mod:oak_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:oak_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_oak_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:acacia_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_acacia_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:azalea_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_azalea_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:birch_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_birch_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cherry_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cherry_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:crimson_stem_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:crimson_hyphae_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_crimson_stem_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:warped_stem_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:warped_hyphae_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_warped_stem_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:dark_oak_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_dark_oak_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:jungle_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_jungle_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mangrove_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_mangrove_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_oak_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_pale_oak_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spruce_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spruce_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spruce_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:windy_cypress_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_windy_cypress_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:spooky_weeping_willow_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_spooky_weeping_willow_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_log_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cork_oak_wood_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_cork_oak_log_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_blueshroom_stem": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_glowshroom_stem": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_blueshroom_hyphae": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_blueshroom_hyphae_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_blueshroom_hyphae_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_blueshroom_hyphae_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_hyphae_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_hyphae_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:blueshroom_stem_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_blueshroom_stem_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_glowshroom_hyphae": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_glowshroom_hyphae_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_glowshroom_hyphae_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_glowshroom_hyphae_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_hyphae_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_hyphae_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:glowshroom_stem_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_glowshroom_stem_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_acacia_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_acacia_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_azalea_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_azalea_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_birch_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_birch_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_cherry_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_cherry_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_cork_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_cork_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_dark_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_dark_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_jungle_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_jungle_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_mangrove_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_mangrove_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_pale_oak_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_pale_oak_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_spooky_weeping_willow_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_spruce_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_spooky_weeping_willow_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_spruce_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_windy_cypress_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_windy_cypress_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_crimson_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_crimson_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_warped_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_warped_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_fence_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_pressure_plate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_spooky_weeping_willow_button": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_planks": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_stairs": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_slab": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_fence": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_fence_gate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_pressure_plate": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_warped_button": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_barrel": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_bookshelf": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_poplar_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:cracked_poplar_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_tiles": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_poplar_log_wall": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_ladder": {
+      "burn_odds": 5,
+      "ignite_odds": 0
+    },
+    "details_update_mod:hollow_poplar_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_hollow_poplar_log": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_poplar_log_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_poplar_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:stripped_poplar_wood_stair": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:poplar_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:mossy_poplar_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_button": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    },
+    "details_update_mod:pale_mossy_poplar_pressure_plate": {
+      "burn_odds": 20,
+      "ignite_odds": 0
+    }
+  }
+}

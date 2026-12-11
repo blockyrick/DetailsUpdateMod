@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:stripped_poplar_log",
+    "minecraft:stripped_poplar_log"
+  ],
+  "result": {
+    "id": "details_update_mod:stripped_poplar_log_wall",
+    "count": 8
+  }
+}

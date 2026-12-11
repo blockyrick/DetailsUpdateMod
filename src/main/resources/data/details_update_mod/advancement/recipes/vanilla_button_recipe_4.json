@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:cherry_button"
+        "recipes": "details_update_mod:cherry_button"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

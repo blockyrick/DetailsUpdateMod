@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:dropper_by_cobbled_deepslate_recipe"
+        "recipes": "details_update_mod:dropper_by_cobbled_deepslate_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

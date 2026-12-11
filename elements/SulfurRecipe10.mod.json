@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 16,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.SULFUR"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "Blocks.SULFUR",
+    "stoneCuttingReturnStack": "CUSTOM:SulfurPressurePlate",
+    "name": "sulfur_recipe_10",
+    "namespace": "mod"
+  }
+}

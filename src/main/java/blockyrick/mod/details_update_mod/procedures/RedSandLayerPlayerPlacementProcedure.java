@@ -10,10 +10,12 @@ import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.resources.Identifier;
@@ -31,6 +33,8 @@ public class RedSandLayerPlayerPlacementProcedure {
 		if (event.getHand() != InteractionHand.MAIN_HAND)
 			return;
 		execute(event, event.getLevel(), event.getPos().getX(), event.getPos().getY(), event.getPos().getZ(), event.getLevel().getBlockState(event.getPos()), event.getEntity());
+		if (event.isCanceled())
+			event.setCancellationResult(InteractionResult.FAIL);
 	}
 
 	public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate, Entity entity) {
@@ -46,7 +50,7 @@ public class RedSandLayerPlayerPlacementProcedure {
 			if ((world.getBlockState(BlockPos.containing(x, y, z))).getBlock() == DetailsUpdateModModBlocks.RED_SAND_LAYER.get()
 					&& (getPropertyByName((world.getBlockState(BlockPos.containing(x, y, z))), "layer") instanceof IntegerProperty _getip5 ? (world.getBlockState(BlockPos.containing(x, y, z))).getValue(_getip5) : -1) < 7) {
 				if (entity instanceof LivingEntity _entity)
-					_entity.swing(InteractionHand.MAIN_HAND, true);
+					_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 				changer = getPropertyByName(blockstate, "layer") instanceof IntegerProperty _getip8 ? blockstate.getValue(_getip8) : -1;
 				{
 					int _value = (int) (changer + 1);
@@ -67,7 +71,7 @@ public class RedSandLayerPlayerPlacementProcedure {
 			if (!(entity instanceof Player _plr11 && _plr11.getAbilities().instabuild) && damage == 1) {
 				if (entity instanceof Player _player) {
 					ItemStack _stktoremove = new ItemStack(DetailsUpdateModModBlocks.RED_SAND_LAYER.get());
-					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), 1, _player.inventoryMenu.getCraftSlots());
+					_player.getInventory().clearOrCountMatchingItems(p -> _stktoremove.getItem() == p.getItem(), false, 1, _player.inventoryMenu.getCraftSlots());
 				}
 				damage = 0;
 			}

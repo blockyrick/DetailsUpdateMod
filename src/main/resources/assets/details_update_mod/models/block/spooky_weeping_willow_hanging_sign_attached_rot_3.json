@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_attached_hanging_sign_rot_3",
+  "textures": {
+    "all": "details_update_mod:block/signs/hanging/spooky_weeping_willow_hanging_sign",
+    "particle": "details_update_mod:block/stripped_spooky_weeping_willow_log"
+  }
+}

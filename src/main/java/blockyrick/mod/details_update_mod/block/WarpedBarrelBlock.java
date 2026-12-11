@@ -10,7 +10,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.entity.player.Player;
@@ -28,9 +27,10 @@ import net.minecraft.core.BlockPos;
 import io.netty.buffer.Unpooled;
 
 import blockyrick.mod.details_update_mod.world.inventory.WarpedBarrelGuiMenu;
+import blockyrick.mod.details_update_mod.init.DetailsUpdateModModMenus;
 import blockyrick.mod.details_update_mod.block.entity.WarpedBarrelBlockEntity;
 
-public class WarpedBarrelBlock extends Block implements EntityBlock {
+public class WarpedBarrelBlock extends Block implements EntityBlock, DetailsUpdateModModMenus.BoundBlock {
 	public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 	public static final EnumProperty<AttachFace> FACE = FaceAttachedHorizontalDirectionalBlock.FACE;
 	public static final IntegerProperty BARREL_OPEN = IntegerProperty.create("barrel_open", 0, 1);
@@ -65,11 +65,6 @@ public class WarpedBarrelBlock extends Block implements EntityBlock {
 	}
 
 	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 20;
-	}
-
-	@Override
 	public InteractionResult useWithoutItem(BlockState blockstate, Level world, BlockPos pos, Player entity, BlockHitResult hit) {
 		super.useWithoutItem(blockstate, world, pos, entity, hit);
 		if (entity instanceof ServerPlayer player) {
@@ -92,6 +87,11 @@ public class WarpedBarrelBlock extends Block implements EntityBlock {
 	public MenuProvider getMenuProvider(BlockState state, Level worldIn, BlockPos pos) {
 		BlockEntity tileEntity = worldIn.getBlockEntity(pos);
 		return tileEntity instanceof MenuProvider menuProvider ? menuProvider : null;
+	}
+
+	@Override
+	public Class<? extends AbstractContainerMenu> getBoundMenuClass() {
+		return WarpedBarrelGuiMenu.class;
 	}
 
 	@Override

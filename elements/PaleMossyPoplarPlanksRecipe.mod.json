@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.POPLAR_PLANKS"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.PALE_MOSS_BLOCK",
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.POPLAR_PLANKS",
+      "Blocks.POPLAR_PLANKS"
+    ],
+    "recipeReturnStack": "CUSTOM:PaleMossyPoplarPlanks",
+    "name": "pale_mossy_poplar_planks_recipe",
+    "namespace": "mod"
+  }
+}

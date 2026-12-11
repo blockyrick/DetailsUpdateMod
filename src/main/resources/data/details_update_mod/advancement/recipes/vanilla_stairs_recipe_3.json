@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:cherry_stairs"
+        "recipes": "minecraft:cherry_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

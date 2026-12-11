@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_attached_hanging_sign_rot_2",
+  "textures": {
+    "all": "details_update_mod:block/signs/hanging/azalea_hanging_sign",
+    "particle": "details_update_mod:block/azalea_planks"
+  }
+}

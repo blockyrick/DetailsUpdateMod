@@ -48,7 +48,7 @@ public class PlacedWritableBookBlock extends Block implements SimpleWaterloggedB
 	public PlacedWritableBookBlock(BlockBehaviour.Properties properties) {
 		super(properties.sound(new DeferredSoundType(1.0f, 1.0f, () -> BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.chiseled_bookshelf.pickup")), () -> BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.cobweb.step")),
 				() -> BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.chiseled_bookshelf.insert")), () -> BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.cobweb.hit")),
-				() -> BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.cobweb.fall")))).strength(1f, 10f).noCollision().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+				() -> BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("block.cobweb.fall")))).strength(1f, 10f).noCollision().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(ROTATION, 0).setValue(WATERLOGGED, false));
 	}
 

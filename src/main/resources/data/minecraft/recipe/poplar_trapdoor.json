@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:poplar_planks"
+  },
+  "result": {
+    "id": "minecraft:poplar_trapdoor",
+    "count": 6
+  }
+}

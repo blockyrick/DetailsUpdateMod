@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:mangrove_recipe_4"
+        "recipes": "details_update_mod:mangrove_recipe_4"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

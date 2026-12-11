@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:mossy_stone_bricks"
+        "recipes": "minecraft:mossy_stone_bricks"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

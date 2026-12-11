@@ -1,0 +1,162 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "minecraft:ore",
+      "size": 9,
+      "discard_chance_on_air_exposure": 0,
+      "targets": [
+        {
+          "target": {
+            "predicate_type": "block_match",
+            "block": "minecraft:cinnabar"
+          },
+          "state": "details_update_mod:cinnabar_redstone_ore"
+        }
+      ]
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.044,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_coal_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.233,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_copper_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.098,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 5,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_diamond_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.034,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 2,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_emerald_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.357,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_gold_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.222,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_iron_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.129,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 7,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:cinnabar"
+              },
+              "state": "details_update_mod:cinnabar_lapis_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    }
+  ]
+}

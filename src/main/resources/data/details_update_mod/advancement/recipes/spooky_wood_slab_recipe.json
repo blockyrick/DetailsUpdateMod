@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:spooky_wood_slab_recipe"
+        "recipes": "details_update_mod:spooky_wood_slab_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

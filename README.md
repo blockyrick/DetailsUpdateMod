@@ -22,7 +22,6 @@ The code in `src/` can also be read, edited and built with any other IDE using G
 Some parts of the code were created or fixed with external plugins, so without them the workspace may not load correctly:
 
 - Item Tooltips (https://mcreator.net/plugin/92306/item-tooltips)
-- Loot Modifier (https://mcreator.net/plugin/103828/loot-modifier)
 
 ## Reporting problems
 

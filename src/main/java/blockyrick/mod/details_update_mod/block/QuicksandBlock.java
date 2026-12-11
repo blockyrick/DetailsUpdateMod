@@ -31,7 +31,7 @@ public class QuicksandBlock extends Block implements SimpleWaterloggedBlock {
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public QuicksandBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.SAND).strength(0.4f, 3f).requiresCorrectToolForDrops().noCollision().friction(0.9f).pushReaction(PushReaction.BLOCK).instrument(NoteBlockInstrument.BASEDRUM));
+		super(properties.sound(SoundType.SAND).strength(0.4f, 3f).requiresCorrectToolForDrops().noCollision().friction(0.9f).pushReaction(PushReaction.IMMOVEABLE).instrument(NoteBlockInstrument.BASEDRUM));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:netherrack_replace_blobs",
+  "target": "minecraft:netherrack",
+  "state": "details_update_mod:glowing_obsidian",
+  "radius": {
+    "type": "biased_to_bottom",
+    "min_inclusive": 1,
+    "max_inclusive": 5
+  }
+}

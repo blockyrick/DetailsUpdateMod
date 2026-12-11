@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "dappled_forest",
+  "features": "details_update_mod:dappled_forest_terrain_upgrade",
+  "step": "underground_decoration"
+}

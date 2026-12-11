@@ -33,7 +33,7 @@ public class AppleStrudelBlock extends Block {
 	private final Function<BlockState, VoxelShape> shapes = this.makeShapes();
 
 	public AppleStrudelBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.WOOL).strength(0.3f, 0f).noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false));
+		super(properties.sound(SoundType.WOOL).strength(0.3f, 0f).noOcclusion().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(EATEN, 0));
 	}
 

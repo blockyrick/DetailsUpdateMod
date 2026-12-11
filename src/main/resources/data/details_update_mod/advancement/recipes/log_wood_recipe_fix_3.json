@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:cherry_wood"
+        "recipes": "details_update_mod:cherry_wood"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -7,15 +7,13 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.client.renderer.Sheets;
 
 import java.util.function.Function;
 
@@ -1178,6 +1176,77 @@ public class DetailsUpdateModModBlocks {
 	public static final DeferredBlock<Block> YELLOW_CONCRETE_FENCE_GATE;
 	public static final DeferredBlock<Block> YELLOW_CONCRETE_BUTTON;
 	public static final DeferredBlock<Block> YELLOW_CONCRETE_PRESSURE_PLATE;
+	public static final DeferredBlock<Block> CRACKED_CINNABAR_BRICKS;
+	public static final DeferredBlock<Block> MOSSY_CINNABAR_BRICKS;
+	public static final DeferredBlock<Block> MOSSY_CINNABAR_BRICKS_STAIRS;
+	public static final DeferredBlock<Block> MOSSY_CINNABAR_BRICKS_SLAB;
+	public static final DeferredBlock<Block> MOSSY_CINNABAR_BRICKS_WALL;
+	public static final DeferredBlock<Block> PALE_MOSSY_CINNABAR_BRICKS;
+	public static final DeferredBlock<Block> PALE_MOSSY_CINNABAR_BRICKS_STAIRS;
+	public static final DeferredBlock<Block> PALE_MOSSY_CINNABAR_BRICKS_SLAB;
+	public static final DeferredBlock<Block> PALE_MOSSY_CINNABAR_BRICKS_WALL;
+	public static final DeferredBlock<Block> CINNABAR_COAL_ORE;
+	public static final DeferredBlock<Block> CINNABAR_COPPER_ORE;
+	public static final DeferredBlock<Block> CINNABAR_DIAMOND_ORE;
+	public static final DeferredBlock<Block> CINNABAR_EMERALD_ORE;
+	public static final DeferredBlock<Block> CINNABAR_GOLD_ORE;
+	public static final DeferredBlock<Block> CINNABAR_IRON_ORE;
+	public static final DeferredBlock<Block> CINNABAR_LAPIS_ORE;
+	public static final DeferredBlock<Block> CINNABAR_REDSTONE_ORE;
+	public static final DeferredBlock<Block> CINNABAR_BUTTON;
+	public static final DeferredBlock<Block> CINNABAR_PRESSURE_PLATE;
+	public static final DeferredBlock<Block> POLISHED_CINNABAR_BUTTON;
+	public static final DeferredBlock<Block> POLISHED_CINNABAR_PRESSURE_PLATE;
+	public static final DeferredBlock<Block> CRACKED_SULFUR_BRICKS;
+	public static final DeferredBlock<Block> MOSSY_SULFUR_BRICKS;
+	public static final DeferredBlock<Block> MOSSY_SULFUR_BRICKS_STAIRS;
+	public static final DeferredBlock<Block> MOSSY_SULFUR_BRICKS_SLAB;
+	public static final DeferredBlock<Block> MOSSY_SULFUR_BRICKS_WALL;
+	public static final DeferredBlock<Block> PALE_MOSSY_SULFUR_BRICKS;
+	public static final DeferredBlock<Block> PALE_MOSSY_SULFUR_BRICKS_STAIRS;
+	public static final DeferredBlock<Block> PALE_MOSSY_SULFUR_BRICKS_SLAB;
+	public static final DeferredBlock<Block> PALE_MOSSY_SULFUR_BRICKS_WALL;
+	public static final DeferredBlock<Block> SULFUR_COAL_ORE;
+	public static final DeferredBlock<Block> SULFUR_COPPER_ORE;
+	public static final DeferredBlock<Block> SULFUR_DIAMOND_ORE;
+	public static final DeferredBlock<Block> SULFUR_EMERALD_ORE;
+	public static final DeferredBlock<Block> SULFUR_GOLD_ORE;
+	public static final DeferredBlock<Block> SULFUR_IRON_ORE;
+	public static final DeferredBlock<Block> SULFUR_LAPIS_ORE;
+	public static final DeferredBlock<Block> SULFUR_REDSTONE_ORE;
+	public static final DeferredBlock<Block> POPLAR_BARREL;
+	public static final DeferredBlock<Block> POPLAR_BOOKSHELF;
+	public static final DeferredBlock<Block> CRACKED_POPLAR_PLANKS;
+	public static final DeferredBlock<Block> CRACKED_POPLAR_SLAB;
+	public static final DeferredBlock<Block> POPLAR_TILES;
+	public static final DeferredBlock<Block> POPLAR_LOG_WALL;
+	public static final DeferredBlock<Block> STRIPPED_POPLAR_LOG_WALL;
+	public static final DeferredBlock<Block> POPLAR_LADDER;
+	public static final DeferredBlock<Block> HOLLOW_POPLAR_LOG;
+	public static final DeferredBlock<Block> STRIPPED_HOLLOW_POPLAR_LOG;
+	public static final DeferredBlock<Block> POPLAR_LOG_SLAB;
+	public static final DeferredBlock<Block> STRIPPED_POPLAR_LOG_SLAB;
+	public static final DeferredBlock<Block> STRIPPED_POPLAR_WOOD_SLAB;
+	public static final DeferredBlock<Block> STRIPPED_POPLAR_WOOD_STAIR;
+	public static final DeferredBlock<Block> POPLAR_WOOD_SLAB;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_PLANKS;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_STAIRS;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_SLAB;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_FENCE;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_FENCE_GATE;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_BUTTON;
+	public static final DeferredBlock<Block> MOSSY_POPLAR_PRESSURE_PLATE;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_PLANKS;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_STAIRS;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_SLAB;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_FENCE;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_FENCE_GATE;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_BUTTON;
+	public static final DeferredBlock<Block> PALE_MOSSY_POPLAR_PRESSURE_PLATE;
+	public static final DeferredBlock<Block> SULFUR_BUTTON;
+	public static final DeferredBlock<Block> SULFUR_PRESSURE_PLATE;
+	public static final DeferredBlock<Block> POLISHED_SULFUR_BUTTON;
+	public static final DeferredBlock<Block> POLISHED_SULFUR_PRESSURE_PLATE;
 	static {
 		WINDY_CYPRESS_BUTTON = register("windy_cypress_button", WindyWoodButtonBlock::new);
 		WINDY_CYPRESS_FENCE = register("windy_cypress_fence", WindyWoodFenceBlock::new);
@@ -2332,6 +2401,77 @@ public class DetailsUpdateModModBlocks {
 		YELLOW_CONCRETE_FENCE_GATE = register("yellow_concrete_fence_gate", YellowConcreteFenceGateBlock::new);
 		YELLOW_CONCRETE_BUTTON = register("yellow_concrete_button", YellowConcreteButtonBlock::new);
 		YELLOW_CONCRETE_PRESSURE_PLATE = register("yellow_concrete_pressure_plate", YellowConcretePressurePlateBlock::new);
+		CRACKED_CINNABAR_BRICKS = register("cracked_cinnabar_bricks", CrackedCinnabarBricksBlock::new);
+		MOSSY_CINNABAR_BRICKS = register("mossy_cinnabar_bricks", MossyCinnabarBricksBlock::new);
+		MOSSY_CINNABAR_BRICKS_STAIRS = register("mossy_cinnabar_bricks_stairs", MossyCinnabarBricksStairsBlock::new);
+		MOSSY_CINNABAR_BRICKS_SLAB = register("mossy_cinnabar_bricks_slab", MossyCinnabarBricksSlabBlock::new);
+		MOSSY_CINNABAR_BRICKS_WALL = register("mossy_cinnabar_bricks_wall", MossyCinnabarBricksWallBlock::new);
+		PALE_MOSSY_CINNABAR_BRICKS = register("pale_mossy_cinnabar_bricks", PaleMossyCinnabarBricksBlock::new);
+		PALE_MOSSY_CINNABAR_BRICKS_STAIRS = register("pale_mossy_cinnabar_bricks_stairs", PaleMossyCinnabarBricksStairsBlock::new);
+		PALE_MOSSY_CINNABAR_BRICKS_SLAB = register("pale_mossy_cinnabar_bricks_slab", PaleMossyCinnabarBricksSlabBlock::new);
+		PALE_MOSSY_CINNABAR_BRICKS_WALL = register("pale_mossy_cinnabar_bricks_wall", PaleMossyCinnabarBricksWallBlock::new);
+		CINNABAR_COAL_ORE = register("cinnabar_coal_ore", CinnabarCoalOreBlock::new);
+		CINNABAR_COPPER_ORE = register("cinnabar_copper_ore", CinnabarCopperOreBlock::new);
+		CINNABAR_DIAMOND_ORE = register("cinnabar_diamond_ore", CinnabarDiamondOreBlock::new);
+		CINNABAR_EMERALD_ORE = register("cinnabar_emerald_ore", CinnabarEmeraldOreBlock::new);
+		CINNABAR_GOLD_ORE = register("cinnabar_gold_ore", CinnabarGoldOreBlock::new);
+		CINNABAR_IRON_ORE = register("cinnabar_iron_ore", CinnabarIronOreBlock::new);
+		CINNABAR_LAPIS_ORE = register("cinnabar_lapis_ore", CinnabarLapisOreBlock::new);
+		CINNABAR_REDSTONE_ORE = register("cinnabar_redstone_ore", CinnabarRedstoneOreBlock::new);
+		CINNABAR_BUTTON = register("cinnabar_button", CinnabarButtonBlock::new);
+		CINNABAR_PRESSURE_PLATE = register("cinnabar_pressure_plate", CinnabarPressurePlateBlock::new);
+		POLISHED_CINNABAR_BUTTON = register("polished_cinnabar_button", PolishedCinnabarButtonBlock::new);
+		POLISHED_CINNABAR_PRESSURE_PLATE = register("polished_cinnabar_pressure_plate", PolishedCinnabarPressurePlateBlock::new);
+		CRACKED_SULFUR_BRICKS = register("cracked_sulfur_bricks", CrackedSulfurBricksBlock::new);
+		MOSSY_SULFUR_BRICKS = register("mossy_sulfur_bricks", MossySulfurBricksBlock::new);
+		MOSSY_SULFUR_BRICKS_STAIRS = register("mossy_sulfur_bricks_stairs", MossySulfurBricksStairsBlock::new);
+		MOSSY_SULFUR_BRICKS_SLAB = register("mossy_sulfur_bricks_slab", MossySulfurBricksSlabBlock::new);
+		MOSSY_SULFUR_BRICKS_WALL = register("mossy_sulfur_bricks_wall", MossySulfurBricksWallBlock::new);
+		PALE_MOSSY_SULFUR_BRICKS = register("pale_mossy_sulfur_bricks", PaleMossySulfurBricksBlock::new);
+		PALE_MOSSY_SULFUR_BRICKS_STAIRS = register("pale_mossy_sulfur_bricks_stairs", PaleMossySulfurBricksStairsBlock::new);
+		PALE_MOSSY_SULFUR_BRICKS_SLAB = register("pale_mossy_sulfur_bricks_slab", PaleMossySulfurBricksSlabBlock::new);
+		PALE_MOSSY_SULFUR_BRICKS_WALL = register("pale_mossy_sulfur_bricks_wall", PaleMossySulfurBricksWallBlock::new);
+		SULFUR_COAL_ORE = register("sulfur_coal_ore", SulfurCoalOreBlock::new);
+		SULFUR_COPPER_ORE = register("sulfur_copper_ore", SulfurCopperOreBlock::new);
+		SULFUR_DIAMOND_ORE = register("sulfur_diamond_ore", SulfurDiamondOreBlock::new);
+		SULFUR_EMERALD_ORE = register("sulfur_emerald_ore", SulfurEmeraldOreBlock::new);
+		SULFUR_GOLD_ORE = register("sulfur_gold_ore", SulfurGoldOreBlock::new);
+		SULFUR_IRON_ORE = register("sulfur_iron_ore", SulfurIronOreBlock::new);
+		SULFUR_LAPIS_ORE = register("sulfur_lapis_ore", SulfurLapisOreBlock::new);
+		SULFUR_REDSTONE_ORE = register("sulfur_redstone_ore", SulfurRedstoneOreBlock::new);
+		POPLAR_BARREL = register("poplar_barrel", PoplarBarrelBlock::new);
+		POPLAR_BOOKSHELF = register("poplar_bookshelf", PoplarBookshelfBlock::new);
+		CRACKED_POPLAR_PLANKS = register("cracked_poplar_planks", CrackedPoplarPlanksBlock::new);
+		CRACKED_POPLAR_SLAB = register("cracked_poplar_slab", CrackedPoplarSlabBlock::new);
+		POPLAR_TILES = register("poplar_tiles", PoplarTilesBlock::new);
+		POPLAR_LOG_WALL = register("poplar_log_wall", PoplarLogWallBlock::new);
+		STRIPPED_POPLAR_LOG_WALL = register("stripped_poplar_log_wall", StrippedPoplarLogWallBlock::new);
+		POPLAR_LADDER = register("poplar_ladder", PoplarLadderBlock::new);
+		HOLLOW_POPLAR_LOG = register("hollow_poplar_log", HollowPoplarLogBlock::new);
+		STRIPPED_HOLLOW_POPLAR_LOG = register("stripped_hollow_poplar_log", StrippedHollowPoplarLogBlock::new);
+		POPLAR_LOG_SLAB = register("poplar_log_slab", PoplarLogSlabBlock::new);
+		STRIPPED_POPLAR_LOG_SLAB = register("stripped_poplar_log_slab", StrippedPoplarLogSlabBlock::new);
+		STRIPPED_POPLAR_WOOD_SLAB = register("stripped_poplar_wood_slab", StrippedPoplarWoodSlabBlock::new);
+		STRIPPED_POPLAR_WOOD_STAIR = register("stripped_poplar_wood_stair", StrippedPoplarWoodStairBlock::new);
+		POPLAR_WOOD_SLAB = register("poplar_wood_slab", PoplarWoodSlabBlock::new);
+		MOSSY_POPLAR_PLANKS = register("mossy_poplar_planks", MossyPoplarPlanksBlock::new);
+		MOSSY_POPLAR_STAIRS = register("mossy_poplar_stairs", MossyPoplarStairsBlock::new);
+		MOSSY_POPLAR_SLAB = register("mossy_poplar_slab", MossyPoplarSlabBlock::new);
+		MOSSY_POPLAR_FENCE = register("mossy_poplar_fence", MossyPoplarFenceBlock::new);
+		MOSSY_POPLAR_FENCE_GATE = register("mossy_poplar_fence_gate", MossyPoplarFenceGateBlock::new);
+		MOSSY_POPLAR_BUTTON = register("mossy_poplar_button", MossyPoplarButtonBlock::new);
+		MOSSY_POPLAR_PRESSURE_PLATE = register("mossy_poplar_pressure_plate", MossyPoplarPressurePlateBlock::new);
+		PALE_MOSSY_POPLAR_PLANKS = register("pale_mossy_poplar_planks", PaleMossyPoplarPlanksBlock::new);
+		PALE_MOSSY_POPLAR_STAIRS = register("pale_mossy_poplar_stairs", PaleMossyPoplarStairsBlock::new);
+		PALE_MOSSY_POPLAR_SLAB = register("pale_mossy_poplar_slab", PaleMossyPoplarSlabBlock::new);
+		PALE_MOSSY_POPLAR_FENCE = register("pale_mossy_poplar_fence", PaleMossyPoplarFenceBlock::new);
+		PALE_MOSSY_POPLAR_FENCE_GATE = register("pale_mossy_poplar_fence_gate", PaleMossyPoplarFenceGateBlock::new);
+		PALE_MOSSY_POPLAR_BUTTON = register("pale_mossy_poplar_button", PaleMossyPoplarButtonBlock::new);
+		PALE_MOSSY_POPLAR_PRESSURE_PLATE = register("pale_mossy_poplar_pressure_plate", PaleMossyPoplarPressurePlateBlock::new);
+		SULFUR_BUTTON = register("sulfur_button", SulfurButtonBlock::new);
+		SULFUR_PRESSURE_PLATE = register("sulfur_pressure_plate", SulfurPressurePlateBlock::new);
+		POLISHED_SULFUR_BUTTON = register("polished_sulfur_button", PolishedSulfurButtonBlock::new);
+		POLISHED_SULFUR_PRESSURE_PLATE = register("polished_sulfur_pressure_plate", PolishedSulfurPressurePlateBlock::new);
 	}
 
 	// Start of user code block custom blocks
@@ -2346,29 +2486,17 @@ public class DetailsUpdateModModBlocks {
 		public static void blockColorLoad(RegisterColorHandlersEvent.BlockTintSources event) {
 			FirefliesBushBlock.blockColorLoad(event);
 		}
-
-		@SubscribeEvent
-		public static void clientSetup(FMLClientSetupEvent event) {
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.WINDY_CYPRESS_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.CORK_OAK_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.SPOOKY_WEEPING_WILLOW_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.WINDY_CYPRESS_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.SPOOKY_WEEPING_WILLOW_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.CORK_OAK_HANGING_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.AZALEA_SIGN_WOOD_TYPE);
-			Sheets.addWoodType(DetailsUpdateModModWoodTypes.AZALEA_HANGING_SIGN_WOOD_TYPE);
-		}
 	}
 
 	@SubscribeEvent
 	public static void registerSigns(BlockEntityTypeAddBlocksEvent event) {
-		event.modify(BlockEntityType.SIGN, WINDY_CYPRESS_SIGN.get(), WINDY_CYPRESS_WALL_SIGN.get());
-		event.modify(BlockEntityType.SIGN, CORK_OAK_SIGN.get(), CORK_OAK_WALL_SIGN.get());
-		event.modify(BlockEntityType.SIGN, SPOOKY_WEEPING_WILLOW_SIGN.get(), SPOOKY_WEEPING_WILLOW_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, WINDY_CYPRESS_HANGING_SIGN.get(), WINDY_CYPRESS_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, SPOOKY_WEEPING_WILLOW_HANGING_SIGN.get(), SPOOKY_WEEPING_WILLOW_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, CORK_OAK_HANGING_SIGN.get(), CORK_OAK_WALL_HANGING_SIGN.get());
-		event.modify(BlockEntityType.SIGN, AZALEA_SIGN.get(), AZALEA_WALL_SIGN.get());
-		event.modify(BlockEntityType.HANGING_SIGN, AZALEA_HANGING_SIGN.get(), AZALEA_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, WINDY_CYPRESS_SIGN.get(), WINDY_CYPRESS_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, CORK_OAK_SIGN.get(), CORK_OAK_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, SPOOKY_WEEPING_WILLOW_SIGN.get(), SPOOKY_WEEPING_WILLOW_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, WINDY_CYPRESS_HANGING_SIGN.get(), WINDY_CYPRESS_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, SPOOKY_WEEPING_WILLOW_HANGING_SIGN.get(), SPOOKY_WEEPING_WILLOW_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, CORK_OAK_HANGING_SIGN.get(), CORK_OAK_WALL_HANGING_SIGN.get());
+		event.modify(BlockEntityTypes.SIGN, AZALEA_SIGN.get(), AZALEA_WALL_SIGN.get());
+		event.modify(BlockEntityTypes.HANGING_SIGN, AZALEA_HANGING_SIGN.get(), AZALEA_WALL_HANGING_SIGN.get());
 	}
 }

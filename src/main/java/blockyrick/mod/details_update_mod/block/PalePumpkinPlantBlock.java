@@ -16,7 +16,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.resources.Identifier;
-import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 import blockyrick.mod.details_update_mod.init.DetailsUpdateModModBlocks;
@@ -25,22 +24,12 @@ public class PalePumpkinPlantBlock extends FlowerBlock {
 	private static final VoxelShape SHAPE = box(0, 0, 0, 16, 16, 16);
 
 	public PalePumpkinPlantBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.INFESTED, 100, properties.mapColor(MapColor.SNOW).sound(SoundType.WOOD).strength(0.8f, 5f).noOcclusion().pushReaction(PushReaction.DESTROY));
+		super(MobEffects.INFESTED, 100, properties.mapColor(MapColor.SNOW).sound(SoundType.WOOD).strength(0.8f, 5f).noOcclusion().pushReaction(PushReaction.POPPED));
 	}
 
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return SHAPE;
-	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 100;
-	}
-
-	@Override
-	public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 60;
 	}
 
 	@Override

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:netherrack_replace_blobs",
+  "target": "minecraft:grass_block",
+  "state": "details_update_mod:leaf_litter_compost",
+  "radius": {
+    "type": "uniform",
+    "min_inclusive": 1,
+    "max_inclusive": 2
+  }
+}

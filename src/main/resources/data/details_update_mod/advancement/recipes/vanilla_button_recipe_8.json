@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:jungle_button"
+        "recipes": "minecraft:jungle_button"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

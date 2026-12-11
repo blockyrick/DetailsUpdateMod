@@ -34,8 +34,6 @@ The following assets were created by third parties and lent to the author with t
 
 ### C.1 – Third-party assets used with permission
 
-| # | Asset / file path | Type | Author / credit | Original source (link) | Permission (how and when) | Terms set by the author |
-
 | 1 | TEXTURES | Polished Andesite, Diorite and Granite Bricks base textures | Vanilla Tweaks Team | https://vanillatweaks.net/ | Used according to the author's conditions.   
 
 | 2 | TEXTURES | Glowing Red Obsidian from Crying Obsidian to Modernized Glowing Obsidian | blank3times | https://www.planetminecraft.com/texture-pack/crying-obsidian-to-modernized-glowing-obsidian/ | 18/10/2022 | Used with direct permission from the author.
@@ -62,7 +60,9 @@ Other components used by this project remain under their own licences, which are
 
 | MCreator (generator and tools) | 2026.3 | GPL-3.0 with section 7 exceptions. "MCreator" name and logo are trademarks of Pylo. | https://github.com/MCreator/MCreator |
 
-| MCreator plugin: Loot modifier | 1.8 | | https://mcreator.net/plugin/103828/loot-modifier |
+| MCreator plugin: Take a Seat | 0.1.2 | | https://mcreator.net/plugin/124788/take-seat-block-based-chairs | This plugin was used only in snapshots 26dt06a and 26dt07a, later it was removed from development as the same feature was hard-coded manually.
+
+| MCreator plugin: Loot Modifier | 1.8.0 | MIT Licence | https://mcreator.net/plugin/103828/loot-modifier | This plugin was used from version 1.3 up to snapshot 26dt08a, it was later removed in snapshot 26dt09a.
 
 | MCreator plugin: Item Tooltips | 2.1 | | https://mcreator.net/plugin/92306/item-tooltips |
 

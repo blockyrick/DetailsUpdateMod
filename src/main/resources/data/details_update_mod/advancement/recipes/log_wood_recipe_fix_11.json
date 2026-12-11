@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:warped_hyphae"
+        "recipes": "minecraft:warped_hyphae"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

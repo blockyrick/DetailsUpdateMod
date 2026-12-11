@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:waxed_exposed_copper_fan_recipe"
+        "recipes": "details_update_mod:waxed_exposed_copper_fan_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Stone cutting",
+    "recipeRetstackSize": 2,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:MossyCinnabarBricks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "stoneCuttingInputStack": "CUSTOM:MossyCinnabarBricks",
+    "stoneCuttingReturnStack": "CUSTOM:MossyCinnabarBricksSlab",
+    "name": "cinnabar_recipe_3",
+    "namespace": "mod"
+  }
+}

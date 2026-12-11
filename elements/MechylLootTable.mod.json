@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Chest",
@@ -104,6 +104,7 @@
         ]
       }
     ],
+    "lootTableToModify": "chests/stronghold_library",
     "name": "chests/igloo_rare",
     "namespace": "mod"
   }

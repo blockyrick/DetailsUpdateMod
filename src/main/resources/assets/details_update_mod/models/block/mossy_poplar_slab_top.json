@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "details_update_mod:block/mossy_poplar_planks",
+    "bottom": "details_update_mod:block/mossy_poplar_planks",
+    "top": "details_update_mod:block/mossy_poplar_planks",
+    "side": "details_update_mod:block/mossy_poplar_planks"
+  }
+}

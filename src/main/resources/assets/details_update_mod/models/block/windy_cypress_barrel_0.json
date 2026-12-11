@@ -1,12 +1,12 @@
 {
   "parent": "block/cube",
   "textures": {
-    "down": "details_update_mod:block/spooky_barrel_bottom",
-    "up": "details_update_mod:block/spooky_barrel_open",
-    "north": "details_update_mod:block/spooky_barrel_side",
-    "east": "details_update_mod:block/spooky_barrel_side",
-    "south": "details_update_mod:block/spooky_barrel_side",
-    "west": "details_update_mod:block/spooky_barrel_side",
+    "down": "details_update_mod:block/windy_barrel_bottom",
+    "up": "details_update_mod:block/windy_barrel_open",
+    "north": "details_update_mod:block/windy_barrel_side",
+    "east": "details_update_mod:block/windy_barrel_side",
+    "south": "details_update_mod:block/windy_barrel_side",
+    "west": "details_update_mod:block/windy_barrel_side",
     "particle": "details_update_mod:block/windy_barrel_bottom"
   }
 }

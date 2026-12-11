@@ -41,7 +41,7 @@ public class DeepslateVaseBlock extends Block implements SimpleWaterloggedBlock,
 	private static final VoxelShape SHAPE = Shapes.or(box(3, 0, 3, 13, 1, 13), box(2, 1, 2, 14, 13, 14), box(3, 13, 3, 13, 16, 13));
 
 	public DeepslateVaseBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.DEEPSLATE_TILES).strength(3f, 6f).requiresCorrectToolForDrops().noOcclusion().pushReaction(PushReaction.DESTROY).isRedstoneConductor((bs, br, bp) -> false).instrument(NoteBlockInstrument.BASEDRUM));
+		super(properties.sound(SoundType.DEEPSLATE_TILES).strength(3f, 6f).requiresCorrectToolForDrops().noOcclusion().pushReaction(PushReaction.POPPED).isRedstoneConductor((bs, br, bp) -> false).instrument(NoteBlockInstrument.BASEDRUM));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 

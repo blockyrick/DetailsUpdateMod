@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "loottable",
   "definition": {
     "type": "Block",
@@ -50,6 +50,7 @@
         ]
       }
     ],
+    "lootTableToModify": "minecraft:block/oak_leaves",
     "name": "blocks/oak_leaves",
     "namespace": "mod"
   }

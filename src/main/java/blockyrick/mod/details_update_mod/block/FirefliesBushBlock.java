@@ -22,7 +22,6 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.resources.Identifier;
 import net.minecraft.network.chat.Component;
-import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 import net.minecraft.client.color.block.BlockTintSources;
 
@@ -35,22 +34,12 @@ public class FirefliesBushBlock extends FlowerBlock {
 	private static final VoxelShape SHAPE = box(2, 0, 2, 14, 14, 14);
 
 	public FirefliesBushBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.GLOWING, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.SWEET_BERRY_BUSH).strength(0.7f, 0f).noCollision().offsetType(BlockBehaviour.OffsetType.XYZ).pushReaction(PushReaction.DESTROY));
+		super(MobEffects.GLOWING, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.SWEET_BERRY_BUSH).strength(0.7f, 0f).noCollision().offsetType(BlockBehaviour.OffsetType.XYZ).pushReaction(PushReaction.POPPED));
 	}
 
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return SHAPE;
-	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 100;
-	}
-
-	@Override
-	public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 60;
 	}
 
 	@Override

@@ -1,14 +1,15 @@
 modLoader="javafml"
 loaderVersion="[4,)"
-license="Custom license"
+license="MIT Licence with exclusions"
 
 [[mods]]
 modId="details_update_mod"
 version="1.4"
 displayName="Details Update Mod"
 displayURL="https://details-update-mod.framer.wiki"
-logoFile="logo.png"
-credits="Check the mod's pages or website!"
+bannerFile="details_update_mod:textures/banner_snapshot.png"
+iconFile="details_update_mod:textures/in_game_icon.png"
+credits="Check the mod's wiki community page!"
 authors="BlockyRick"
 description="Enhance the gameplay experience!"
 displayTest="IGNORE_SERVER_VERSION"
@@ -23,14 +24,14 @@ displayTest="IGNORE_SERVER_VERSION"
 [[dependencies.details_update_mod]]
     modId="neoforge"
     type="required"
-    versionRange="[26.1.2.95,)"
+    versionRange="[26.3.0.99,)"
     ordering="AFTER"
     side="BOTH"
 
 [[dependencies.details_update_mod]]
     modId="minecraft"
     type="required"
-    versionRange="[26.1.2]"
+    versionRange="[26.3]"
     ordering="AFTER"
     side="BOTH"
 

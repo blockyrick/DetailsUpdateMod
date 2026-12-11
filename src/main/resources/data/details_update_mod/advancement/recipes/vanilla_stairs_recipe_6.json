@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:jungle_stairs"
+        "recipes": "minecraft:jungle_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

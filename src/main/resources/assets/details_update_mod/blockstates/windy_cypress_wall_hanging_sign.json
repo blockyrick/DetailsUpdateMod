@@ -1,7 +1,19 @@
 {
   "variants": {
-    "": {
-      "model": "details_update_mod:block/windy_cypress_hanging_sign"
+    "facing=north": {
+      "model": "details_update_mod:block/windy_cypress_wall_hanging_sign",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "details_update_mod:block/windy_cypress_wall_hanging_sign",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "details_update_mod:block/windy_cypress_wall_hanging_sign"
+    },
+    "facing=west": {
+      "model": "details_update_mod:block/windy_cypress_wall_hanging_sign",
+      "y": 90
     }
   }
 }

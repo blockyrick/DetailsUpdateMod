@@ -1,0 +1,162 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "minecraft:ore",
+      "size": 9,
+      "discard_chance_on_air_exposure": 0,
+      "targets": [
+        {
+          "target": {
+            "predicate_type": "block_match",
+            "block": "minecraft:sulfur"
+          },
+          "state": "details_update_mod:sulfur_coal_ore"
+        }
+      ]
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.044,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_redstone_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.233,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_copper_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.098,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 3,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_diamond_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.034,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 1,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_emerald_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.357,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_gold_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.222,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 12,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_iron_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.129,
+      "feature": {
+        "feature": {
+          "type": "minecraft:ore",
+          "size": 4,
+          "discard_chance_on_air_exposure": 0,
+          "targets": [
+            {
+              "target": {
+                "predicate_type": "block_match",
+                "block": "minecraft:sulfur"
+              },
+              "state": "details_update_mod:sulfur_lapis_ore"
+            }
+          ]
+        },
+        "placement": []
+      }
+    }
+  ]
+}

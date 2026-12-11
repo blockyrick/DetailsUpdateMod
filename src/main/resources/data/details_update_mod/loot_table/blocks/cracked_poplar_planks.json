@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "details_update_mod:blocks/cracked_poplar_planks",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "details_update_mod:cracked_poplar_planks"
+        }
+      ]
+    }
+  ]
+}

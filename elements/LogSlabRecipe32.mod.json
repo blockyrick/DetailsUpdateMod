@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "unlockingItems": [
+      "Blocks.POPLAR_WOOD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Blocks.POPLAR_WOOD",
+      "Blocks.POPLAR_WOOD",
+      "Blocks.POPLAR_WOOD"
+    ],
+    "recipeReturnStack": "CUSTOM:PoplarWoodSlab",
+    "name": "log_slab_recipe_32",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "minecraft:no_op"
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.5,
+      "feature": {
+        "feature": {
+          "type": "details_update_mod:structure_feature",
+          "structure": "details_update_mod:plains_boulder_1",
+          "random_rotation": true,
+          "random_mirror": true,
+          "ignored_blocks": [
+            "minecraft:structure_block",
+            "minecraft:dirt"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.5,
+      "feature": {
+        "feature": {
+          "type": "details_update_mod:structure_feature",
+          "structure": "details_update_mod:plains_boulder_2",
+          "random_rotation": true,
+          "random_mirror": true,
+          "ignored_blocks": [
+            "minecraft:structure_block",
+            "minecraft:dirt"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.5,
+      "feature": {
+        "feature": {
+          "type": "details_update_mod:structure_feature",
+          "structure": "details_update_mod:plains_boulder_3",
+          "random_rotation": true,
+          "random_mirror": true,
+          "ignored_blocks": [
+            "minecraft:structure_block",
+            "minecraft:dirt"
+          ],
+          "offset": [
+            0,
+            -1,
+            0
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.1,
+      "feature": {
+        "feature": {
+          "type": "details_update_mod:structure_feature",
+          "structure": "details_update_mod:big_boulder_1",
+          "random_rotation": true,
+          "random_mirror": true,
+          "ignored_blocks": [
+            "minecraft:structure_block",
+            "minecraft:dirt"
+          ],
+          "offset": [
+            0,
+            -4,
+            0
+          ]
+        },
+        "placement": []
+      }
+    }
+  ]
+}

@@ -13,13 +13,14 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.util.ProblemReporter;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.resources.Identifier;
@@ -46,7 +47,7 @@ public class HollowLogsProcedureProcedure {
 	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
-		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr2 && _plr2.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+		if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr2 && _plr2.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
 				&& Blocks.ACACIA_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
@@ -89,9 +90,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr13 && _plr13.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && DetailsUpdateModModBlocks.AZALEA_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr13 && _plr13.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& DetailsUpdateModModBlocks.AZALEA_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -133,9 +134,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr24 && _plr24.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.BIRCH_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr24 && _plr24.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.BIRCH_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -177,9 +178,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr35 && _plr35.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.CHERRY_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr35 && _plr35.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.CHERRY_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -221,9 +222,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr46 && _plr46.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && DetailsUpdateModModBlocks.CORK_OAK_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr46 && _plr46.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& DetailsUpdateModModBlocks.CORK_OAK_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -265,9 +266,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr57 && _plr57.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.CRIMSON_STEM == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr57 && _plr57.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.CRIMSON_STEM == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -309,9 +310,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr68 && _plr68.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.DARK_OAK_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr68 && _plr68.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.DARK_OAK_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -353,9 +354,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr79 && _plr79.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.JUNGLE_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr79 && _plr79.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.JUNGLE_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -397,9 +398,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr90 && _plr90.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.MANGROVE_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr90 && _plr90.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.MANGROVE_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -441,9 +442,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr101 && _plr101.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.OAK_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr101 && _plr101.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.OAK_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -485,9 +486,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr112 && _plr112.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.PALE_OAK_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr112 && _plr112.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.PALE_OAK_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -529,9 +530,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr123 && _plr123.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && DetailsUpdateModModBlocks.SPOOKY_WEEPING_WILLOW_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr123 && _plr123.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& DetailsUpdateModModBlocks.SPOOKY_WEEPING_WILLOW_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -573,9 +574,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr134 && _plr134.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.SPRUCE_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr134 && _plr134.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.SPRUCE_LOG == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -617,9 +618,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr145 && _plr145.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && DetailsUpdateModModBlocks.WINDY_CYPRESS_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr145 && _plr145.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& DetailsUpdateModModBlocks.WINDY_CYPRESS_LOG.get() == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -661,9 +662,9 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
-		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() instanceof AxeItem && entity instanceof Player _plr156 && _plr156.gameMode() == GameType.SURVIVAL
-				&& Minecraft.getInstance().hasShiftDown() && Blocks.WARPED_STEM == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
+		} else if ((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.AXES) && entity instanceof Player _plr156 && _plr156.gameMode() == GameType.SURVIVAL && Minecraft.getInstance().hasShiftDown()
+				&& Blocks.WARPED_STEM == (world.getBlockState(BlockPos.containing(x, y, z))).getBlock()) {
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("item.axe.strip")), SoundSource.NEUTRAL, 1, 1);
@@ -705,7 +706,7 @@ public class HollowLogsProcedureProcedure {
 				}
 			}
 			if (entity instanceof LivingEntity _entity)
-				_entity.swing(InteractionHand.MAIN_HAND, true);
+				_entity.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, true);
 		}
 	}
 }

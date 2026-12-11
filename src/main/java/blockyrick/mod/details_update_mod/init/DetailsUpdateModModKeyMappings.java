@@ -3,8 +3,6 @@
  */
 package blockyrick.mod.details_update_mod.init;
 
-import org.lwjgl.glfw.GLFW;
-
 import net.neoforged.neoforge.client.network.ClientPacketDistributor;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
@@ -15,11 +13,15 @@ import net.neoforged.api.distmarker.Dist;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.KeyMapping;
 
+import com.mojang.blaze3d.platform.InputConstants;
+
 import blockyrick.mod.details_update_mod.network.DetailsUpdateSpecialKeyMessage;
 
 @EventBusSubscriber(Dist.CLIENT)
 public class DetailsUpdateModModKeyMappings {
-	public static final KeyMapping DETAILS_UPDATE_SPECIAL_KEY = new KeyMapping("key.details_update_mod.details_update_special_key", GLFW.GLFW_KEY_LEFT_CONTROL, KeyMapping.Category.GAMEPLAY) {
+	public static final KeyMapping DETAILS_UPDATE_SPECIAL_KEY = new KeyMapping("key.details_update_mod.details_update_special_key",
+
+			InputConstants.KEY_LCONTROL, KeyMapping.Category.GAMEPLAY) {
 		private boolean isDownOld = false;
 
 		@Override
@@ -48,7 +50,7 @@ public class DetailsUpdateModModKeyMappings {
 	public static class KeyEventListener {
 		@SubscribeEvent
 		public static void onClientTick(ClientTickEvent.Post event) {
-			if (Minecraft.getInstance().screen == null) {
+			if (Minecraft.getInstance().gui.screen() == null) {
 				DETAILS_UPDATE_SPECIAL_KEY.consumeClick();
 			}
 		}

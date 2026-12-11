@@ -1,8 +1,0 @@
-{
-  "_fv": 89,
-  "_type": "lootmodifier",
-  "definition": {
-    "modifiedTable": "minecraft:gameplay/sniffer_digging",
-    "modifierTable": "CustomSnifferLootTable"
-  }
-}

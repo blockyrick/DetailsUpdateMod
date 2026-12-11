@@ -22,8 +22,8 @@ public class MangroveBarrelGuiScreen extends AbstractContainerScreen<MangroveBar
 	private boolean menuStateUpdateActive = false;
 	private static final Identifier BACKGROUND = Identifier.parse("details_update_mod:textures/screens/mangrove_barrel_gui.png");
 
-	public MangroveBarrelGuiScreen(MangroveBarrelGuiMenu container, Inventory inventory, Component text) {
-		super(container, inventory, text, 176, 166);
+	public MangroveBarrelGuiScreen(MangroveBarrelGuiMenu container, Inventory inventory, Component title) {
+		super(container, inventory, title, 176, 166);
 		this.world = container.world;
 		this.x = container.x;
 		this.y = container.y;

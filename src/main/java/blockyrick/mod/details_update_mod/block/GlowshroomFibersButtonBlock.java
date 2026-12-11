@@ -9,7 +9,6 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.ButtonBlock;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.Containers;
@@ -22,11 +21,6 @@ import blockyrick.mod.details_update_mod.block.entity.GlowshroomFibersButtonBloc
 public class GlowshroomFibersButtonBlock extends ButtonBlock implements EntityBlock {
 	public GlowshroomFibersButtonBlock(BlockBehaviour.Properties properties) {
 		super(BlockSetType.OAK, 30, properties.sound(SoundType.STEM).strength(2f, 3f).noCollision().ignitedByLava().instrument(NoteBlockInstrument.BASS));
-	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 20;
 	}
 
 	@Override

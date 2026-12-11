@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:crimson_button"
+        "recipes": "minecraft:crimson_button"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

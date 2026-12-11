@@ -3,10 +3,12 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 5,
         "max": 8
       },
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 5,
         "max": 6
       },
@@ -15,10 +17,11 @@
           "type": "minecraft:item",
           "name": "minecraft:book",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 6
               }
@@ -29,9 +32,9 @@
           "type": "minecraft:item",
           "name": "minecraft:feather",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 3
             }
           ]
@@ -40,10 +43,11 @@
           "type": "minecraft:item",
           "name": "minecraft:string",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 6
               }
@@ -54,10 +58,11 @@
           "type": "minecraft:item",
           "name": "minecraft:resin_clump",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 5,
                 "max": 10
               }
@@ -68,10 +73,11 @@
           "type": "minecraft:item",
           "name": "minecraft:glowstone_dust",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
@@ -83,6 +89,7 @@
     {
       "rolls": 1,
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -91,9 +98,9 @@
           "type": "minecraft:item",
           "name": "minecraft:golden_apple",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -102,9 +109,9 @@
           "type": "minecraft:item",
           "name": "details_update_mod:pale_pumpkin",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -113,10 +120,11 @@
           "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 32
               }
@@ -127,10 +135,11 @@
           "type": "minecraft:item",
           "name": "minecraft:amethyst_shard",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 6
               }
@@ -140,9 +149,9 @@
         {
           "type": "minecraft:empty",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -151,10 +160,11 @@
           "type": "minecraft:item",
           "name": "details_update_mod:glow_ink_bottle",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 3
               }

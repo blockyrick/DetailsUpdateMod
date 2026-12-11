@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:soul_wall_lantern_recipe"
+        "recipes": "details_update_mod:soul_wall_lantern_recipe"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

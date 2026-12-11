@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:poplar_planks"
+  },
+  "result": {
+    "id": "minecraft:poplar_stairs",
+    "count": 6
+  }
+}

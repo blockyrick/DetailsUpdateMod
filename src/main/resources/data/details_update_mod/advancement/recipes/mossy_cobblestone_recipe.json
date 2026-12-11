@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:mossy_cobblestone"
+        "recipes": "minecraft:mossy_cobblestone"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

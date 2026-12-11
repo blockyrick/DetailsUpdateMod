@@ -1,0 +1,8 @@
+{
+  "parent": "details_update_mod:custom/poplar_ladder",
+  "textures": {
+    "all": "details_update_mod:block/poplar_ladder",
+    "particle": "details_update_mod:block/poplar_ladder",
+    "0": "details_update_mod:block/poplar_ladder"
+  }
+}

@@ -14,29 +14,18 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.resources.Identifier;
-import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 public class ShortWildFireflyBushBlock extends FlowerBlock {
 	private static final VoxelShape SHAPE = box(2, 0, 2, 14, 16, 14);
 
 	public ShortWildFireflyBushBlock(BlockBehaviour.Properties properties) {
-		super(MobEffects.GLOWING, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.AZALEA_LEAVES).strength(0.7f, 0f).noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY));
+		super(MobEffects.GLOWING, 100, properties.mapColor(MapColor.PLANT).sound(SoundType.AZALEA_LEAVES).strength(0.7f, 0f).noCollision().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.POPPED));
 	}
 
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return SHAPE;
-	}
-
-	@Override
-	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 100;
-	}
-
-	@Override
-	public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
-		return 60;
 	}
 
 	@Override

@@ -1,9 +1,10 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "tab",
   "definition": {
     "name": "Miscellaneous",
     "icon": "CUSTOM:IronChisel",
-    "showSearch": false
+    "showSearch": false,
+    "hideTitle": false
   }
 }

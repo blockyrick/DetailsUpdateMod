@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "details_update_mod:mossy_poplar_planks"
+  },
+  "result": {
+    "id": "details_update_mod:mossy_poplar_button",
+    "count": 16
+  }
+}

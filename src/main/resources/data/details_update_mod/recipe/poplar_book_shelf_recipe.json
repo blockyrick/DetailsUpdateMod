@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "bbb",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:poplar_planks",
+    "b": "minecraft:book"
+  },
+  "result": {
+    "id": "details_update_mod:poplar_bookshelf",
+    "count": 1
+  }
+}

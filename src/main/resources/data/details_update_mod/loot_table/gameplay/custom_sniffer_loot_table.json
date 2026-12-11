@@ -8,10 +8,11 @@
           "type": "minecraft:item",
           "name": "details_update_mod:ficus_indica",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -22,9 +23,9 @@
           "type": "minecraft:item",
           "name": "minecraft:short_dry_grass",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -32,9 +33,9 @@
         {
           "type": "minecraft:empty",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]

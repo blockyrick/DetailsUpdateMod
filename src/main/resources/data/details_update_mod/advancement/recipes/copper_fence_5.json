@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "details_update_mod:copper_fence_5"
+        "recipes": "details_update_mod:copper_fence_5"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

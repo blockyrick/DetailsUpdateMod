@@ -1,5 +1,5 @@
 {
-  "_fv": 89,
+  "_fv": 92,
   "_type": "block",
   "definition": {
     "texture": "windy_barrel_bottom",
@@ -14,14 +14,15 @@
     "enablePitch": true,
     "emissiveRendering": false,
     "displayFluidOverlay": false,
+    "multipartModel": false,
     "states": [
       {
-        "texture": "spooky_barrel_bottom",
-        "textureTop": "spooky_barrel_open",
-        "textureLeft": "spooky_barrel_side",
-        "textureFront": "spooky_barrel_side",
-        "textureRight": "spooky_barrel_side",
-        "textureBack": "spooky_barrel_side",
+        "texture": "windy_barrel_bottom",
+        "textureTop": "windy_barrel_open",
+        "textureLeft": "windy_barrel_side",
+        "textureFront": "windy_barrel_side",
+        "textureRight": "windy_barrel_side",
+        "textureBack": "windy_barrel_side",
         "renderType": 10,
         "customModelName": "Normal",
         "particleTexture": "",
@@ -112,6 +113,7 @@
     "tickRandomly": false,
     "isReplaceable": false,
     "canProvidePower": false,
+    "forceRedstoneConductor": false,
     "emittedRedstonePower": {
       "fixedValue": 15.0
     },

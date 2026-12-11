@@ -3,10 +3,12 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 5,
         "max": 6
       },
       "bonus_rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -15,10 +17,11 @@
           "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 13,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 5,
                 "max": 10
               }
@@ -29,10 +32,11 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 13,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 5,
                 "max": 10
               }
@@ -43,10 +47,11 @@
           "type": "minecraft:item",
           "name": "minecraft:echo_shard",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 4
               }
@@ -57,9 +62,9 @@
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -68,13 +73,13 @@
           "type": "minecraft:item",
           "name": "minecraft:ominous_bottle",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             },
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": 5
             }
           ]
@@ -83,10 +88,11 @@
           "type": "minecraft:item",
           "name": "details_update_mod:rope",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 10
               }
@@ -97,9 +103,9 @@
           "type": "minecraft:item",
           "name": "minecraft:string",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 7
             }
           ]
@@ -108,9 +114,9 @@
           "type": "minecraft:item",
           "name": "minecraft:host_armor_trim_smithing_template",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -119,9 +125,9 @@
           "type": "minecraft:item",
           "name": "minecraft:skull_banner_pattern",
           "weight": 10,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]
@@ -130,10 +136,11 @@
           "type": "minecraft:item",
           "name": "minecraft:resin_clump",
           "weight": 12,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 4,
                 "max": 10
               }
@@ -144,9 +151,9 @@
           "type": "minecraft:item",
           "name": "minecraft:totem_of_undying",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": 1
             }
           ]

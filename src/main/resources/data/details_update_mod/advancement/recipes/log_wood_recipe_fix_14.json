@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:stripped_cherry_wood"
+        "recipes": "minecraft:stripped_cherry_wood"
       },
       "trigger": "minecraft:recipe_unlocked"
     },
