@@ -4,10 +4,10 @@ Source code, resources and MCreator workspace of the published version of Detail
 
 ## Requirements
 
-- Minecraft 26.1.2
-- NeoForge 26.1.2.95
+- Minecraft 26.3
+- NeoForge 26.3.0.119
 - Java 25
-- MCreator 2026.2
+- MCreator 2026.3
 
 ## How to open the project
 
